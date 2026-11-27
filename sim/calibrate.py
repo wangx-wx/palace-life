@@ -127,7 +127,7 @@ def main():
               '- 第一幕死亡率只设上限5%，不设最低死亡配额；没有前科、负人缘、成功或惨胜均不能单独致死。',
               '- 人缘范围−100～100，混合策略的终局中位数目标−10～10；不要求每种出身或加点方式都达到正人缘。',
               '- 数字是试玩验收口径，试玩后可再调；模拟仍是三档检定、简化天赋与策略，不替代正式四档引擎及真人试玩。', '']
-    (output.parent / '规则校准.md').write_text('\n'.join(lines))
+    (output.parent / 'docs' / '规则校准.md').write_text('\n'.join(lines))
     for name, result in results.items():
         print(name, json.dumps(result['overall'], ensure_ascii=False), result['death_causes'])
     if not acceptance_passed:

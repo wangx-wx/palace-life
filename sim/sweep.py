@@ -7,11 +7,10 @@
 """
 
 import itertools
-import sys
+from pathlib import Path
 from collections import Counter
 from statistics import mean
 
-sys.path.insert(0, r"D:\workspace\coding\games\sim")
 import act1_sim as m
 
 
@@ -113,7 +112,7 @@ def main():
     print(f"\n原设定（严格死亡口径）：成功 {orig['S']:.0%} / 失败 {orig['F']:.0%} / "
           f"死亡率 {orig['death']:.0%} / REP {orig['rep']:.0f}")
 
-    with open(r"D:\workspace\coding\games\sim\sweep_result.txt", "w", encoding="utf-8") as f:
+    with open(Path(__file__).resolve().parent / "sweep_result.txt", "w", encoding="utf-8") as f:
         f.write("参数扫描结果\n")
         f.write("=" * 90 + "\n")
         f.write(f"{'分配':>4} {'Vbase':>6} {'D缩放':>6} {'REPx':>5} | "

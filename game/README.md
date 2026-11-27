@@ -21,6 +21,11 @@ npm run check:standalone
 
 `dist/index.html` 供静态服务器使用；`dist/standalone.html` 内嵌全部资源，可双击离线游玩。存档保存在浏览器的 localStorage；浏览器禁止本地存储时，页面会提示。新人生踏进宫门后会覆盖上一份日记。
 
+## GitHub Pages
+
+仓库根目录的 [部署工作流](../.github/workflows/pages.yml) 在推送到 `main` 或手动触发时，运行测试、构建与离线检查后发布本目录的 `dist/`。
+`vite.config.ts` 使用 `base: './'`，静态资源可在仓库子路径下加载。仓库启用步骤与试玩地址见 [根目录 README](../README.md)。
+
 ## 已实现的范围
 
 - 四种出身，默认21点资质（每项创建上限8）；默认值在 `content/rules.json` 中调整。

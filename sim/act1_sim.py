@@ -13,6 +13,7 @@ import itertools
 import json
 import random
 from collections import Counter, defaultdict
+from pathlib import Path
 from statistics import mean, median
 
 # ============================================================
@@ -959,7 +960,8 @@ def main():
     W("2. **天赋「命硬」过强**：每局 1 次免死，在该模拟中显著拉低死亡率，建议限定为「仅第一幕」或改为「重伤不死」。")
     W("")
 
-    with open("模拟报告.md", "w", encoding="utf-8") as f:
+    output = Path(__file__).resolve().parent
+    with open(output.parent / "docs" / "模拟报告.md", "w", encoding="utf-8") as f:
         f.write("\n".join(rep))
 
     # 机器可读摘要
@@ -973,7 +975,7 @@ def main():
             "e1070_rate": round(sum(1 for r in rlist if r["got_1070"]) / len(rlist), 4),
             "rumor_full_rate": round(sum(1 for r in rlist if r["rumor"] >= 3) / len(rlist), 4),
         }
-    with open("sim/summary.json", "w", encoding="utf-8") as f:
+    with open(output / "summary.json", "w", encoding="utf-8") as f:
         json.dump({"recommended": best[0], "schemes": out}, f,
                   ensure_ascii=False, indent=2)
     print(json.dumps({"recommended": best[0], "schemes": out},
