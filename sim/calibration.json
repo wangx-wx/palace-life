@@ -1,0 +1,6531 @@
+{
+  "seed_base": 20261115,
+  "samples_per_origin_strategy": 1000,
+  "rep_bounds": [
+    -100,
+    100
+  ],
+  "targets": {
+    "rep_p50": [
+      -10,
+      10
+    ],
+    "death_rate": [
+      0.0,
+      0.05
+    ],
+    "checked_success_rate": [
+      0.45,
+      0.58
+    ],
+    "rumor_full_rate": [
+      0.1,
+      0.15
+    ],
+    "e1042_rate": [
+      0.45,
+      0.8
+    ]
+  },
+  "cases": {
+    "当前试玩规则": {
+      "configuration": {
+        "desc": "★ 21 点 + V基准1 + D×1.15 + REP×0.7 + 流言15+10 + 修法2 双门槛死亡",
+        "alloc": 21,
+        "d_scale": 1.15,
+        "hidden_mod": false,
+        "rep_scale": 0.7,
+        "rumor_w": 15,
+        "v_base": 1
+      },
+      "death_rules": {
+        "1014": [
+          "求饶",
+          "被杖责",
+          "被杖责",
+          -15,
+          "杖毙"
+        ],
+        "1011": [
+          "反咬那个告发你的人",
+          "stain_偷窃",
+          "stain_偷窃",
+          -20,
+          "被反噬"
+        ],
+        "1041": [
+          "干",
+          "stain_盗窃",
+          "stain_盗窃",
+          -25,
+          "被告发"
+        ],
+        "1021": [
+          "再听一会儿",
+          "被察觉偷听",
+          "被察觉偷听",
+          -15,
+          "被灭口"
+        ]
+      },
+      "events": [
+        {
+          "id": 1001,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1002,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1003,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1004,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1005,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1006,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1010,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1011,
+          "weight": 8,
+          "once": false
+        },
+        {
+          "id": 1012,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1013,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1014,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1020,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1021,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1022,
+          "weight": 15,
+          "once": false
+        },
+        {
+          "id": 1023,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1024,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1025,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1030,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1031,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1032,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1040,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1041,
+          "weight": 7,
+          "once": false
+        },
+        {
+          "id": 1042,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1050,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1060,
+          "weight": 5,
+          "once": true
+        },
+        {
+          "id": 1070,
+          "weight": 3,
+          "once": true
+        }
+      ],
+      "overall": {
+        "games": 12000,
+        "death_rate": 0.014333333333333333,
+        "checked_success_rate": 0.5392227583743618,
+        "checked_partial_rate": 0.2624538648476402,
+        "checked_failure_rate": 0.198323376777998,
+        "rep_mean": -5.496833333333333,
+        "rep_p10": -44,
+        "rep_p50": -5,
+        "rep_p90": 32,
+        "rumor_full_rate": 0.11991666666666667,
+        "e1042_rate": 0.46108333333333335,
+        "e1060_rate": 0.006833333333333334
+      },
+      "death_causes": {
+        "被告发": 127,
+        "杖毙": 24,
+        "被灭口": 16,
+        "被反噬": 5
+      },
+      "witnesses": {
+        "被告发": {
+          "seed": 20261152,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1010,
+              "module": "punish",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 7,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1002,
+              "module": "duty",
+              "V": 4,
+              "D": 3.4499999999999997,
+              "res": "S",
+              "REP": 8,
+              "SIL": 9,
+              "VIT": 4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 2,
+              "SIL": 11,
+              "VIT": 4,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 0,
+              "SIL": 13,
+              "VIT": 4,
+              "choice": "低头说不敢当",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 15,
+              "VIT": 4,
+              "choice": "凑近听",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -16,
+              "SIL": 47,
+              "VIT": 1,
+              "choice": "干",
+              "flags": [
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1011,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -22,
+              "SIL": 49,
+              "VIT": -1,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1001,
+              "module": "duty",
+              "V": 0,
+              "D": 5.75,
+              "res": "F",
+              "REP": -24,
+              "SIL": 51,
+              "VIT": -2,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1014,
+              "module": "punish",
+              "V": 0,
+              "D": 9.2,
+              "res": "F",
+              "REP": -28,
+              "SIL": 53,
+              "VIT": -7,
+              "choice": "咬住袖子不吭声",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 54,
+              "VIT": -6,
+              "choice": "拿一两买点好的",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 56,
+              "VIT": -6,
+              "choice": "不干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 58,
+              "VIT": -6,
+              "choice": "不问了",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -36,
+              "SIL": 60,
+              "VIT": -6,
+              "choice": "自证清白",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -36,
+              "SIL": 62,
+              "VIT": -6,
+              "choice": "咽下去",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -46,
+              "SIL": 64,
+              "VIT": -9,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 16,
+              "event": 1041,
+              "module": "money",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -60,
+              "SIL": 96,
+              "VIT": -12,
+              "choice": "干",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "杖毙": {
+          "seed": 20261312,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1011,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 14,
+              "SIL": 7,
+              "VIT": 0,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1041,
+              "module": "money",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 39,
+              "VIT": -3,
+              "choice": "干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1002,
+              "module": "duty",
+              "V": -2,
+              "D": 3.4499999999999997,
+              "res": "F",
+              "REP": 0,
+              "SIL": 41,
+              "VIT": -4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -6,
+              "SIL": 43,
+              "VIT": -4,
+              "choice": "顺势讨个差事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1012,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -13,
+              "SIL": 45,
+              "VIT": -6,
+              "choice": "说出来",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1003,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -19,
+              "SIL": 47,
+              "VIT": -6,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1001,
+              "module": "duty",
+              "V": -5,
+              "D": 5.75,
+              "res": "F",
+              "REP": -21,
+              "SIL": 49,
+              "VIT": -7,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1014,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -28,
+              "SIL": 51,
+              "VIT": -11,
+              "choice": "求饶",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被灭口": {
+          "seed": 20261770,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 10,
+              "SIL": 6,
+              "VIT": 5,
+              "choice": "拿一两买点好的",
+              "flags": [],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1010,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 8,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 6,
+              "SIL": 10,
+              "VIT": 3,
+              "choice": "不干",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 2,
+              "SIL": 12,
+              "VIT": 3,
+              "choice": "站着听完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1013,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 4,
+              "SIL": 14,
+              "VIT": 2,
+              "choice": "忍着",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 16,
+              "VIT": 1,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1030,
+              "module": "favor",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -7,
+              "SIL": 18,
+              "VIT": -1,
+              "choice": "答应",
+              "flags": [
+                "owe_cuier",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1002,
+              "module": "duty",
+              "V": 5,
+              "D": 4.6,
+              "res": "S",
+              "REP": -6,
+              "SIL": 20,
+              "VIT": -1,
+              "choice": "跪下认错",
+              "flags": [
+                "owe_cuier",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1031,
+              "module": "favor",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -10,
+              "SIL": 7,
+              "VIT": -1,
+              "choice": "给十五两",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1004,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -12,
+              "SIL": 9,
+              "VIT": -1,
+              "choice": "跪下请安，不多看",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1023,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -19,
+              "SIL": 11,
+              "VIT": -1,
+              "choice": "编个理由",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -19,
+              "SIL": 13,
+              "VIT": -1,
+              "choice": "咽下去",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": -21,
+              "SIL": 15,
+              "VIT": -1,
+              "choice": "听她们说完",
+              "flags": [
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -25,
+              "SIL": 17,
+              "VIT": -3,
+              "choice": "替",
+              "flags": [
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -35,
+              "SIL": 19,
+              "VIT": -6,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被反噬": {
+          "seed": 20262026,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "F",
+              "REP": 16,
+              "SIL": 7,
+              "VIT": 6,
+              "choice": "站着听完",
+              "flags": [],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 8,
+              "SIL": 9,
+              "VIT": 6,
+              "choice": "自证清白",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1014,
+              "module": "punish",
+              "V": 6,
+              "D": 9.2,
+              "res": "F",
+              "REP": 4,
+              "SIL": 11,
+              "VIT": 1,
+              "choice": "咬住袖子不吭声",
+              "flags": [
+                "stain_偷窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 13,
+              "VIT": 1,
+              "choice": "听她们说完",
+              "flags": [
+                "stain_偷窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -6,
+              "SIL": 15,
+              "VIT": 0,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "stain_偷窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1042,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -6,
+              "SIL": 2,
+              "VIT": 0,
+              "choice": "寄回家",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1010,
+              "module": "punish",
+              "V": 0,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -10,
+              "SIL": 4,
+              "VIT": -2,
+              "choice": "咬牙跪完",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1001,
+              "module": "duty",
+              "V": -1,
+              "D": 5.75,
+              "res": "F",
+              "REP": -12,
+              "SIL": 6,
+              "VIT": -3,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1004,
+              "module": "duty",
+              "V": 9,
+              "D": 5.75,
+              "res": "S",
+              "REP": -8,
+              "SIL": 8,
+              "VIT": -3,
+              "choice": "跪下请安，不多看",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -12,
+              "SIL": 10,
+              "VIT": -4,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1002,
+              "module": "duty",
+              "V": 9,
+              "D": 4.6,
+              "res": "S",
+              "REP": -11,
+              "SIL": 12,
+              "VIT": -4,
+              "choice": "跪下认错",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": 7,
+              "D": 5.75,
+              "res": "S",
+              "REP": -11,
+              "SIL": 11,
+              "VIT": -4,
+              "choice": "花三两问旧事",
+              "flags": [
+                "rumor_1",
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1003,
+              "module": "duty",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -13,
+              "SIL": 13,
+              "VIT": -4,
+              "choice": "不替",
+              "flags": [
+                "rumor_1",
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1011,
+              "module": "punish",
+              "V": 8,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -23,
+              "SIL": 15,
+              "VIT": -7,
+              "choice": "反咬那个告发你的人",
+              "flags": [
+                "rumor_1",
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": true
+            }
+          ]
+        }
+      },
+      "by_strategy": {
+        "random": {
+          "games": 4000,
+          "death_rate": 0.02225,
+          "checked_success_rate": 0.41672819322856236,
+          "checked_partial_rate": 0.24999472629469466,
+          "checked_failure_rate": 0.333277080476743,
+          "rep_mean": -13.74125,
+          "rep_p10": -45,
+          "rep_p50": -14,
+          "rep_p90": 18,
+          "rumor_full_rate": 0.069,
+          "e1042_rate": 0.4685,
+          "e1060_rate": 0.0015
+        },
+        "balanced": {
+          "games": 4000,
+          "death_rate": 0.02075,
+          "checked_success_rate": 0.3152302243211334,
+          "checked_partial_rate": 0.4516571091246416,
+          "checked_failure_rate": 0.233112666554225,
+          "rep_mean": -25.2485,
+          "rep_p10": -51,
+          "rep_p50": -26,
+          "rep_p90": 1,
+          "rumor_full_rate": 0.04025,
+          "e1042_rate": 0.4435,
+          "e1060_rate": 0
+        },
+        "focused": {
+          "games": 4000,
+          "death_rate": 0,
+          "checked_success_rate": 0.8818978102189781,
+          "checked_partial_rate": 0.08761209593326381,
+          "checked_failure_rate": 0.030490093847758082,
+          "rep_mean": 22.49925,
+          "rep_p10": 4,
+          "rep_p50": 23,
+          "rep_p90": 41,
+          "rumor_full_rate": 0.2505,
+          "e1042_rate": 0.47125,
+          "e1060_rate": 0.019
+        }
+      },
+      "by_origin": {
+        "上三旗包衣": {
+          "games": 3000,
+          "death_rate": 0.007333333333333333,
+          "checked_success_rate": 0.6023018615538959,
+          "checked_partial_rate": 0.22483558131757886,
+          "checked_failure_rate": 0.17286255712852525,
+          "rep_mean": 0.6253333333333333,
+          "rep_p10": -37,
+          "rep_p50": 2,
+          "rep_p90": 36,
+          "rumor_full_rate": 0.13233333333333333,
+          "e1042_rate": 0.473,
+          "e1060_rate": 0.008666666666666666
+        },
+        "汉军旗": {
+          "games": 3000,
+          "death_rate": 0.013666666666666667,
+          "checked_success_rate": 0.5004216562658121,
+          "checked_partial_rate": 0.2802327542587283,
+          "checked_failure_rate": 0.2193455894754596,
+          "rep_mean": 0.7066666666666667,
+          "rep_p10": -36,
+          "rep_p50": -1,
+          "rep_p90": 38,
+          "rumor_full_rate": 0.09166666666666666,
+          "e1042_rate": 0.4723333333333333,
+          "e1060_rate": 0.01633333333333333
+        },
+        "蒙古下五旗": {
+          "games": 3000,
+          "death_rate": 0.019333333333333334,
+          "checked_success_rate": 0.4978538395502755,
+          "checked_partial_rate": 0.2922101298773227,
+          "checked_failure_rate": 0.20993603057240176,
+          "rep_mean": -12.474666666666666,
+          "rep_p10": -51,
+          "rep_p50": -13,
+          "rep_p90": 27,
+          "rumor_full_rate": 0.089,
+          "e1042_rate": 0.44266666666666665,
+          "e1060_rate": 0.0023333333333333335
+        },
+        "罪臣之女": {
+          "games": 3000,
+          "death_rate": 0.017,
+          "checked_success_rate": 0.5565619853484014,
+          "checked_partial_rate": 0.2523141575330797,
+          "checked_failure_rate": 0.19112385711851895,
+          "rep_mean": -10.844666666666667,
+          "rep_p10": -46,
+          "rep_p50": -10,
+          "rep_p90": 21,
+          "rumor_full_rate": 0.16666666666666666,
+          "e1042_rate": 0.4563333333333333,
+          "e1060_rate": 0
+        }
+      }
+    },
+    "死亡门槛降低10": {
+      "configuration": {
+        "desc": "★ 21 点 + V基准1 + D×1.15 + REP×0.7 + 流言15+10 + 修法2 双门槛死亡",
+        "alloc": 21,
+        "d_scale": 1.15,
+        "hidden_mod": false,
+        "rep_scale": 0.7,
+        "rumor_w": 15,
+        "v_base": 1
+      },
+      "death_rules": {
+        "1014": [
+          "求饶",
+          "被杖责",
+          "被杖责",
+          -25,
+          "杖毙"
+        ],
+        "1011": [
+          "反咬那个告发你的人",
+          "stain_偷窃",
+          "stain_偷窃",
+          -30,
+          "被反噬"
+        ],
+        "1041": [
+          "干",
+          "stain_盗窃",
+          "stain_盗窃",
+          -35,
+          "被告发"
+        ],
+        "1021": [
+          "再听一会儿",
+          "被察觉偷听",
+          "被察觉偷听",
+          -25,
+          "被灭口"
+        ]
+      },
+      "events": [
+        {
+          "id": 1001,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1002,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1003,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1004,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1005,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1006,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1010,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1011,
+          "weight": 8,
+          "once": false
+        },
+        {
+          "id": 1012,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1013,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1014,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1020,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1021,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1022,
+          "weight": 15,
+          "once": false
+        },
+        {
+          "id": 1023,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1024,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1025,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1030,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1031,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1032,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1040,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1041,
+          "weight": 7,
+          "once": false
+        },
+        {
+          "id": 1042,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1050,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1060,
+          "weight": 5,
+          "once": true
+        },
+        {
+          "id": 1070,
+          "weight": 3,
+          "once": true
+        }
+      ],
+      "overall": {
+        "games": 12000,
+        "death_rate": 0.012166666666666666,
+        "checked_success_rate": 0.5390149341469901,
+        "checked_partial_rate": 0.2625092726076672,
+        "checked_failure_rate": 0.1984757932453427,
+        "rep_mean": -5.523083333333333,
+        "rep_p10": -44,
+        "rep_p50": -5,
+        "rep_p90": 32,
+        "rumor_full_rate": 0.11991666666666667,
+        "e1042_rate": 0.4613333333333333,
+        "e1060_rate": 0.006833333333333334
+      },
+      "death_causes": {
+        "被告发": 110,
+        "杖毙": 19,
+        "被灭口": 15,
+        "被反噬": 2
+      },
+      "witnesses": {
+        "被告发": {
+          "seed": 20261152,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1010,
+              "module": "punish",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 7,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1002,
+              "module": "duty",
+              "V": 4,
+              "D": 3.4499999999999997,
+              "res": "S",
+              "REP": 8,
+              "SIL": 9,
+              "VIT": 4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 2,
+              "SIL": 11,
+              "VIT": 4,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 0,
+              "SIL": 13,
+              "VIT": 4,
+              "choice": "低头说不敢当",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 15,
+              "VIT": 4,
+              "choice": "凑近听",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -16,
+              "SIL": 47,
+              "VIT": 1,
+              "choice": "干",
+              "flags": [
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1011,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -22,
+              "SIL": 49,
+              "VIT": -1,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1001,
+              "module": "duty",
+              "V": 0,
+              "D": 5.75,
+              "res": "F",
+              "REP": -24,
+              "SIL": 51,
+              "VIT": -2,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1014,
+              "module": "punish",
+              "V": 0,
+              "D": 9.2,
+              "res": "F",
+              "REP": -28,
+              "SIL": 53,
+              "VIT": -7,
+              "choice": "咬住袖子不吭声",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 54,
+              "VIT": -6,
+              "choice": "拿一两买点好的",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 56,
+              "VIT": -6,
+              "choice": "不干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 58,
+              "VIT": -6,
+              "choice": "不问了",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -36,
+              "SIL": 60,
+              "VIT": -6,
+              "choice": "自证清白",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -36,
+              "SIL": 62,
+              "VIT": -6,
+              "choice": "咽下去",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -46,
+              "SIL": 64,
+              "VIT": -9,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 16,
+              "event": 1041,
+              "module": "money",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -60,
+              "SIL": 96,
+              "VIT": -12,
+              "choice": "干",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "杖毙": {
+          "seed": 20261312,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1011,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 14,
+              "SIL": 7,
+              "VIT": 0,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1041,
+              "module": "money",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 39,
+              "VIT": -3,
+              "choice": "干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1002,
+              "module": "duty",
+              "V": -2,
+              "D": 3.4499999999999997,
+              "res": "F",
+              "REP": 0,
+              "SIL": 41,
+              "VIT": -4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -6,
+              "SIL": 43,
+              "VIT": -4,
+              "choice": "顺势讨个差事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1012,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -13,
+              "SIL": 45,
+              "VIT": -6,
+              "choice": "说出来",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1003,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -19,
+              "SIL": 47,
+              "VIT": -6,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1001,
+              "module": "duty",
+              "V": -5,
+              "D": 5.75,
+              "res": "F",
+              "REP": -21,
+              "SIL": 49,
+              "VIT": -7,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1014,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -28,
+              "SIL": 51,
+              "VIT": -11,
+              "choice": "求饶",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被灭口": {
+          "seed": 20261770,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 10,
+              "SIL": 6,
+              "VIT": 5,
+              "choice": "拿一两买点好的",
+              "flags": [],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1010,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 8,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 6,
+              "SIL": 10,
+              "VIT": 3,
+              "choice": "不干",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 2,
+              "SIL": 12,
+              "VIT": 3,
+              "choice": "站着听完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1013,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 4,
+              "SIL": 14,
+              "VIT": 2,
+              "choice": "忍着",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 16,
+              "VIT": 1,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1030,
+              "module": "favor",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -7,
+              "SIL": 18,
+              "VIT": -1,
+              "choice": "答应",
+              "flags": [
+                "owe_cuier",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1002,
+              "module": "duty",
+              "V": 5,
+              "D": 4.6,
+              "res": "S",
+              "REP": -6,
+              "SIL": 20,
+              "VIT": -1,
+              "choice": "跪下认错",
+              "flags": [
+                "owe_cuier",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1031,
+              "module": "favor",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -10,
+              "SIL": 7,
+              "VIT": -1,
+              "choice": "给十五两",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1004,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -12,
+              "SIL": 9,
+              "VIT": -1,
+              "choice": "跪下请安，不多看",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1023,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -19,
+              "SIL": 11,
+              "VIT": -1,
+              "choice": "编个理由",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -19,
+              "SIL": 13,
+              "VIT": -1,
+              "choice": "咽下去",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": -21,
+              "SIL": 15,
+              "VIT": -1,
+              "choice": "听她们说完",
+              "flags": [
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -25,
+              "SIL": 17,
+              "VIT": -3,
+              "choice": "替",
+              "flags": [
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -35,
+              "SIL": 19,
+              "VIT": -6,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被反噬": {
+          "seed": 20267563,
+          "origin": "蒙古下五旗",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1001,
+              "module": "duty",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": 5,
+              "SIL": 5,
+              "VIT": 6,
+              "choice": "咬牙站到底",
+              "flags": [
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1031,
+              "module": "favor",
+              "V": 7,
+              "D": 6.8999999999999995,
+              "res": "S",
+              "REP": 7,
+              "SIL": 2,
+              "VIT": 6,
+              "choice": "给五两试试",
+              "flags": [
+                "owe_li_gonggong_小",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1030,
+              "module": "favor",
+              "V": 3,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 0,
+              "SIL": 4,
+              "VIT": 4,
+              "choice": "答应",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1011,
+              "module": "punish",
+              "V": 2,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -6,
+              "SIL": 6,
+              "VIT": 2,
+              "choice": "什么都不说",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1004,
+              "module": "duty",
+              "V": 3,
+              "D": 5.75,
+              "res": "F",
+              "REP": -13,
+              "SIL": 8,
+              "VIT": 2,
+              "choice": "偷偷看一眼",
+              "flags": [
+                "enemy_deifei",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -13,
+              "SIL": 10,
+              "VIT": 2,
+              "choice": "不问了",
+              "flags": [
+                "enemy_deifei",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -13,
+              "SIL": 12,
+              "VIT": 2,
+              "choice": "走开",
+              "flags": [
+                "enemy_deifei",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1041,
+              "module": "money",
+              "V": 7,
+              "D": 9.2,
+              "res": "F",
+              "REP": -23,
+              "SIL": 14,
+              "VIT": 2,
+              "choice": "干，但要更多",
+              "flags": [
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1005,
+              "module": "duty",
+              "V": 3,
+              "D": 5.75,
+              "res": "F",
+              "REP": -23,
+              "SIL": 16,
+              "VIT": 0,
+              "choice": "熬夜赶",
+              "flags": [
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -27,
+              "SIL": 18,
+              "VIT": -1,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -34,
+              "SIL": 20,
+              "VIT": -1,
+              "choice": "推门进去",
+              "flags": [
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1042,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -34,
+              "SIL": 7,
+              "VIT": -1,
+              "choice": "寄回家",
+              "flags": [
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1011,
+              "module": "punish",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -44,
+              "SIL": 9,
+              "VIT": -4,
+              "choice": "反咬那个告发你的人",
+              "flags": [
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "owe_li_gonggong_小",
+                "stain_偷窃",
+                "stain_藏物",
+                "熬过夜",
+                "被杖责",
+                "顾家"
+              ],
+              "dead": true
+            }
+          ]
+        }
+      },
+      "by_strategy": {
+        "random": {
+          "games": 4000,
+          "death_rate": 0.018,
+          "checked_success_rate": 0.4164069081718618,
+          "checked_partial_rate": 0.2500631844987363,
+          "checked_failure_rate": 0.33352990732940185,
+          "rep_mean": -13.80175,
+          "rep_p10": -45,
+          "rep_p50": -14,
+          "rep_p90": 18,
+          "rumor_full_rate": 0.069,
+          "e1042_rate": 0.46925,
+          "e1060_rate": 0.0015
+        },
+        "balanced": {
+          "games": 4000,
+          "death_rate": 0.0185,
+          "checked_success_rate": 0.31527052081577617,
+          "checked_partial_rate": 0.45164756446991405,
+          "checked_failure_rate": 0.23308191471430978,
+          "rep_mean": -25.26675,
+          "rep_p10": -51,
+          "rep_p50": -26,
+          "rep_p90": 1,
+          "rumor_full_rate": 0.04025,
+          "e1042_rate": 0.4435,
+          "e1060_rate": 0
+        },
+        "focused": {
+          "games": 4000,
+          "death_rate": 0,
+          "checked_success_rate": 0.8818978102189781,
+          "checked_partial_rate": 0.08761209593326381,
+          "checked_failure_rate": 0.030490093847758082,
+          "rep_mean": 22.49925,
+          "rep_p10": 4,
+          "rep_p50": 23,
+          "rep_p90": 41,
+          "rumor_full_rate": 0.2505,
+          "e1042_rate": 0.47125,
+          "e1060_rate": 0.019
+        }
+      },
+      "by_origin": {
+        "上三旗包衣": {
+          "games": 3000,
+          "death_rate": 0.006333333333333333,
+          "checked_success_rate": 0.6022344189674868,
+          "checked_partial_rate": 0.22486278661577466,
+          "checked_failure_rate": 0.17290279441673864,
+          "rep_mean": 0.6203333333333333,
+          "rep_p10": -37,
+          "rep_p50": 2,
+          "rep_p90": 36,
+          "rumor_full_rate": 0.13233333333333333,
+          "e1042_rate": 0.473,
+          "e1060_rate": 0.008666666666666666
+        },
+        "汉军旗": {
+          "games": 3000,
+          "death_rate": 0.010333333333333333,
+          "checked_success_rate": 0.5002106327407532,
+          "checked_partial_rate": 0.2801696295672199,
+          "checked_failure_rate": 0.21961973769202686,
+          "rep_mean": 0.6706666666666666,
+          "rep_p10": -36,
+          "rep_p50": -1,
+          "rep_p90": 38,
+          "rumor_full_rate": 0.09166666666666666,
+          "e1042_rate": 0.473,
+          "e1060_rate": 0.01633333333333333
+        },
+        "蒙古下五旗": {
+          "games": 3000,
+          "death_rate": 0.01633333333333333,
+          "checked_success_rate": 0.4974970268551041,
+          "checked_partial_rate": 0.2923362004591089,
+          "checked_failure_rate": 0.21016677268578698,
+          "rep_mean": -12.523,
+          "rep_p10": -51,
+          "rep_p50": -13,
+          "rep_p90": 27,
+          "rumor_full_rate": 0.089,
+          "e1042_rate": 0.44266666666666665,
+          "e1060_rate": 0.0023333333333333335
+        },
+        "罪臣之女": {
+          "games": 3000,
+          "death_rate": 0.015666666666666666,
+          "checked_success_rate": 0.5564321593779266,
+          "checked_partial_rate": 0.25240514232199107,
+          "checked_failure_rate": 0.1911626983000823,
+          "rep_mean": -10.860333333333333,
+          "rep_p10": -46,
+          "rep_p50": -10,
+          "rep_p90": 21,
+          "rumor_full_rate": 0.16666666666666666,
+          "e1042_rate": 0.45666666666666667,
+          "e1060_rate": 0
+        }
+      }
+    },
+    "死亡门槛提高10": {
+      "configuration": {
+        "desc": "★ 21 点 + V基准1 + D×1.15 + REP×0.7 + 流言15+10 + 修法2 双门槛死亡",
+        "alloc": 21,
+        "d_scale": 1.15,
+        "hidden_mod": false,
+        "rep_scale": 0.7,
+        "rumor_w": 15,
+        "v_base": 1
+      },
+      "death_rules": {
+        "1014": [
+          "求饶",
+          "被杖责",
+          "被杖责",
+          -5,
+          "杖毙"
+        ],
+        "1011": [
+          "反咬那个告发你的人",
+          "stain_偷窃",
+          "stain_偷窃",
+          -10,
+          "被反噬"
+        ],
+        "1041": [
+          "干",
+          "stain_盗窃",
+          "stain_盗窃",
+          -15,
+          "被告发"
+        ],
+        "1021": [
+          "再听一会儿",
+          "被察觉偷听",
+          "被察觉偷听",
+          -5,
+          "被灭口"
+        ]
+      },
+      "events": [
+        {
+          "id": 1001,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1002,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1003,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1004,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1005,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1006,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1010,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1011,
+          "weight": 8,
+          "once": false
+        },
+        {
+          "id": 1012,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1013,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1014,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1020,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1021,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1022,
+          "weight": 15,
+          "once": false
+        },
+        {
+          "id": 1023,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1024,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1025,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1030,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1031,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1032,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1040,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1041,
+          "weight": 7,
+          "once": false
+        },
+        {
+          "id": 1042,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1050,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1060,
+          "weight": 5,
+          "once": true
+        },
+        {
+          "id": 1070,
+          "weight": 3,
+          "once": true
+        }
+      ],
+      "overall": {
+        "games": 12000,
+        "death_rate": 0.0155,
+        "checked_success_rate": 0.5393027785172834,
+        "checked_partial_rate": 0.2624458798638064,
+        "checked_failure_rate": 0.19825134161891017,
+        "rep_mean": -5.486083333333333,
+        "rep_p10": -44,
+        "rep_p50": -5,
+        "rep_p90": 32,
+        "rumor_full_rate": 0.11991666666666667,
+        "e1042_rate": 0.46075,
+        "e1060_rate": 0.006833333333333334
+      },
+      "death_causes": {
+        "被告发": 135,
+        "被反噬": 7,
+        "杖毙": 26,
+        "被灭口": 18
+      },
+      "witnesses": {
+        "被告发": {
+          "seed": 20261152,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1010,
+              "module": "punish",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 7,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1002,
+              "module": "duty",
+              "V": 4,
+              "D": 3.4499999999999997,
+              "res": "S",
+              "REP": 8,
+              "SIL": 9,
+              "VIT": 4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 2,
+              "SIL": 11,
+              "VIT": 4,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 0,
+              "SIL": 13,
+              "VIT": 4,
+              "choice": "低头说不敢当",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 15,
+              "VIT": 4,
+              "choice": "凑近听",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -16,
+              "SIL": 47,
+              "VIT": 1,
+              "choice": "干",
+              "flags": [
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1011,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -22,
+              "SIL": 49,
+              "VIT": -1,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1001,
+              "module": "duty",
+              "V": 0,
+              "D": 5.75,
+              "res": "F",
+              "REP": -24,
+              "SIL": 51,
+              "VIT": -2,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1014,
+              "module": "punish",
+              "V": 0,
+              "D": 9.2,
+              "res": "F",
+              "REP": -28,
+              "SIL": 53,
+              "VIT": -7,
+              "choice": "咬住袖子不吭声",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 54,
+              "VIT": -6,
+              "choice": "拿一两买点好的",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 56,
+              "VIT": -6,
+              "choice": "不干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 58,
+              "VIT": -6,
+              "choice": "不问了",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -36,
+              "SIL": 60,
+              "VIT": -6,
+              "choice": "自证清白",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -36,
+              "SIL": 62,
+              "VIT": -6,
+              "choice": "咽下去",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -46,
+              "SIL": 64,
+              "VIT": -9,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 16,
+              "event": 1041,
+              "module": "money",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -60,
+              "SIL": 96,
+              "VIT": -12,
+              "choice": "干",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被反噬": {
+          "seed": 20261238,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1011,
+              "module": "punish",
+              "V": 3,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 4,
+              "SIL": 7,
+              "VIT": 1,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 4,
+              "SIL": 9,
+              "VIT": 1,
+              "choice": "走开",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1050,
+              "module": "encounter",
+              "V": 5,
+              "D": 9.2,
+              "res": "F",
+              "REP": -4,
+              "SIL": 11,
+              "VIT": 1,
+              "choice": "把茶放稳，多留半息",
+              "flags": [
+                "enemy_gugu",
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1013,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 2,
+              "SIL": 13,
+              "VIT": -1,
+              "choice": "把那份让给年纪小的",
+              "flags": [
+                "enemy_gugu",
+                "stain_偷窃",
+                "心软"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1001,
+              "module": "duty",
+              "V": 0,
+              "D": 5.75,
+              "res": "F",
+              "REP": 0,
+              "SIL": 15,
+              "VIT": -2,
+              "choice": "咬牙站到底",
+              "flags": [
+                "enemy_gugu",
+                "stain_偷窃",
+                "心软"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 3,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 17,
+              "VIT": -2,
+              "choice": "凑近听",
+              "flags": [
+                "enemy_gugu",
+                "stain_偷窃",
+                "心软"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -2,
+              "SIL": 19,
+              "VIT": -2,
+              "choice": "不问了",
+              "flags": [
+                "enemy_gugu",
+                "stain_偷窃",
+                "心软"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1004,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -9,
+              "SIL": 21,
+              "VIT": -2,
+              "choice": "偷偷看一眼",
+              "flags": [
+                "enemy_deifei",
+                "enemy_gugu",
+                "stain_偷窃",
+                "心软"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1002,
+              "module": "duty",
+              "V": -1,
+              "D": 3.4499999999999997,
+              "res": "F",
+              "REP": -9,
+              "SIL": 23,
+              "VIT": -3,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "enemy_deifei",
+                "enemy_gugu",
+                "stain_偷窃",
+                "心软"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -19,
+              "SIL": 25,
+              "VIT": -6,
+              "choice": "反咬那个告发你的人",
+              "flags": [
+                "enemy_deifei",
+                "enemy_gugu",
+                "stain_偷窃",
+                "心软",
+                "被杖责"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "杖毙": {
+          "seed": 20261312,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1011,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 14,
+              "SIL": 7,
+              "VIT": 0,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1041,
+              "module": "money",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 39,
+              "VIT": -3,
+              "choice": "干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1002,
+              "module": "duty",
+              "V": -2,
+              "D": 3.4499999999999997,
+              "res": "F",
+              "REP": 0,
+              "SIL": 41,
+              "VIT": -4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -6,
+              "SIL": 43,
+              "VIT": -4,
+              "choice": "顺势讨个差事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1012,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -13,
+              "SIL": 45,
+              "VIT": -6,
+              "choice": "说出来",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1003,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -19,
+              "SIL": 47,
+              "VIT": -6,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1001,
+              "module": "duty",
+              "V": -5,
+              "D": 5.75,
+              "res": "F",
+              "REP": -21,
+              "SIL": 49,
+              "VIT": -7,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1014,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -28,
+              "SIL": 51,
+              "VIT": -11,
+              "choice": "求饶",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被灭口": {
+          "seed": 20261770,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 10,
+              "SIL": 6,
+              "VIT": 5,
+              "choice": "拿一两买点好的",
+              "flags": [],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1010,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 8,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 6,
+              "SIL": 10,
+              "VIT": 3,
+              "choice": "不干",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 2,
+              "SIL": 12,
+              "VIT": 3,
+              "choice": "站着听完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1013,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 4,
+              "SIL": 14,
+              "VIT": 2,
+              "choice": "忍着",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 16,
+              "VIT": 1,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1030,
+              "module": "favor",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -7,
+              "SIL": 18,
+              "VIT": -1,
+              "choice": "答应",
+              "flags": [
+                "owe_cuier",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1002,
+              "module": "duty",
+              "V": 5,
+              "D": 4.6,
+              "res": "S",
+              "REP": -6,
+              "SIL": 20,
+              "VIT": -1,
+              "choice": "跪下认错",
+              "flags": [
+                "owe_cuier",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1031,
+              "module": "favor",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -10,
+              "SIL": 7,
+              "VIT": -1,
+              "choice": "给十五两",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1004,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -12,
+              "SIL": 9,
+              "VIT": -1,
+              "choice": "跪下请安，不多看",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1023,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -19,
+              "SIL": 11,
+              "VIT": -1,
+              "choice": "编个理由",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -19,
+              "SIL": 13,
+              "VIT": -1,
+              "choice": "咽下去",
+              "flags": [
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": -21,
+              "SIL": 15,
+              "VIT": -1,
+              "choice": "听她们说完",
+              "flags": [
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -25,
+              "SIL": 17,
+              "VIT": -3,
+              "choice": "替",
+              "flags": [
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -35,
+              "SIL": 19,
+              "VIT": -6,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "know_自己被议论",
+                "owe_cuier",
+                "owe_li_gonggong",
+                "stain_藏物",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        }
+      },
+      "by_strategy": {
+        "random": {
+          "games": 4000,
+          "death_rate": 0.02475,
+          "checked_success_rate": 0.41683379425362577,
+          "checked_partial_rate": 0.24997361143363803,
+          "checked_failure_rate": 0.3331925943127362,
+          "rep_mean": -13.70875,
+          "rep_p10": -45,
+          "rep_p50": -14,
+          "rep_p90": 18,
+          "rumor_full_rate": 0.069,
+          "e1042_rate": 0.46775,
+          "e1060_rate": 0.0015
+        },
+        "balanced": {
+          "games": 4000,
+          "death_rate": 0.02175,
+          "checked_success_rate": 0.3152112022606972,
+          "checked_partial_rate": 0.4516965773213269,
+          "checked_failure_rate": 0.23309222041797592,
+          "rep_mean": -25.24875,
+          "rep_p10": -51,
+          "rep_p50": -26,
+          "rep_p90": 1,
+          "rumor_full_rate": 0.04025,
+          "e1042_rate": 0.44325,
+          "e1060_rate": 0
+        },
+        "focused": {
+          "games": 4000,
+          "death_rate": 0,
+          "checked_success_rate": 0.8818978102189781,
+          "checked_partial_rate": 0.08761209593326381,
+          "checked_failure_rate": 0.030490093847758082,
+          "rep_mean": 22.49925,
+          "rep_p10": 4,
+          "rep_p50": 23,
+          "rep_p90": 41,
+          "rumor_full_rate": 0.2505,
+          "e1042_rate": 0.47125,
+          "e1060_rate": 0.019
+        }
+      },
+      "by_origin": {
+        "上三旗包衣": {
+          "games": 3000,
+          "death_rate": 0.008333333333333333,
+          "checked_success_rate": 0.6023246738766863,
+          "checked_partial_rate": 0.22477422232132901,
+          "checked_failure_rate": 0.17290110380198462,
+          "rep_mean": 0.6313333333333333,
+          "rep_p10": -36,
+          "rep_p50": 2,
+          "rep_p90": 36,
+          "rumor_full_rate": 0.13233333333333333,
+          "e1042_rate": 0.473,
+          "e1060_rate": 0.008666666666666666
+        },
+        "汉军旗": {
+          "games": 3000,
+          "death_rate": 0.015666666666666666,
+          "checked_success_rate": 0.5005626512125133,
+          "checked_partial_rate": 0.2802284363922804,
+          "checked_failure_rate": 0.2192089123952062,
+          "rep_mean": 0.7293333333333333,
+          "rep_p10": -36,
+          "rep_p50": -1,
+          "rep_p90": 38,
+          "rumor_full_rate": 0.09166666666666666,
+          "e1042_rate": 0.4716666666666667,
+          "e1060_rate": 0.01633333333333333
+        },
+        "蒙古下五旗": {
+          "games": 3000,
+          "death_rate": 0.02033333333333333,
+          "checked_success_rate": 0.4979916341172886,
+          "checked_partial_rate": 0.2922518629324912,
+          "checked_failure_rate": 0.20975650295022022,
+          "rep_mean": -12.460333333333333,
+          "rep_p10": -51,
+          "rep_p50": -13,
+          "rep_p90": 27,
+          "rumor_full_rate": 0.089,
+          "e1042_rate": 0.44233333333333336,
+          "e1060_rate": 0.0023333333333333335
+        },
+        "罪臣之女": {
+          "games": 3000,
+          "death_rate": 0.017666666666666667,
+          "checked_success_rate": 0.556549393758696,
+          "checked_partial_rate": 0.25232132208876396,
+          "checked_failure_rate": 0.19112928415253996,
+          "rep_mean": -10.844666666666667,
+          "rep_p10": -46,
+          "rep_p50": -10,
+          "rep_p90": 21,
+          "rumor_full_rate": 0.16666666666666666,
+          "e1042_rate": 0.456,
+          "e1060_rate": 0
+        }
+      }
+    },
+    "攒钱事件权重5": {
+      "configuration": {
+        "desc": "★ 21 点 + V基准1 + D×1.15 + REP×0.7 + 流言15+10 + 修法2 双门槛死亡",
+        "alloc": 21,
+        "d_scale": 1.15,
+        "hidden_mod": false,
+        "rep_scale": 0.7,
+        "rumor_w": 15,
+        "v_base": 1
+      },
+      "death_rules": {
+        "1014": [
+          "求饶",
+          "被杖责",
+          "被杖责",
+          -15,
+          "杖毙"
+        ],
+        "1011": [
+          "反咬那个告发你的人",
+          "stain_偷窃",
+          "stain_偷窃",
+          -20,
+          "被反噬"
+        ],
+        "1041": [
+          "干",
+          "stain_盗窃",
+          "stain_盗窃",
+          -25,
+          "被告发"
+        ],
+        "1021": [
+          "再听一会儿",
+          "被察觉偷听",
+          "被察觉偷听",
+          -15,
+          "被灭口"
+        ]
+      },
+      "events": [
+        {
+          "id": 1001,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1002,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1003,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1004,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1005,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1006,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1010,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1011,
+          "weight": 8,
+          "once": false
+        },
+        {
+          "id": 1012,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1013,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1014,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1020,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1021,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1022,
+          "weight": 15,
+          "once": false
+        },
+        {
+          "id": 1023,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1024,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1025,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1030,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1031,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1032,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1040,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1041,
+          "weight": 7,
+          "once": false
+        },
+        {
+          "id": 1042,
+          "weight": 5,
+          "once": true
+        },
+        {
+          "id": 1050,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1060,
+          "weight": 5,
+          "once": true
+        },
+        {
+          "id": 1070,
+          "weight": 3,
+          "once": true
+        }
+      ],
+      "overall": {
+        "games": 12000,
+        "death_rate": 0.014916666666666667,
+        "checked_success_rate": 0.5393441476716543,
+        "checked_partial_rate": 0.2616836806041113,
+        "checked_failure_rate": 0.19897217172423437,
+        "rep_mean": -5.594166666666666,
+        "rep_p10": -44,
+        "rep_p50": -5,
+        "rep_p90": 32,
+        "rumor_full_rate": 0.12,
+        "e1042_rate": 0.40475,
+        "e1060_rate": 0.006666666666666667
+      },
+      "death_causes": {
+        "被告发": 136,
+        "杖毙": 26,
+        "被灭口": 13,
+        "被反噬": 4
+      },
+      "witnesses": {
+        "被告发": {
+          "seed": 20261152,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1010,
+              "module": "punish",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 7,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1002,
+              "module": "duty",
+              "V": 4,
+              "D": 3.4499999999999997,
+              "res": "S",
+              "REP": 8,
+              "SIL": 9,
+              "VIT": 4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 2,
+              "SIL": 11,
+              "VIT": 4,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 0,
+              "SIL": 13,
+              "VIT": 4,
+              "choice": "低头说不敢当",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 15,
+              "VIT": 4,
+              "choice": "凑近听",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -16,
+              "SIL": 47,
+              "VIT": 1,
+              "choice": "干",
+              "flags": [
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1011,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -22,
+              "SIL": 49,
+              "VIT": -1,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1001,
+              "module": "duty",
+              "V": 0,
+              "D": 5.75,
+              "res": "F",
+              "REP": -24,
+              "SIL": 51,
+              "VIT": -2,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1014,
+              "module": "punish",
+              "V": 0,
+              "D": 9.2,
+              "res": "F",
+              "REP": -28,
+              "SIL": 53,
+              "VIT": -7,
+              "choice": "咬住袖子不吭声",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 54,
+              "VIT": -6,
+              "choice": "拿一两买点好的",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 56,
+              "VIT": -6,
+              "choice": "不干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -28,
+              "SIL": 58,
+              "VIT": -6,
+              "choice": "不问了",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -36,
+              "SIL": 60,
+              "VIT": -6,
+              "choice": "自证清白",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -36,
+              "SIL": 62,
+              "VIT": -6,
+              "choice": "咽下去",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -46,
+              "SIL": 64,
+              "VIT": -9,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 16,
+              "event": 1041,
+              "module": "money",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -60,
+              "SIL": 96,
+              "VIT": -12,
+              "choice": "干",
+              "flags": [
+                "enemy_guifei",
+                "stain_偷窃",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "杖毙": {
+          "seed": 20261312,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1011,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 14,
+              "SIL": 7,
+              "VIT": 0,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1041,
+              "module": "money",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 39,
+              "VIT": -3,
+              "choice": "干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1002,
+              "module": "duty",
+              "V": -2,
+              "D": 3.4499999999999997,
+              "res": "F",
+              "REP": 0,
+              "SIL": 41,
+              "VIT": -4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1006,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -6,
+              "SIL": 43,
+              "VIT": -4,
+              "choice": "顺势讨个差事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1012,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -13,
+              "SIL": 45,
+              "VIT": -6,
+              "choice": "说出来",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1003,
+              "module": "duty",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -19,
+              "SIL": 47,
+              "VIT": -6,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1001,
+              "module": "duty",
+              "V": -5,
+              "D": 5.75,
+              "res": "F",
+              "REP": -21,
+              "SIL": 49,
+              "VIT": -7,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1014,
+              "module": "punish",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -28,
+              "SIL": 51,
+              "VIT": -11,
+              "choice": "求饶",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "锋芒太露",
+                "顶撞过姑姑"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被灭口": {
+          "seed": 20261770,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 10,
+              "SIL": 6,
+              "VIT": 5,
+              "choice": "拿一两买点好的",
+              "flags": [],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1010,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 8,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1041,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 6,
+              "SIL": 10,
+              "VIT": 3,
+              "choice": "不干",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 2,
+              "SIL": 12,
+              "VIT": 3,
+              "choice": "站着听完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1013,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 4,
+              "SIL": 14,
+              "VIT": 2,
+              "choice": "忍着",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 16,
+              "VIT": 1,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -2,
+              "SIL": 15,
+              "VIT": 1,
+              "choice": "花三两问旧事",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1002,
+              "module": "duty",
+              "V": 5,
+              "D": 4.6,
+              "res": "S",
+              "REP": -1,
+              "SIL": 17,
+              "VIT": 1,
+              "choice": "跪下认错",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1031,
+              "module": "favor",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -5,
+              "SIL": 4,
+              "VIT": 1,
+              "choice": "给十五两",
+              "flags": [
+                "owe_li_gonggong",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1004,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -7,
+              "SIL": 6,
+              "VIT": 1,
+              "choice": "跪下请安，不多看",
+              "flags": [
+                "owe_li_gonggong",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1023,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -14,
+              "SIL": 8,
+              "VIT": 1,
+              "choice": "编个理由",
+              "flags": [
+                "owe_li_gonggong",
+                "被察觉偷听",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1014,
+              "module": "punish",
+              "V": 2,
+              "D": 9.2,
+              "res": "F",
+              "REP": -18,
+              "SIL": 10,
+              "VIT": -4,
+              "choice": "咬住袖子不吭声",
+              "flags": [
+                "owe_li_gonggong",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": -24,
+              "SIL": 12,
+              "VIT": -4,
+              "choice": "听她们说完",
+              "flags": [
+                "owe_li_gonggong",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1006,
+              "module": "duty",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": -18,
+              "SIL": 14,
+              "VIT": -4,
+              "choice": "低头说不敢当",
+              "flags": [
+                "owe_li_gonggong",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -28,
+              "SIL": 16,
+              "VIT": -7,
+              "choice": "再听一会儿",
+              "flags": [
+                "enemy_guifei",
+                "owe_li_gonggong",
+                "被察觉偷听",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被反噬": {
+          "seed": 20262026,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "F",
+              "REP": 16,
+              "SIL": 7,
+              "VIT": 6,
+              "choice": "站着听完",
+              "flags": [],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 8,
+              "SIL": 9,
+              "VIT": 6,
+              "choice": "自证清白",
+              "flags": [
+                "stain_偷窃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1014,
+              "module": "punish",
+              "V": 6,
+              "D": 9.2,
+              "res": "F",
+              "REP": 4,
+              "SIL": 11,
+              "VIT": 1,
+              "choice": "咬住袖子不吭声",
+              "flags": [
+                "stain_偷窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 13,
+              "VIT": 1,
+              "choice": "听她们说完",
+              "flags": [
+                "stain_偷窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -6,
+              "SIL": 15,
+              "VIT": 0,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "stain_偷窃",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1042,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -6,
+              "SIL": 2,
+              "VIT": 0,
+              "choice": "寄回家",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1010,
+              "module": "punish",
+              "V": 0,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -10,
+              "SIL": 4,
+              "VIT": -2,
+              "choice": "咬牙跪完",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1001,
+              "module": "duty",
+              "V": -1,
+              "D": 5.75,
+              "res": "F",
+              "REP": -12,
+              "SIL": 6,
+              "VIT": -3,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1004,
+              "module": "duty",
+              "V": 9,
+              "D": 5.75,
+              "res": "S",
+              "REP": -8,
+              "SIL": 8,
+              "VIT": -3,
+              "choice": "跪下请安，不多看",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -12,
+              "SIL": 10,
+              "VIT": -4,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1002,
+              "module": "duty",
+              "V": 9,
+              "D": 4.6,
+              "res": "S",
+              "REP": -11,
+              "SIL": 12,
+              "VIT": -4,
+              "choice": "跪下认错",
+              "flags": [
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1025,
+              "module": "eavesdrop",
+              "V": 7,
+              "D": 5.75,
+              "res": "S",
+              "REP": -11,
+              "SIL": 11,
+              "VIT": -4,
+              "choice": "花三两问旧事",
+              "flags": [
+                "rumor_1",
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1003,
+              "module": "duty",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -13,
+              "SIL": 13,
+              "VIT": -4,
+              "choice": "不替",
+              "flags": [
+                "rumor_1",
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1011,
+              "module": "punish",
+              "V": 8,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -23,
+              "SIL": 15,
+              "VIT": -7,
+              "choice": "反咬那个告发你的人",
+              "flags": [
+                "rumor_1",
+                "stain_偷窃",
+                "被杖责",
+                "被记一笔",
+                "见过德妃",
+                "顾家"
+              ],
+              "dead": true
+            }
+          ]
+        }
+      },
+      "by_strategy": {
+        "random": {
+          "games": 4000,
+          "death_rate": 0.02275,
+          "checked_success_rate": 0.41638246810660606,
+          "checked_partial_rate": 0.24942107700728391,
+          "checked_failure_rate": 0.33419645488611005,
+          "rep_mean": -13.8535,
+          "rep_p10": -45,
+          "rep_p50": -14,
+          "rep_p90": 17,
+          "rumor_full_rate": 0.069,
+          "e1042_rate": 0.41175,
+          "e1060_rate": 0.00125
+        },
+        "balanced": {
+          "games": 4000,
+          "death_rate": 0.022,
+          "checked_success_rate": 0.3157606636068887,
+          "checked_partial_rate": 0.45022948334666724,
+          "checked_failure_rate": 0.23400985304644406,
+          "rep_mean": -25.353,
+          "rep_p10": -51,
+          "rep_p50": -26,
+          "rep_p90": 1,
+          "rumor_full_rate": 0.03975,
+          "e1042_rate": 0.38775,
+          "e1060_rate": 0
+        },
+        "focused": {
+          "games": 4000,
+          "death_rate": 0,
+          "checked_success_rate": 0.8821324448146606,
+          "checked_partial_rate": 0.08731778425655977,
+          "checked_failure_rate": 0.030549770928779675,
+          "rep_mean": 22.424,
+          "rep_p10": 4,
+          "rep_p50": 22,
+          "rep_p90": 41,
+          "rumor_full_rate": 0.25125,
+          "e1042_rate": 0.41475,
+          "e1060_rate": 0.01875
+        }
+      },
+      "by_origin": {
+        "上三旗包衣": {
+          "games": 3000,
+          "death_rate": 0.008,
+          "checked_success_rate": 0.6016795973415645,
+          "checked_partial_rate": 0.22499374322182364,
+          "checked_failure_rate": 0.17332665943661188,
+          "rep_mean": 0.434,
+          "rep_p10": -37,
+          "rep_p50": 2,
+          "rep_p90": 36,
+          "rumor_full_rate": 0.13166666666666665,
+          "e1042_rate": 0.416,
+          "e1060_rate": 0.008333333333333333
+        },
+        "汉军旗": {
+          "games": 3000,
+          "death_rate": 0.014666666666666666,
+          "checked_success_rate": 0.5011795764758749,
+          "checked_partial_rate": 0.2782957928439027,
+          "checked_failure_rate": 0.22052463068022243,
+          "rep_mean": 0.6683333333333333,
+          "rep_p10": -36,
+          "rep_p50": -1,
+          "rep_p90": 38,
+          "rumor_full_rate": 0.09133333333333334,
+          "e1042_rate": 0.4103333333333333,
+          "e1060_rate": 0.016
+        },
+        "蒙古下五旗": {
+          "games": 3000,
+          "death_rate": 0.018,
+          "checked_success_rate": 0.4984098011560054,
+          "checked_partial_rate": 0.2914073951160154,
+          "checked_failure_rate": 0.2101828037279792,
+          "rep_mean": -12.492,
+          "rep_p10": -52,
+          "rep_p50": -13,
+          "rep_p90": 27,
+          "rumor_full_rate": 0.09,
+          "e1042_rate": 0.397,
+          "e1060_rate": 0.0023333333333333335
+        },
+        "罪臣之女": {
+          "games": 3000,
+          "death_rate": 0.019,
+          "checked_success_rate": 0.5562701875672919,
+          "checked_partial_rate": 0.25185583951946505,
+          "checked_failure_rate": 0.19187397291324304,
+          "rep_mean": -10.987,
+          "rep_p10": -46,
+          "rep_p50": -10,
+          "rep_p90": 21,
+          "rumor_full_rate": 0.167,
+          "e1042_rate": 0.39566666666666667,
+          "e1060_rate": 0
+        }
+      }
+    },
+    "仅一个流言来源": {
+      "configuration": {
+        "desc": "★ 21 点 + V基准1 + D×1.15 + REP×0.7 + 流言15+10 + 修法2 双门槛死亡",
+        "alloc": 21,
+        "d_scale": 1.15,
+        "hidden_mod": false,
+        "rep_scale": 0.7,
+        "rumor_w": 15,
+        "v_base": 1
+      },
+      "death_rules": {
+        "1014": [
+          "求饶",
+          "被杖责",
+          "被杖责",
+          -15,
+          "杖毙"
+        ],
+        "1011": [
+          "反咬那个告发你的人",
+          "stain_偷窃",
+          "stain_偷窃",
+          -20,
+          "被反噬"
+        ],
+        "1041": [
+          "干",
+          "stain_盗窃",
+          "stain_盗窃",
+          -25,
+          "被告发"
+        ],
+        "1021": [
+          "再听一会儿",
+          "被察觉偷听",
+          "被察觉偷听",
+          -15,
+          "被灭口"
+        ]
+      },
+      "events": [
+        {
+          "id": 1001,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1002,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1003,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1004,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1005,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1006,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1010,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1011,
+          "weight": 8,
+          "once": false
+        },
+        {
+          "id": 1012,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1013,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1014,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1020,
+          "weight": 10,
+          "once": true
+        },
+        {
+          "id": 1021,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1022,
+          "weight": 15,
+          "once": false
+        },
+        {
+          "id": 1023,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1024,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1030,
+          "weight": 9,
+          "once": true
+        },
+        {
+          "id": 1031,
+          "weight": 8,
+          "once": true
+        },
+        {
+          "id": 1032,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1040,
+          "weight": 10,
+          "once": false
+        },
+        {
+          "id": 1041,
+          "weight": 7,
+          "once": false
+        },
+        {
+          "id": 1042,
+          "weight": 6,
+          "once": true
+        },
+        {
+          "id": 1050,
+          "weight": 4,
+          "once": true
+        },
+        {
+          "id": 1060,
+          "weight": 5,
+          "once": true
+        },
+        {
+          "id": 1070,
+          "weight": 3,
+          "once": true
+        }
+      ],
+      "overall": {
+        "games": 12000,
+        "death_rate": 0.016583333333333332,
+        "checked_success_rate": 0.5313924817829938,
+        "checked_partial_rate": 0.2655275011364106,
+        "checked_failure_rate": 0.20308001708059562,
+        "rep_mean": -5.838916666666667,
+        "rep_p10": -46,
+        "rep_p50": -6,
+        "rep_p90": 33,
+        "rumor_full_rate": 0.029166666666666667,
+        "e1042_rate": 0.5160833333333333,
+        "e1060_rate": 0.008666666666666666
+      },
+      "death_causes": {
+        "被告发": 141,
+        "被灭口": 24,
+        "杖毙": 29,
+        "被反噬": 5
+      },
+      "witnesses": {
+        "被告发": {
+          "seed": 20261152,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1010,
+              "module": "punish",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 7,
+              "VIT": 3,
+              "choice": "咬牙跪完",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1002,
+              "module": "duty",
+              "V": 4,
+              "D": 3.4499999999999997,
+              "res": "S",
+              "REP": 8,
+              "SIL": 9,
+              "VIT": 4,
+              "choice": "先捡碎片，再领罪",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1003,
+              "module": "duty",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 2,
+              "SIL": 11,
+              "VIT": 4,
+              "choice": "替，但要她答应一件事",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1004,
+              "module": "duty",
+              "V": 5,
+              "D": 5.75,
+              "res": "P",
+              "REP": 0,
+              "SIL": 13,
+              "VIT": 4,
+              "choice": "跪下请安，不多看",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -2,
+              "SIL": 15,
+              "VIT": 4,
+              "choice": "凑近听",
+              "flags": [
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -16,
+              "SIL": 47,
+              "VIT": 1,
+              "choice": "干",
+              "flags": [
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1011,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -22,
+              "SIL": 49,
+              "VIT": -1,
+              "choice": "什么都不说",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1001,
+              "module": "duty",
+              "V": 0,
+              "D": 5.75,
+              "res": "F",
+              "REP": -24,
+              "SIL": 51,
+              "VIT": -2,
+              "choice": "咬牙站到底",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1013,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -22,
+              "SIL": 53,
+              "VIT": -3,
+              "choice": "忍着",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -22,
+              "SIL": 54,
+              "VIT": -2,
+              "choice": "拿一两买点好的",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1042,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -22,
+              "SIL": 56,
+              "VIT": -2,
+              "choice": "留着，再等等",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "沉得住气",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1014,
+              "module": "punish",
+              "V": 7,
+              "D": 6.8999999999999995,
+              "res": "S",
+              "REP": -26,
+              "SIL": 58,
+              "VIT": -3,
+              "choice": "求饶",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "沉得住气",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1011,
+              "module": "punish",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -34,
+              "SIL": 60,
+              "VIT": -3,
+              "choice": "自证清白",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "沉得住气",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1012,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -34,
+              "SIL": 62,
+              "VIT": -3,
+              "choice": "咽下去",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "沉得住气",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 15,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -38,
+              "SIL": 64,
+              "VIT": -4,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "沉得住气",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 16,
+              "event": 1041,
+              "module": "money",
+              "V": 7,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -52,
+              "SIL": 96,
+              "VIT": -7,
+              "choice": "干",
+              "flags": [
+                "stain_偷窃",
+                "stain_盗窃",
+                "沉得住气",
+                "被杖责",
+                "被记一笔"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被灭口": {
+          "seed": 20261170,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1030,
+              "module": "favor",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 6,
+              "SIL": 7,
+              "VIT": 6,
+              "choice": "拒绝",
+              "flags": [
+                "cuier_失望"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1003,
+              "module": "duty",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 4,
+              "SIL": 9,
+              "VIT": 6,
+              "choice": "不替",
+              "flags": [
+                "cuier_失望"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 0,
+              "SIL": 11,
+              "VIT": 5,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "cuier_失望"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "P",
+              "REP": -4,
+              "SIL": 13,
+              "VIT": 5,
+              "choice": "站着听完",
+              "flags": [
+                "cuier_失望"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1004,
+              "module": "duty",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": -4,
+              "SIL": 15,
+              "VIT": 5,
+              "choice": "偷偷看一眼",
+              "flags": [
+                "cuier_失望",
+                "know_deifei_face",
+                "见过德妃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1031,
+              "module": "favor",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -11,
+              "SIL": 17,
+              "VIT": 3,
+              "choice": "说自己没钱",
+              "flags": [
+                "cuier_失望",
+                "enemy_li_gonggong",
+                "know_deifei_face",
+                "见过德妃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1012,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -18,
+              "SIL": 19,
+              "VIT": 1,
+              "choice": "说出来",
+              "flags": [
+                "cuier_失望",
+                "enemy_li_gonggong",
+                "know_deifei_face",
+                "见过德妃",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1023,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -25,
+              "SIL": 21,
+              "VIT": 1,
+              "choice": "编个理由",
+              "flags": [
+                "cuier_失望",
+                "enemy_li_gonggong",
+                "know_deifei_face",
+                "被察觉偷听",
+                "见过德妃",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -39,
+              "SIL": 53,
+              "VIT": -2,
+              "choice": "干",
+              "flags": [
+                "cuier_失望",
+                "enemy_li_gonggong",
+                "know_deifei_face",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "见过德妃",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": -39,
+              "SIL": 55,
+              "VIT": -2,
+              "choice": "凑近听",
+              "flags": [
+                "cuier_失望",
+                "enemy_li_gonggong",
+                "know_deifei_face",
+                "rumor_1",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "见过德妃",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1021,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -49,
+              "SIL": 57,
+              "VIT": -5,
+              "choice": "再听一会儿",
+              "flags": [
+                "cuier_失望",
+                "enemy_guifei",
+                "enemy_li_gonggong",
+                "know_deifei_face",
+                "rumor_1",
+                "stain_盗窃",
+                "被察觉偷听",
+                "被杖责",
+                "见过德妃",
+                "顶撞过姑姑"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "杖毙": {
+          "seed": 20261297,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1030,
+              "module": "favor",
+              "V": 4,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 18,
+              "SIL": 7,
+              "VIT": 3,
+              "choice": "答应",
+              "flags": [
+                "owe_cuier",
+                "stain_藏物"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 4,
+              "SIL": 39,
+              "VIT": 0,
+              "choice": "干",
+              "flags": [
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 10,
+              "SIL": 40,
+              "VIT": 0,
+              "choice": "送一两给翠儿",
+              "flags": [
+                "ally_cuier",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1012,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": 3,
+              "SIL": 42,
+              "VIT": -2,
+              "choice": "说出来",
+              "flags": [
+                "ally_cuier",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1003,
+              "module": "duty",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -1,
+              "SIL": 44,
+              "VIT": -4,
+              "choice": "替",
+              "flags": [
+                "ally_cuier",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -5,
+              "SIL": 46,
+              "VIT": -5,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "ally_cuier",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -12,
+              "SIL": 48,
+              "VIT": -5,
+              "choice": "推门进去",
+              "flags": [
+                "ally_cuier",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1004,
+              "module": "duty",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -19,
+              "SIL": 50,
+              "VIT": -5,
+              "choice": "偷偷看一眼",
+              "flags": [
+                "ally_cuier",
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1020,
+              "module": "eavesdrop",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -19,
+              "SIL": 52,
+              "VIT": -5,
+              "choice": "走开",
+              "flags": [
+                "ally_cuier",
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1013,
+              "module": "punish",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": -17,
+              "SIL": 54,
+              "VIT": -6,
+              "choice": "忍着",
+              "flags": [
+                "ally_cuier",
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "F",
+              "REP": -19,
+              "SIL": 56,
+              "VIT": -6,
+              "choice": "凑近听",
+              "flags": [
+                "ally_cuier",
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -33,
+              "SIL": 88,
+              "VIT": 1,
+              "choice": "干",
+              "flags": [
+                "ally_cuier",
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "命硬救回",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1010,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -40,
+              "SIL": 75,
+              "VIT": 1,
+              "choice": "偷偷求情",
+              "flags": [
+                "ally_cuier",
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "命硬救回",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": false
+            },
+            {
+              "step": 14,
+              "event": 1014,
+              "module": "punish",
+              "V": 5,
+              "D": 6.8999999999999995,
+              "res": "F",
+              "REP": -47,
+              "SIL": 77,
+              "VIT": -3,
+              "choice": "求饶",
+              "flags": [
+                "ally_cuier",
+                "enemy_deifei",
+                "enemy_tongwu",
+                "owe_cuier",
+                "stain_盗窃",
+                "stain_藏物",
+                "命硬救回",
+                "被杖责",
+                "顶撞过姑姑"
+              ],
+              "dead": true
+            }
+          ]
+        },
+        "被反噬": {
+          "seed": 20261544,
+          "origin": "上三旗包衣",
+          "strategy": "random",
+          "log": [
+            {
+              "step": 1,
+              "event": 1040,
+              "module": "money",
+              "V": null,
+              "D": null,
+              "res": "S",
+              "REP": 10,
+              "SIL": 7,
+              "VIT": 3,
+              "choice": "一文不动，攒着",
+              "flags": [
+                "在攒钱"
+              ],
+              "dead": false
+            },
+            {
+              "step": 2,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 6,
+              "SIL": 9,
+              "VIT": 2,
+              "choice": "问她，那个女人是谁",
+              "flags": [
+                "在攒钱"
+              ],
+              "dead": false
+            },
+            {
+              "step": 3,
+              "event": 1002,
+              "module": "duty",
+              "V": 7,
+              "D": 4.6,
+              "res": "S",
+              "REP": 7,
+              "SIL": 11,
+              "VIT": 2,
+              "choice": "跪下认错",
+              "flags": [
+                "在攒钱"
+              ],
+              "dead": false
+            },
+            {
+              "step": 4,
+              "event": 1010,
+              "module": "punish",
+              "V": 1,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": 3,
+              "SIL": 13,
+              "VIT": 0,
+              "choice": "咬牙跪完",
+              "flags": [
+                "在攒钱",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 5,
+              "event": 1041,
+              "module": "money",
+              "V": 5,
+              "D": 9.2,
+              "res": "F",
+              "REP": -7,
+              "SIL": 15,
+              "VIT": 0,
+              "choice": "干，但要更多",
+              "flags": [
+                "enemy_tongwu",
+                "在攒钱",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 6,
+              "event": 1001,
+              "module": "duty",
+              "V": 1,
+              "D": 5.75,
+              "res": "F",
+              "REP": -9,
+              "SIL": 17,
+              "VIT": -1,
+              "choice": "咬牙站到底",
+              "flags": [
+                "enemy_tongwu",
+                "在攒钱",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 7,
+              "event": 1011,
+              "module": "punish",
+              "V": 5,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -17,
+              "SIL": 19,
+              "VIT": -1,
+              "choice": "自证清白",
+              "flags": [
+                "enemy_tongwu",
+                "stain_偷窃",
+                "在攒钱",
+                "被记一笔"
+              ],
+              "dead": false
+            },
+            {
+              "step": 8,
+              "event": 1004,
+              "module": "duty",
+              "V": 6,
+              "D": 5.75,
+              "res": "S",
+              "REP": -17,
+              "SIL": 21,
+              "VIT": -1,
+              "choice": "偷偷看一眼",
+              "flags": [
+                "enemy_tongwu",
+                "know_deifei_face",
+                "stain_偷窃",
+                "在攒钱",
+                "被记一笔",
+                "见过德妃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 9,
+              "event": 1014,
+              "module": "punish",
+              "V": 6,
+              "D": 6.8999999999999995,
+              "res": "P",
+              "REP": -24,
+              "SIL": 23,
+              "VIT": -5,
+              "choice": "求饶",
+              "flags": [
+                "enemy_tongwu",
+                "know_deifei_face",
+                "stain_偷窃",
+                "在攒钱",
+                "被杖责",
+                "被记一笔",
+                "见过德妃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 10,
+              "event": 1022,
+              "module": "eavesdrop",
+              "V": 4,
+              "D": 5.75,
+              "res": "P",
+              "REP": -26,
+              "SIL": 25,
+              "VIT": -5,
+              "choice": "凑近听",
+              "flags": [
+                "enemy_tongwu",
+                "know_deifei_face",
+                "stain_偷窃",
+                "在攒钱",
+                "被杖责",
+                "被记一笔",
+                "见过德妃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 11,
+              "event": 1024,
+              "module": "eavesdrop",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -33,
+              "SIL": 27,
+              "VIT": -5,
+              "choice": "推门进去",
+              "flags": [
+                "enemy_tongwu",
+                "know_deifei_face",
+                "stain_偷窃",
+                "在攒钱",
+                "被杖责",
+                "被记一笔",
+                "见过德妃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 12,
+              "event": 1041,
+              "module": "money",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -47,
+              "SIL": 59,
+              "VIT": -8,
+              "choice": "干",
+              "flags": [
+                "enemy_tongwu",
+                "know_deifei_face",
+                "stain_偷窃",
+                "stain_盗窃",
+                "在攒钱",
+                "被杖责",
+                "被记一笔",
+                "见过德妃"
+              ],
+              "dead": false
+            },
+            {
+              "step": 13,
+              "event": 1011,
+              "module": "punish",
+              "V": 6,
+              "D": 8.049999999999999,
+              "res": "F",
+              "REP": -57,
+              "SIL": 61,
+              "VIT": -11,
+              "choice": "反咬那个告发你的人",
+              "flags": [
+                "enemy_tongwu",
+                "know_deifei_face",
+                "stain_偷窃",
+                "stain_盗窃",
+                "在攒钱",
+                "被杖责",
+                "被记一笔",
+                "见过德妃"
+              ],
+              "dead": true
+            }
+          ]
+        }
+      },
+      "by_strategy": {
+        "random": {
+          "games": 4000,
+          "death_rate": 0.0245,
+          "checked_success_rate": 0.41016127026242694,
+          "checked_partial_rate": 0.250777330956428,
+          "checked_failure_rate": 0.33906139878114505,
+          "rep_mean": -14.65475,
+          "rep_p10": -48,
+          "rep_p50": -15,
+          "rep_p90": 17,
+          "rumor_full_rate": 0.02025,
+          "e1042_rate": 0.528,
+          "e1060_rate": 0.0035
+        },
+        "balanced": {
+          "games": 4000,
+          "death_rate": 0.02525,
+          "checked_success_rate": 0.30157449361719735,
+          "checked_partial_rate": 0.45927213291126145,
+          "checked_failure_rate": 0.23915337347154117,
+          "rep_mean": -26.7785,
+          "rep_p10": -53,
+          "rep_p50": -27,
+          "rep_p90": 0,
+          "rumor_full_rate": 0.007,
+          "e1042_rate": 0.495,
+          "e1060_rate": 0
+        },
+        "focused": {
+          "games": 4000,
+          "death_rate": 0,
+          "checked_success_rate": 0.880149735700035,
+          "checked_partial_rate": 0.08755836195725951,
+          "checked_failure_rate": 0.03229190234270553,
+          "rep_mean": 23.9165,
+          "rep_p10": 5,
+          "rep_p50": 24,
+          "rep_p90": 43,
+          "rumor_full_rate": 0.06025,
+          "e1042_rate": 0.52525,
+          "e1060_rate": 0.0225
+        }
+      },
+      "by_origin": {
+        "上三旗包衣": {
+          "games": 3000,
+          "death_rate": 0.009666666666666667,
+          "checked_success_rate": 0.5890201224846894,
+          "checked_partial_rate": 0.23386920384951881,
+          "checked_failure_rate": 0.17711067366579178,
+          "rep_mean": 0.03,
+          "rep_p10": -40,
+          "rep_p50": 1,
+          "rep_p90": 38,
+          "rumor_full_rate": 0.032,
+          "e1042_rate": 0.5253333333333333,
+          "e1060_rate": 0.011
+        },
+        "汉军旗": {
+          "games": 3000,
+          "death_rate": 0.014,
+          "checked_success_rate": 0.49300370554725953,
+          "checked_partial_rate": 0.28126209833526905,
+          "checked_failure_rate": 0.2257341961174714,
+          "rep_mean": 0.48533333333333334,
+          "rep_p10": -39,
+          "rep_p50": -2,
+          "rep_p90": 40,
+          "rumor_full_rate": 0.021,
+          "e1042_rate": 0.531,
+          "e1060_rate": 0.019333333333333334
+        },
+        "蒙古下五旗": {
+          "games": 3000,
+          "death_rate": 0.024,
+          "checked_success_rate": 0.4934411893310013,
+          "checked_partial_rate": 0.2915391342369917,
+          "checked_failure_rate": 0.215019676432007,
+          "rep_mean": -12.604333333333333,
+          "rep_p10": -53,
+          "rep_p50": -14,
+          "rep_p90": 28,
+          "rumor_full_rate": 0.02,
+          "e1042_rate": 0.49166666666666664,
+          "e1060_rate": 0.0033333333333333335
+        },
+        "罪臣之女": {
+          "games": 3000,
+          "death_rate": 0.018666666666666668,
+          "checked_success_rate": 0.5500501896051752,
+          "checked_partial_rate": 0.25540932411331696,
+          "checked_failure_rate": 0.1945404862815079,
+          "rep_mean": -11.266666666666667,
+          "rep_p10": -48,
+          "rep_p50": -10,
+          "rep_p90": 22,
+          "rumor_full_rate": 0.043666666666666666,
+          "e1042_rate": 0.5163333333333333,
+          "e1060_rate": 0.001
+        }
+      }
+    }
+  },
+  "acceptance_passed": true
+}

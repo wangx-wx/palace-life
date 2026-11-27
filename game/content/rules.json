@@ -1,0 +1,47 @@
+{
+  "allocationPoints": 21,
+  "allocationCap": 8,
+  "attributeCap": 10,
+  "reputationMin": -100,
+  "reputationMax": 100,
+  "steps": 16,
+  "cooldown": 5,
+  "salary": 2,
+  "valueBase": 1,
+  "difficultyScale": 1.15,
+  "reputationScale": 0.7,
+  "deathRules": [
+    {
+      "event": 1014,
+      "choice": "求饶",
+      "priorFlag": "被杖责",
+      "punishmentFlag": "被杖责",
+      "threshold": -15,
+      "cause": "杖毙"
+    },
+    {
+      "event": 1011,
+      "choice": "反咬那个告发你的人",
+      "priorFlag": "stain_偷窃",
+      "punishmentFlag": "stain_偷窃",
+      "threshold": -20,
+      "cause": "被反噬"
+    },
+    {
+      "event": 1041,
+      "choice": "干",
+      "priorFlag": "stain_盗窃",
+      "punishmentFlag": "stain_盗窃",
+      "threshold": -25,
+      "cause": "被告发"
+    },
+    {
+      "event": 1021,
+      "choice": "再听一会儿",
+      "priorFlag": "被察觉偷听",
+      "punishmentFlag": "被察觉偷听",
+      "threshold": -15,
+      "cause": "被灭口"
+    }
+  ]
+}

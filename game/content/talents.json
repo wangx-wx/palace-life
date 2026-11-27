@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "天生丽质",
+    "points": 1,
+    "effect": "容+1；御前容貌检定 +1",
+    "price": "被忌惮的代价将在后续故事中生效",
+    "hint": "靠脸开局，但会成为靶子",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "过目成诵",
+    "points": 1,
+    "effect": "才+1；掌事姑姑差事中的书文检定 +1",
+    "price": "—",
+    "hint": "才学路线入门",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "心思细",
+    "points": 1,
+    "effect": "心+1",
+    "price": "—",
+    "hint": "最纯粹的通用加成",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "皮实",
+    "points": 1,
+    "effect": "体+1；罚跪/站立类伤害 −1",
+    "price": "—",
+    "hint": "抗折腾，第一幕最实用",
+    "exclude": [
+      "皮糙肉厚"
+    ],
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "有福人",
+    "points": 1,
+    "effect": "运+1",
+    "price": "—",
+    "hint": "失败时缓冲多一档",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "手巧",
+    "points": 1,
+    "effect": "才+1；针线活的才检定难度 −1",
+    "price": "—",
+    "hint": "针线房出身的最优解",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "嘴甜",
+    "points": 1,
+    "effect": "当差与人情事件的辞令检定 +2",
+    "price": "面对心机≥7 的 NPC 时加成失效",
+    "hint": "讨好路线，但骗不过高手",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "老实",
+    "points": 1,
+    "effect": "起始人缘 +15",
+    "price": "心−1；「被骗/被利用」类判定 −1",
+    "hint": "大家都信你，但你会被骗",
+    "exclude": [
+      "狐媚",
+      "野心",
+      "冷心"
+    ],
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "谨言慎行",
+    "points": 2,
+    "effect": "责罚事件的辞令检定 +2",
+    "price": "御前容貌检定 −1",
+    "hint": "守成型；不冒头，也难上位",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "会看眼色",
+    "points": 2,
+    "effect": "信息透明度 +1 档（心机需求 −2）",
+    "price": "—",
+    "hint": "别人看到文字，你看到风险",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 11,
+    "name": "皮糙肉厚",
+    "points": 2,
+    "effect": "体魄损失减半（所有来源）",
+    "price": "容貌成长速度 −1（粗糙）",
+    "hint": "熬刑无敌，但难走容路线",
+    "exclude": [
+      "皮实"
+    ],
+    "available": true
+  },
+  {
+    "id": 12,
+    "name": "记仇",
+    "points": 2,
+    "effect": "被某人陷害后，下次针对同一人判定 +3",
+    "price": "起始人缘 −10（\"眼神太冷\"）",
+    "hint": "报复型；越挨打越强",
+    "exclude": [],
+    "available": false
+  },
+  {
+    "id": 13,
+    "name": "会攒钱",
+    "points": 2,
+    "effect": "每季月例由 2 两增至 3 两",
+    "price": "倒卖物件的检定难度 +1",
+    "hint": "经济路线核心",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 14,
+    "name": "学业好",
+    "points": 2,
+    "effect": "才+1；掌事姑姑差事的人缘门槛由 40 降到 35",
+    "price": "御前检定 −1",
+    "hint": "女官线专属",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 15,
+    "name": "嘴笨心实",
+    "points": 2,
+    "effect": "起始人缘 +10",
+    "price": "辞令检定 −2",
+    "hint": "人缘起点更高，但不善辩解",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 16,
+    "name": "洞察",
+    "points": 3,
+    "effect": "隐藏选项的解锁门槛从 `心机≥9` 降到 `≥7`",
+    "price": "心机−1（想得太多，反而犹豫）",
+    "hint": "你比别人早两步看到陷阱",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 17,
+    "name": "过耳不忘",
+    "points": 3,
+    "effect": "每次听墙角留下情报记录；流言仍须检定成功",
+    "price": "起始人缘 −5",
+    "hint": "留下听闻记录，不保证流言到手",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 18,
+    "name": "命硬",
+    "points": 3,
+    "effect": "每局 1 次，致命结果自动转为惨胜",
+    "price": "该次惨胜的代价 +50%（重伤/破财）",
+    "hint": "保命符。只有一次",
+    "exclude": [
+      "隐忍"
+    ],
+    "available": true
+  },
+  {
+    "id": 19,
+    "name": "冷心",
+    "points": 3,
+    "effect": "反咬、追查、索取更多的检定 +3",
+    "price": "人情事件检定 −2；起始人缘 −15",
+    "hint": "纯黑化路线，孤家寡人",
+    "exclude": [
+      "老实",
+      "狐媚"
+    ],
+    "available": true
+  },
+  {
+    "id": 20,
+    "name": "借势",
+    "points": 3,
+    "effect": "起始势 +2",
+    "price": "—",
+    "hint": "出身之外，多一份依仗",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 21,
+    "name": "熬得住",
+    "points": 3,
+    "effect": "第一幕步数 +4（16 → 20 步）",
+    "price": "第二幕起始圣宠 −10（熬得太久，被人忘了）",
+    "hint": "用时间换积累；多 4 次选择",
+    "exclude": [],
+    "available": true
+  },
+  {
+    "id": 22,
+    "name": "狐媚",
+    "points": 4,
+    "effect": "圣宠衰减 减半（每步 −3 → −1.5）",
+    "price": "太后好感每步 −1；起始人缘 −10",
+    "hint": "宠冠六宫，但太后永远看不上你",
+    "exclude": [
+      "老实",
+      "冷心"
+    ],
+    "available": false
+  },
+  {
+    "id": 23,
+    "name": "有孕相",
+    "points": 4,
+    "effect": "怀孕概率 ×2；难产难度 −2",
+    "price": "体魄上限 −1（生产耗损）",
+    "hint": "母凭子贵路线的最快通道",
+    "exclude": [],
+    "available": false
+  },
+  {
+    "id": 24,
+    "name": "隐忍",
+    "points": 4,
+    "effect": "失手的资源后果自动推迟三季；前科当时记录",
+    "price": "延期期间再失手，旧账与本次后果一起结算；幕末清算",
+    "hint": "眼前缓过去，旧账还要还",
+    "exclude": [
+      "命硬"
+    ],
+    "available": true
+  },
+  {
+    "id": 25,
+    "name": "野心",
+    "points": 4,
+    "effect": "无需三条流言，即可知晓另一条路的存在",
+    "price": "起始人缘 −20；三人暗中盯上；责罚难度 +1",
+    "hint": "唯一能跳过隐藏条件的路",
+    "exclude": [
+      "老实"
+    ],
+    "available": true
+  }
+]

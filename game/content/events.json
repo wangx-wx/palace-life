@@ -1,0 +1,2784 @@
+[
+  {
+    "id": 1001,
+    "title": "熬夜当值",
+    "module": "duty",
+    "grade": 0,
+    "weight": 10,
+    "once": true,
+    "condition": {},
+    "text": "今夜是你值夜。廊下的风从窗纸缝里钻进来，脚已经麻了。远处更漏敲过三下，还有两个时辰。",
+    "choices": [
+      {
+        "text": "咬牙站到底",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [
+            "熬过夜"
+          ],
+          "rumor": false,
+          "text": "你站到了天亮。交差时，姑姑的目光从你身上掠过，没挑出错处。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你靠着柱子睡着了半刻，被同值的人推醒，没被姑姑发现。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -1,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你睡着了。姑姑巡夜时看见你歪在廊柱上。"
+        }
+      },
+      {
+        "text": "掐自己大腿",
+        "check": null,
+        "cost": {
+          "VIT": 1
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "疼得清醒。你学会了怎么熬过长夜。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "title": "打翻茶盏",
+    "module": "duty",
+    "grade": 0,
+    "weight": 10,
+    "once": true,
+    "condition": {},
+    "text": "托盘一歪，茶盏磕在门槛上碎了。滚烫的水泼在自己的手背上。屋里所有人的目光都转了过来。",
+    "choices": [
+      {
+        "text": "跪下认错",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 4
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你跪得极快，声音也稳。'是奴婢手笨。'姑姑冷哼了一声，让人扫了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "笨手笨脚"
+          ],
+          "rumor": false,
+          "text": "你跪下时膝盖磕在碎瓷上，血渗出来。没人扶你。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "笨手笨脚"
+          ],
+          "rumor": false,
+          "text": "你跪下时膝盖磕在碎瓷上，血渗出来。没人扶你。"
+        }
+      },
+      {
+        "text": "先捡碎片，再领罪",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 3
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": 1,
+            "REP": 3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你徒手捡净了碎瓷，手指被划了三道口子。姑姑看了你一眼，没说话。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你的手抖得厉害，血滴在青砖上，反而把地弄脏了。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你的手抖得厉害，血滴在青砖上，反而把地弄脏了。"
+        }
+      },
+      {
+        "text": "抢先说是别人推的",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {
+          "GUI": 6
+        },
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "会栽赃",
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "你指了旁边那个新来的。她张口结舌，被拖了出去。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "撒谎被抓"
+          ],
+          "rumor": false,
+          "text": "你指的人正在三步之外，手里端着东西。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "撒谎被抓"
+          ],
+          "rumor": false,
+          "text": "你指的人正在三步之外，手里端着东西。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "title": "替人顶班",
+    "module": "duty",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "condition": {},
+    "text": "同屋的翠儿说她娘病了，求你把明日的差事替下来。'就一次。'她握着你的手，手心是热的。",
+    "choices": [
+      {
+        "text": "替",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": 5
+          },
+          "flags": [
+            "owe_cuier"
+          ],
+          "rumor": false,
+          "text": "你替了两天。翠儿回来时，把半块饽饽塞进你手里。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -2,
+            "REP": -5
+          },
+          "flags": [
+            "owe_cuier"
+          ],
+          "rumor": false,
+          "text": "你替班时出了岔子，被记在你头上。翠儿知道了，什么也没说。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -5
+          },
+          "flags": [
+            "owe_cuier"
+          ],
+          "rumor": false,
+          "text": "你替班时出了岔子，被记在你头上。翠儿知道了，什么也没说。"
+        }
+      },
+      {
+        "text": "不替",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你说自己也不便。她收回手，笑了笑。那个笑你后来记了很久。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "替，但要她答应一件事",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {
+          "GUI": 4
+        },
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": 3,
+            "SIL": 5
+          },
+          "flags": [
+            "owe_cuier",
+            "know_cuier_secret"
+          ],
+          "rumor": false,
+          "text": "她说好。后来你才知道，她娘早就死了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'你怎么这样。'她松开手，退了半步。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'你怎么这样。'她松开手，退了半步。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "title": "送东西去景仁宫",
+    "module": "duty",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "condition": {
+      "min": {
+        "STA": 4
+      }
+    },
+    "text": "姑姑让你把一匣子东西送到景仁宫。宫里静得出奇，只有炭盆爆响。你低头捧着匣子，看见一双绣鞋停在面前。",
+    "choices": [
+      {
+        "text": "跪下请安，不多看",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "见过德妃"
+          ],
+          "rumor": false,
+          "text": "'抬起头。'你抬了。她说，'眼睛倒是干净。'"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你跪得太急，匣子磕在地上。'毛手毛脚。' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你跪得太急，匣子磕在地上。'毛手毛脚。'"
+        }
+      },
+      {
+        "text": "偷偷看一眼",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "见过德妃",
+            "know_deifei_face"
+          ],
+          "rumor": false,
+          "text": "你看见了。她比传闻里老，眼睛却很亮。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "enemy_deifei"
+          ],
+          "rumor": false,
+          "text": "'规矩呢。'有人从背后按住你的肩。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "enemy_deifei"
+          ],
+          "rumor": false,
+          "text": "'规矩呢。'有人从背后按住你的肩。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "title": "针线房的活",
+    "module": "duty",
+    "grade": 0,
+    "weight": 9,
+    "once": true,
+    "condition": {
+      "max": {
+        "STA": 5
+      }
+    },
+    "text": "针线房赶制冬衣，三天要出二十件。灯油烧得眼睛发花，针脚歪了一寸就要拆。",
+    "choices": [
+      {
+        "text": "熬夜赶",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "TAL": 1,
+            "SIL": 3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你赶出来了。掌事的给了三两大钱。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你在灯下睡着了，脸贴在针上，醒时半边脸是麻的。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你在灯下睡着了，脸贴在针上，醒时半边脸是麻的。"
+        }
+      },
+      {
+        "text": "把针脚做细，宁可慢",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "TAL": 1,
+            "REP": 5
+          },
+          "flags": [
+            "手上有活"
+          ],
+          "rumor": false,
+          "text": "你交的活被单挑出来。掌事说，'这针脚，是谁做的？'"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你交得最晚，还差了两件。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你交得最晚，还差了两件。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "title": "差事办漂亮了",
+    "module": "duty",
+    "grade": 1,
+    "weight": 6,
+    "once": true,
+    "condition": {},
+    "text": "你办的那件事，姑姑在众人面前提了一句。'都学学她。'屋子里静下来，然后有人说，'是啊。'",
+    "choices": [
+      {
+        "text": "低头说不敢当",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 8
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'是姑姑教得好。'这句说得极顺。姑姑点了头。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你说得太轻，没被听见，也没有第二句。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你说得太轻，没被听见，也没有第二句。"
+        }
+      },
+      {
+        "text": "顺势讨个差事",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3,
+            "SIL": 5
+          },
+          "flags": [
+            "得了差事"
+          ],
+          "rumor": false,
+          "text": "'若姑姑信得过，那边的事奴婢也能做。'姑姑笑了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "锋芒太露"
+          ],
+          "rumor": false,
+          "text": "'急什么。'这三个字让你后背发凉。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "锋芒太露"
+          ],
+          "rumor": false,
+          "text": "'急什么。'这三个字让你后背发凉。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "title": "罚跪三时辰（框架算例）",
+    "module": "punish",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "condition": {},
+    "text": "姑姑说你打翻了茶。罚你跪在廊下三个时辰。{AGE}岁的你，膝盖硌在青砖上。日头一寸寸挪过去。",
+    "choices": [
+      {
+        "text": "咬牙跪完",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 10
+          },
+          "flags": [
+            "被姑姑看好"
+          ],
+          "rumor": false,
+          "text": "你跪满了三个时辰，站起来时腿是自己的。姑姑远远看了一眼。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": 3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你跪到一半腿麻了。有人扶你起来，什么也没说。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -5
+          },
+          "flags": [
+            "被记一笔"
+          ],
+          "rumor": false,
+          "text": "你晕了过去。醒来时躺在下房，错过了差事。"
+        }
+      },
+      {
+        "text": "偷偷求情",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {
+          "SIL": 15
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "owe_gugu"
+          ],
+          "rumor": false,
+          "text": "十五两。她收了，让你跪了半个时辰就起来。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她收了银子，罚得更重。'这里谁教你的？' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她收了银子，罚得更重。'这里谁教你的？'"
+        }
+      },
+      {
+        "text": "（洞察）她袖口有墨迹",
+        "check": null,
+        "cost": {},
+        "require": {
+          "GUI": 9
+        },
+        "hidden": true,
+        "success": {
+          "effect": {},
+          "flags": [
+            "stain_账本",
+            "know_gugu_secret"
+          ],
+          "rumor": false,
+          "text": "你什么也没说。她突然看你，然后改口：'罢了，起来吧。'"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1011,
+    "title": "被冤枉偷了东西",
+    "module": "punish",
+    "grade": 1,
+    "weight": 8,
+    "once": false,
+    "condition": {},
+    "text": "某位娘娘丢了一支金簪。有人说，前日见你在那院里站过。所有人都在看你。",
+    "choices": [
+      {
+        "text": "自证清白",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 8
+          },
+          "flags": [
+            "洗清嫌疑"
+          ],
+          "rumor": false,
+          "text": "你说出那日几时在何处、见了谁。一样一样对得上。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 0
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "说不清，也没定你的罪。但那个眼神留下了。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -12
+          },
+          "flags": [
+            "stain_偷窃"
+          ],
+          "rumor": false,
+          "text": "你越说越乱。最后是'姑且信你'四个字。"
+        }
+      },
+      {
+        "text": "什么都不说",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "三日后簪子在别处找到。没人向你道歉，也没人再提。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -8,
+            "VIT": -2
+          },
+          "flags": [
+            "stain_偷窃"
+          ],
+          "rumor": false,
+          "text": "你被搜了身。当着所有人的面，一件件东西从你身上翻出来。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8,
+            "VIT": -2
+          },
+          "flags": [
+            "stain_偷窃"
+          ],
+          "rumor": false,
+          "text": "你被搜了身。当着所有人的面，一件件东西从你身上翻出来。"
+        }
+      },
+      {
+        "text": "反咬那个告发你的人",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {
+          "GUI": 7
+        },
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "'她前日去过。'你说得很轻。事情变得复杂了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -15,
+            "VIT": -3
+          },
+          "flags": [
+            "stain_偷窃",
+            "被杖责"
+          ],
+          "rumor": false,
+          "text": "'还敢攀扯。'板子落下来的时候，你听见有人笑。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -15,
+            "VIT": -3
+          },
+          "flags": [
+            "stain_偷窃",
+            "被杖责"
+          ],
+          "rumor": false,
+          "text": "'还敢攀扯。'板子落下来的时候，你听见有人笑。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1012,
+    "title": "顶撞姑姑",
+    "module": "punish",
+    "grade": 0,
+    "weight": 9,
+    "once": true,
+    "condition": {},
+    "text": "她说你这事办得不对。你觉得不对的是她。话已经到了嘴边。",
+    "choices": [
+      {
+        "text": "咽下去",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你低下头。'是。'牙关咬得很紧。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "说出来",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5,
+            "GUI": 1
+          },
+          "flags": [
+            "敢说话"
+          ],
+          "rumor": false,
+          "text": "你说完了。屋里很静。她看了你很久，说，'那你去做。'"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10,
+            "VIT": -2
+          },
+          "flags": [
+            "顶撞过姑姑"
+          ],
+          "rumor": false,
+          "text": "'跪下。'你跪了两个时辰。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10,
+            "VIT": -2
+          },
+          "flags": [
+            "顶撞过姑姑"
+          ],
+          "rumor": false,
+          "text": "'跪下。'你跪了两个时辰。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1013,
+    "title": "连坐",
+    "module": "punish",
+    "grade": 0,
+    "weight": 8,
+    "once": true,
+    "condition": {},
+    "text": "有人犯了错，查不出来是谁。上头决定连坐。整间下房的宫女，今晚都不许吃饭。",
+    "choices": [
+      {
+        "text": "忍着",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": 3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "饿了一夜。第二天有人分了你半个饽饽。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "追查是谁",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1,
+            "REP": 5
+          },
+          "flags": [
+            "查出真相"
+          ],
+          "rumor": false,
+          "text": "你查出来了。但你没说，只让那个人知道你知道了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "你怀疑错了人。从那天起，下房分成两拨。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "你怀疑错了人。从那天起，下房分成两拨。"
+        }
+      },
+      {
+        "text": "把那份让给年纪小的",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -2,
+            "REP": 8
+          },
+          "flags": [
+            "心软"
+          ],
+          "rumor": false,
+          "text": "十岁的小丫头捧着饽饽哭。你转过身去，不让人看见。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1014,
+    "title": "挨板子",
+    "module": "punish",
+    "grade": 2,
+    "weight": 4,
+    "once": true,
+    "condition": {
+      "any": [
+        {
+          "max": {
+            "REP": 19
+          }
+        },
+        {
+          "seenAny": [
+            1011,
+            1012
+          ]
+        }
+      ]
+    },
+    "text": "院子里摆开了凳子。'趴下。'板子举起的时候，你闻见木头和汗的味道。",
+    "choices": [
+      {
+        "text": "咬住袖子不吭声",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 8
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -2,
+            "REP": 10
+          },
+          "flags": [
+            "熬过板子",
+            "骨头硬"
+          ],
+          "rumor": false,
+          "text": "二十板子，一声没吭。打完了，你自己站起来的。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -3,
+            "REP": 3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "挨到第十五下，你叫了出来。打完了，有人替你上药。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -5,
+            "REP": -5
+          },
+          "flags": [
+            "被杖责"
+          ],
+          "rumor": false,
+          "text": "你昏过去两次。醒来时趴在下房的草席上，动不了。"
+        }
+      },
+      {
+        "text": "求饶",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你哭着求了。少了八板。所有人都看见你求了。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -4,
+            "REP": -10
+          },
+          "flags": [
+            "被杖责"
+          ],
+          "rumor": false,
+          "text": "求饶没用。'再喊就加到四十。' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -4,
+            "REP": -10
+          },
+          "flags": [
+            "被杖责"
+          ],
+          "rumor": false,
+          "text": "求饶没用。'再喊就加到四十。'"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1020,
+    "title": "夜里听见两个宫女说话",
+    "module": "eavesdrop",
+    "grade": 0,
+    "weight": 10,
+    "once": true,
+    "condition": {},
+    "text": "起夜时，廊下有两个人在说话。声音压得极低，但你听见了其中一个在哭。",
+    "choices": [
+      {
+        "text": "站着听完",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "know_gongnv_secret"
+          ],
+          "rumor": false,
+          "text": "她们说的是某位主子的事。你记住了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "脚下一块砖响了。说话声立刻停住。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "脚下一块砖响了。说话声立刻停住。"
+        }
+      },
+      {
+        "text": "走开",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你回房了。有些事不知道比较好。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "故意咳一声",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 4
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "做过好人"
+          ],
+          "rumor": false,
+          "text": "她们散了。第二天，其中一个塞给你一双鞋垫。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她们看见你了。三个人在廊下对着看，谁也没说话。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她们看见你了。三个人在廊下对着看，谁也没说话。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1021,
+    "title": "听见妃嫔密谋",
+    "module": "eavesdrop",
+    "grade": 2,
+    "weight": 4,
+    "once": true,
+    "condition": {
+      "min": {
+        "STA": 5
+      }
+    },
+    "text": "隔着半掩的窗，你听见两个贵人在说话。一个说'那药',另一个说'不能留'。你手里的扫帚停在半空。",
+    "choices": [
+      {
+        "text": "退出去，装作没听见",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "know_药"
+          ],
+          "rumor": false,
+          "text": "你退了三步，转身走了。但那句话你已经记住了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "被察觉偷听"
+          ],
+          "rumor": false,
+          "text": "扫帚碰到墙。窗子里静了一下，然后有人问，'谁在外面？' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "被察觉偷听"
+          ],
+          "rumor": false,
+          "text": "扫帚碰到墙。窗子里静了一下，然后有人问，'谁在外面？'"
+        }
+      },
+      {
+        "text": "再听一会儿",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 2
+          },
+          "flags": [
+            "know_药",
+            "know_主谋"
+          ],
+          "rumor": false,
+          "text": "你听见了一个名字。这个字你以后会用上。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -15,
+            "VIT": -3
+          },
+          "flags": [
+            "被察觉偷听",
+            "enemy_guifei"
+          ],
+          "rumor": false,
+          "text": "门开了。你被按在墙上。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -15,
+            "VIT": -3
+          },
+          "flags": [
+            "被察觉偷听",
+            "enemy_guifei"
+          ],
+          "rumor": false,
+          "text": "门开了。你被按在墙上。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "title": "前朝女主的传说（称帝线）",
+    "module": "eavesdrop",
+    "grade": 3,
+    "weight": 15,
+    "once": false,
+    "condition": {
+      "maxRumors": 2
+    },
+    "text": "下房里最老的嬷嬷在说古。'……那时候宫里传，前朝有个女人，最后是坐了那个位子的。'有人笑她。她啐了一口：'笑什么。史书是男人写的。'",
+    "choices": [
+      {
+        "text": "凑近听",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [],
+          "rumor": true,
+          "text": "嬷嬷说的话你记住了。夜里翻来覆去睡不着。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "嬷嬷看见你了，闭了嘴。'小丫头，听什么呢。' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "嬷嬷看见你了，闭了嘴。'小丫头，听什么呢。'"
+        }
+      },
+      {
+        "text": "问她，那个女人是谁",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [],
+          "rumor": true,
+          "text": "她说了一个你从没听过的名字，然后按住你的手：'这话，别再问了。'"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5,
+            "VIT": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'问这个做什么？'她的手很凉。'想死？' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5,
+            "VIT": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'问这个做什么？'她的手很凉。'想死？'"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1023,
+    "title": "偷听被发现",
+    "module": "eavesdrop",
+    "grade": 1,
+    "weight": 6,
+    "once": true,
+    "condition": {
+      "seenAny": [
+        1020,
+        1021
+      ]
+    },
+    "text": "你贴在门边听，突然背后的门开了。'你在做什么。'",
+    "choices": [
+      {
+        "text": "编个理由",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'奴婢找姑姑要些线。'对得很顺。对方半信半疑地走了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "被察觉偷听"
+          ],
+          "rumor": false,
+          "text": "你编得太慢。'我还当你是懂规矩的。' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "被察觉偷听"
+          ],
+          "rumor": false,
+          "text": "你编得太慢。'我还当你是懂规矩的。'"
+        }
+      },
+      {
+        "text": "直接认",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "老实"
+          ],
+          "rumor": false,
+          "text": "'奴婢听见了。'对方愣了一下，笑了：'倒有意思。'"
+        },
+        "partial": {
+          "effect": {
+            "REP": -8,
+            "VIT": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'听见了，就更不能留你。' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8,
+            "VIT": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'听见了，就更不能留你。'"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1024,
+    "title": "听见自己的名字",
+    "module": "eavesdrop",
+    "grade": 1,
+    "weight": 6,
+    "once": true,
+    "condition": {
+      "any": [
+        {
+          "min": {
+            "REP": 20
+          }
+        },
+        {
+          "minStep": 4
+        }
+      ]
+    },
+    "text": "有人在隔壁提你的名字。你停住了。'……她那个人。'然后是一阵低低的笑。",
+    "choices": [
+      {
+        "text": "听她们说完",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1,
+            "REP": -3
+          },
+          "flags": [
+            "know_自己被议论"
+          ],
+          "rumor": false,
+          "text": "原来在她们眼里，你是那样的人。"
+        },
+        "partial": {
+          "effect": {
+            "GUI": 1,
+            "REP": -8
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你听到一半就走了。剩下的部分，你在脑子里补了很多年。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "GUI": 1,
+            "REP": -8
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你听到一半就走了。剩下的部分，你在脑子里补了很多年。"
+        }
+      },
+      {
+        "text": "推门进去",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 8
+          },
+          "flags": [
+            "不好惹"
+          ],
+          "rumor": false,
+          "text": "你笑着进去，倒了杯茶，坐下了。她们的笑僵在脸上。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "你推门。她们看着你。'有事吗？'你说不出话来。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "你推门。她们看着你。'有事吗？'你说不出话来。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1025,
+    "title": "花银子问旧事（第二个流言来源）",
+    "module": "eavesdrop",
+    "grade": 1,
+    "weight": 10,
+    "once": false,
+    "condition": {
+      "minStep": 4,
+      "maxRumors": 2
+    },
+    "text": "老嬷嬷停下针线，问你还想不想听旧事。'三两。这里的故事，没有白讲的。'",
+    "choices": [
+      {
+        "text": "花三两问旧事",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {
+          "SIL": 3
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": true,
+          "text": "她压低声音，说起那位前朝女主的另一段旧事。你记住了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她收了银子，却只说了些谁都知道的话。你追问，她便把脸转过去。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她收了银子，却只说了些谁都知道的话。你追问，她便把脸转过去。"
+        }
+      },
+      {
+        "text": "不问了",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "三两还在你手里。你把布包系紧了。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1030,
+    "title": "同屋宫女求你",
+    "module": "favor",
+    "grade": 0,
+    "weight": 9,
+    "once": true,
+    "condition": {},
+    "text": "翠儿把你拉到墙角。'我藏了样东西在柜子里。要是有人来搜，你就说那柜子是你的。'",
+    "choices": [
+      {
+        "text": "答应",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "owe_cuier",
+            "ally_cuier"
+          ],
+          "rumor": false,
+          "text": "没人来搜。她抱着你哭了很久。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10,
+            "VIT": -2
+          },
+          "flags": [
+            "owe_cuier",
+            "stain_藏物"
+          ],
+          "rumor": false,
+          "text": "搜出来了。是一封信。你被问了一夜。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10,
+            "VIT": -2
+          },
+          "flags": [
+            "owe_cuier",
+            "stain_藏物"
+          ],
+          "rumor": false,
+          "text": "搜出来了。是一封信。你被问了一夜。"
+        }
+      },
+      {
+        "text": "拒绝",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "cuier_失望"
+          ],
+          "rumor": false,
+          "text": "'我担不起。'她点点头，说，'知道了。'手垂下去。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "问她是什么东西",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {
+          "GUI": 5
+        },
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "ally_cuier",
+            "know_cuier_secret"
+          ],
+          "rumor": false,
+          "text": "她说了。是一件足以要命的东西。你还是答应了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她不说。'你别问了。'你们之间裂开一道缝。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她不说。'你别问了。'你们之间裂开一道缝。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1031,
+    "title": "太监索贿",
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "condition": {},
+    "text": "李公公拦住你。'小丫头，想不想换个好点的差事？'他的手指在袖口里搓着。意思很清楚。",
+    "choices": [
+      {
+        "text": "给十五两",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 5
+        },
+        "cost": {
+          "SIL": 15
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 10
+          },
+          "flags": [
+            "owe_li_gonggong",
+            "好差事"
+          ],
+          "rumor": false,
+          "text": "三日后你换了差事。轻省，而且能听见事。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "owe_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "钱收了，差事没换。'再等等。' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "owe_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "钱收了，差事没换。'再等等。'"
+        }
+      },
+      {
+        "text": "给五两试试",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {
+          "SIL": 5
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "owe_li_gonggong_小"
+          ],
+          "rumor": false,
+          "text": "'先记着。'他把银子收了，笑得意味深长。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "enemy_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "'打发叫花子呢。'他转身走了。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "enemy_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "'打发叫花子呢。'他转身走了。"
+        }
+      },
+      {
+        "text": "说自己没钱",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'真的没有。'他看你一眼，'那就攒着。'"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -2,
+            "REP": -10
+          },
+          "flags": [
+            "enemy_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "'没钱？'他笑了。当晚你的差事变成了刷夜桶。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -10
+          },
+          "flags": [
+            "enemy_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "'没钱？'他笑了。当晚你的差事变成了刷夜桶。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1032,
+    "title": "有人替你说话",
+    "module": "favor",
+    "grade": 1,
+    "weight": 6,
+    "once": true,
+    "condition": {
+      "min": {
+        "REP": 25
+      }
+    },
+    "text": "你被人告了一状。正要定罪时，有个人说：'这丫头我知道，不会做这种事。'",
+    "choices": [
+      {
+        "text": "事后去道谢",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 8
+          },
+          "flags": [
+            "ally_helper"
+          ],
+          "rumor": false,
+          "text": "'不用谢。'那人说，'我只是不想看她们太得意。'"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你去了。她装作不记得。你才知道，帮忙也是要看人的。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你去了。她装作不记得。你才知道，帮忙也是要看人的。"
+        }
+      },
+      {
+        "text": "记在心里，不说",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "记着一份情"
+          ],
+          "rumor": false,
+          "text": "你什么也没说。但那个人的名字，你记了一辈子。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1040,
+    "title": "月例到手",
+    "module": "money",
+    "grade": 0,
+    "weight": 10,
+    "once": false,
+    "condition": {},
+    "text": "月例发下来了，二两。你数了三遍，包进布里，塞在枕下的暗格里。隔壁有人在算，还差多少能买一双鞋。",
+    "choices": [
+      {
+        "text": "一文不动，攒着",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "在攒钱"
+          ],
+          "rumor": false,
+          "text": "攒着。你不知道在攒什么，但你觉得该攒。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "拿一两买点好的",
+        "check": null,
+        "cost": {
+          "SIL": 1
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": 1,
+            "CHR": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "一两买了半斤蜜饯和一块皂。那天晚上，你觉得自己还是个人。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "送一两给翠儿",
+        "check": null,
+        "cost": {
+          "SIL": 1
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 8
+          },
+          "flags": [
+            "ally_cuier"
+          ],
+          "rumor": false,
+          "text": "她推了三次，最后收下了。第二天她给你缝了护膝。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1041,
+    "title": "倒卖宫物",
+    "module": "money",
+    "grade": 1,
+    "weight": 7,
+    "once": false,
+    "condition": {},
+    "text": "库房里有些旧绸子，账上早报了损耗。有人问你，要不要一起。'一趟能有三十两。'",
+    "choices": [
+      {
+        "text": "干",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "SIL": 30,
+            "REP": -3
+          },
+          "flags": [
+            "手不干净"
+          ],
+          "rumor": false,
+          "text": "三十两。绸子从角门出去的时候，你手心全是汗。"
+        },
+        "partial": {
+          "effect": {
+            "SIL": 30,
+            "REP": -20,
+            "VIT": -3
+          },
+          "flags": [
+            "stain_盗窃",
+            "被杖责"
+          ],
+          "rumor": false,
+          "text": "钱到手了三天。第四天，有人来搜下房。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "SIL": 30,
+            "REP": -20,
+            "VIT": -3
+          },
+          "flags": [
+            "stain_盗窃",
+            "被杖责"
+          ],
+          "rumor": false,
+          "text": "钱到手了三天。第四天，有人来搜下房。"
+        }
+      },
+      {
+        "text": "不干",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "'胆子小。'那人撇撇嘴。你想起他说这话时的表情，很多年后还觉得对。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "干，但要更多",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 8
+        },
+        "cost": {},
+        "require": {
+          "GUI": 6
+        },
+        "hidden": false,
+        "success": {
+          "effect": {
+            "SIL": 50,
+            "REP": -5
+          },
+          "flags": [
+            "手不干净",
+            "会讲价"
+          ],
+          "rumor": false,
+          "text": "五十两。你才知道自己原来值这个价。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "'你算什么东西。'他转身找了别人。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "enemy_tongwu"
+          ],
+          "rumor": false,
+          "text": "'你算什么东西。'他转身找了别人。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1042,
+    "title": "攒够了十五两（第一幕核心抉择）",
+    "module": "money",
+    "grade": 2,
+    "weight": 6,
+    "once": true,
+    "condition": {
+      "min": {
+        "SIL": 15
+      }
+    },
+    "text": "你把银子倒在手心里数。十五两。两年。够打点一个管事太监了。也可能够做别的事。",
+    "choices": [
+      {
+        "text": "打点太监，换一个机会",
+        "check": {
+          "attr": "FATE",
+          "difficulty": 6
+        },
+        "cost": {
+          "SIL": 15
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 15
+          },
+          "flags": [
+            "owe_li_gonggong",
+            "好差事",
+            "押了全部"
+          ],
+          "rumor": false,
+          "text": "机会来了。你不知道自己赌得对不对，但你赌了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "押了全部",
+            "赌输了"
+          ],
+          "rumor": false,
+          "text": "钱没了，机会没来。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "押了全部",
+            "赌输了"
+          ],
+          "rumor": false,
+          "text": "钱没了，机会没来。"
+        }
+      },
+      {
+        "text": "寄回家",
+        "check": null,
+        "cost": {
+          "SIL": 15
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "顾家"
+          ],
+          "rumor": false,
+          "text": "你不知道家里能不能收到。托人带出去的时候，你哭了。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "留着，再等等",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "沉得住气"
+          ],
+          "rumor": false,
+          "text": "你把银子重新包好，塞回暗格。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1050,
+    "title": "御前奉茶",
+    "module": "encounter",
+    "grade": 2,
+    "weight": 4,
+    "once": true,
+    "condition": {
+      "min": {
+        "STA": 6
+      }
+    },
+    "text": "临时缺人，你被推去御前奉茶。殿里很静。你捧着茶走过去，眼睛只敢看自己的鞋尖。上面有人翻了一页纸。",
+    "choices": [
+      {
+        "text": "一丝不苟，尽快退下",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 10
+          },
+          "flags": [
+            "见过皇帝"
+          ],
+          "rumor": false,
+          "text": "茶放得极稳。'退下吧。'这三个字让你出了一身汗。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "茶盏碰出一声轻响。上面的手停了停。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "茶盏碰出一声轻响。上面的手停了停。"
+        }
+      },
+      {
+        "text": "把茶放稳，多留半息",
+        "check": {
+          "attr": "CHR",
+          "difficulty": 8
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "FAV": 10,
+            "CHR": 1
+          },
+          "flags": [
+            "见过皇帝",
+            "被记住了"
+          ],
+          "rumor": false,
+          "text": "你抬头的一瞬间，他正好也抬了头。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -12
+          },
+          "flags": [
+            "enemy_gugu"
+          ],
+          "rumor": false,
+          "text": "'抬起头。'有人喝你。你被拖了出去。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -12
+          },
+          "flags": [
+            "enemy_gugu"
+          ],
+          "rumor": false,
+          "text": "'抬起头。'有人喝你。你被拖了出去。"
+        }
+      },
+      {
+        "text": "（洞察）先看一眼案上的折子",
+        "check": null,
+        "cost": {},
+        "require": {
+          "GUI": 9
+        },
+        "hidden": true,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "见过皇帝",
+            "know_折子"
+          ],
+          "rumor": false,
+          "text": "三个字。你只来得及看三个字。但那三个字后来救了你的命。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1060,
+    "title": "掌事姑姑看中你",
+    "module": "power",
+    "grade": 2,
+    "weight": 5,
+    "once": true,
+    "condition": {
+      "min": {
+        "REP": 40
+      },
+      "any": [
+        {
+          "min": {
+            "TAL": 5
+          }
+        },
+        {
+          "min": {
+            "GUI": 6
+          }
+        }
+      ]
+    },
+    "text": "姑姑把你叫到房里。'我这缺个人帮我管账。'她推过来一本册子，'你要是做得好，往后这院里的事，你说话也算数。'",
+    "choices": [
+      {
+        "text": "接下来",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 15,
+            "SIL": 10
+          },
+          "flags": [
+            "管账",
+            "接近权力"
+          ],
+          "rumor": false,
+          "text": "你开始管账。也开始知道这个宫里，谁欠谁的。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "账没管好"
+          ],
+          "rumor": false,
+          "text": "册子上的数你核不平。姑姑失望了。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "账没管好"
+          ],
+          "rumor": false,
+          "text": "册子上的数你核不平。姑姑失望了。"
+        }
+      },
+      {
+        "text": "问她想让你做什么",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 8
+        },
+        "cost": {},
+        "require": {
+          "GUI": 7
+        },
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 10,
+            "GUI": 1
+          },
+          "flags": [
+            "管账",
+            "知道要做什么"
+          ],
+          "rumor": false,
+          "text": "她笑了。'上道。'你明白了：不是管账，是替她背账。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'问这么多做什么。'册子收了回去。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "'问这么多做什么。'册子收了回去。"
+        }
+      },
+      {
+        "text": "婉拒",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "不想掺和"
+          ],
+          "rumor": false,
+          "text": "'奴婢愚钝。'她说好，脸上没什么表情。你知道自己关上了一扇门。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      }
+    ]
+  },
+  {
+    "id": 1070,
+    "title": "官女子",
+    "module": "exit",
+    "grade": 3,
+    "weight": 3,
+    "once": true,
+    "condition": {
+      "any": [
+        {
+          "min": {
+            "FAV": 10
+          }
+        },
+        {
+          "min": {
+            "REP": 60
+          }
+        },
+        {
+          "seenAny": [
+            1042,
+            1060
+          ]
+        }
+      ]
+    },
+    "text": "有人来传话。'上头说了，抬你做个官女子。'传话的人顿了顿，'你要想清楚，这一步上去了，就下不来了。'",
+    "choices": [
+      {
+        "text": "谢恩",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 10
+          },
+          "flags": [
+            "官女子",
+            "leave_gongnv"
+          ],
+          "rumor": false,
+          "text": "你磕头谢恩。第二日，你换了身衣裳，从下房搬了出去。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "这件事没有按你想的方向发展。"
+        }
+      },
+      {
+        "text": "问能不能不走",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 9
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5,
+            "GUI": 1
+          },
+          "flags": [
+            "选择留下"
+          ],
+          "rumor": false,
+          "text": "'奴婢想留在原处。'传话的人很意外，然后说，'罕见的。'"
+        },
+        "partial": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "官女子",
+            "不识抬举"
+          ],
+          "rumor": false,
+          "text": "'不问问自己想不想，问问这宫里容不容你想。' 好在，你还留有一点余地。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "官女子",
+            "不识抬举"
+          ],
+          "rumor": false,
+          "text": "'不问问自己想不想，问问这宫里容不容你想。'"
+        }
+      }
+    ]
+  }
+]
