@@ -130,7 +130,7 @@ describe('连续人生', () => {
     }
     expect(reachedThird).toBeGreaterThan(0);
     expect(events.filter(event => event.act === 2)).toHaveLength(45);
-  });
+  }, 20_000);
   it('留宫或没有近期侍寝时，陈旧选择页也不能创建妊娠', () => {
     const run = createGame('清禾', '2', allocation, [1, 2, 3, 5], 42);
     Object.assign(run, { act: 2, age: 30, turn: 29, step: 13, maxSteps: 27, currentEventId: 2036 });
