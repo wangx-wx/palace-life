@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 
 const html = await readFile(new URL('../dist/standalone.html', import.meta.url), 'utf8');
 assert.ok(html.indexOf('id="app"') < html.indexOf('<script>'), '容器必须先于脚本创建');
-assert.ok(!/<(?:script|link)\b[^>]*(?:src|href)=/.test(html), '离线版不能依赖外部资源');
+assert.ok(!/<(?:script|link)\b[^>]*(?:src|href)=(?:"(?!data:)|'(?!data:)|(?!"|'|data:))/.test(html), '离线版不能依赖外部资源');
 const source = html.match(/<script>([\s\S]*?)<\/script>/)[1];
 let stored = '';
 function load() {
