@@ -12,7 +12,7 @@ function state(eventId = 1040, selected = [1, 2, 3, 5]) {
   return run;
 }
 function at(run: GameState, eventId: number, step = run.step) {
-  return { ...structuredClone(run), currentEventId: eventId, phase: 'choice' as const, step };
+  return { ...structuredClone(run), currentEventId: eventId, phase: 'choice' as const, step, turn: step, age: 14 + (step - 1) / 4 };
 }
 
 describe('规则与创建', () => {
@@ -37,7 +37,7 @@ describe('规则与创建', () => {
     expect(() => createGame('', '0', { ...allocation, GUI: 6 }, [1, 2, 3, 5], 1)).toThrow();
     expect(createGame('', '0', { ...allocation, GUI: 6 }, [1, 2, 3, 5], 1, 22).allocationPoints).toBe(22);
     expect(() => createGame('', '0', { ...allocation, GUI: 9 }, [1, 2, 3, 5], 1, 25)).toThrow();
-    for (const selected of [[1], [1, 1, 2, 3], [18, 24], [4, 11, 1], [12, 1, 2]]) {
+    for (const selected of [[1], [1, 1, 2, 3], [18, 24], [4, 11, 1], [12, 10, 1]]) {
       expect(() => createGame('', '0', allocation, selected, 1)).toThrow();
     }
     expect(eligibleTalents([8], 3).some(talent => talent.name === '冷心')).toBe(false);
@@ -170,7 +170,7 @@ describe('隐忍', () => {
   }
   it('当时留下前科，资源损失三季后结算', () => {
     let run = failed();
-    expect(run.pending?.due).toBe(4);
+    expect(run.pending?.dueTurn).toBe(4);
     expect(run.flags).toContain('被杖责');
     expect(run.values.REP).toBe(0);
     expect(run.values.VIT).toBe(10);
@@ -206,9 +206,11 @@ describe('隐忍', () => {
   it('到幕末清算未到期的旧账', () => {
     const run = failed();
     run.step = 16;
-    run.pending!.due = 19;
+    run.pending!.dueTurn = 19;
+    run.turn = 16; run.age = 17.75;
     const finished = advance(run);
-    expect(finished.phase).toBe('finished');
+    expect(finished.act).toBe(2);
+    expect(finished.phase).toBe('choice');
     expect(finished.pending).toBeNull();
     expect(finished.values.REP).toBe(-7);
   });
@@ -227,7 +229,7 @@ it('200局多出身、多天赋自动全流程：种子可复现、无空池、�
     }
     let run = createGame('自动试玩', origins[seed % origins.length].id, allocation, selected, seed);
     let count = 0;
-    while (run.phase !== 'finished') {
+    while (run.phase !== 'finished' && run.act === 1) {
       const event = eventById.get(run.currentEventId!)!;
       const last = run.lastSeen[event.id];
       if (last !== undefined) {
@@ -246,6 +248,6 @@ it('200局多出身、多天赋自动全流程：种子可复现、无空池、�
   }
   for (let seed = 1; seed <= 200; seed++) play(seed);
   expect(play(100)).toEqual(play(100));
-  expect(events).toHaveLength(26);
-  expect(talents.filter(talent => talent.available)).toHaveLength(22);
+  expect(events.filter(event => (event.act ?? 1) === 1)).toHaveLength(26);
+  expect(talents.filter(talent => talent.available)).toHaveLength(25);
 });

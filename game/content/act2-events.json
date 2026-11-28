@@ -1,0 +1,7299 @@
+[
+  {
+    "id": 2001,
+    "title": "又到换班的时候",
+    "text": "排班册又空了一格。宫女要补一夜当值，管事的人要决定由谁补位。廊下灯还亮着，没有一个名字可以凭空添进去。",
+    "module": "duty",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "duty",
+      "standing"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "保留原排班",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把册子交回去。原来当值的人仍要受累，你没有把未曾给出的帮助记成人情。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把册子交回去。原来当值的人仍要受累，你没有把未曾给出的帮助记成人情。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把册子交回去。原来当值的人仍要受累，你没有把未曾给出的帮助记成人情。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "自己补上这一夜",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_daily_2001"
+          ],
+          "rumor": false,
+          "text": "你把空缺填上，天亮才交差。当值的人记得你替过这一夜。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你撑到半夜才找人换下。空缺补了，自己也病了一场。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你没能撑到天亮，差事出了岔子。原来等着歇息的人又被叫了回来。"
+        },
+        "tags": []
+      },
+      {
+        "id": "pay",
+        "text": "花三两添一个帮手",
+        "check": null,
+        "cost": {
+          "SIL": 3
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "钱交给经办人，这一夜终于有人接上。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "钱交给经办人，这一夜终于有人接上。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "钱交给经办人，这一夜终于有人接上。"
+        },
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 2002,
+    "title": "冬衣少了一件",
+    "text": "冬衣发到手里，领用册上的数却多了一件。宫女在领衣，掌事者在分衣；谁来填这格空缺，是同一个问题。",
+    "module": "duty",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "duty",
+      "investigation"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "照缺额登记",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你如实记下一件缺额，没有拿自己的钱去抹平它。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你如实记下一件缺额，没有拿自己的钱去抹平它。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你如实记下一件缺额，没有拿自己的钱去抹平它。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "核查经办记录",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_daily_2002"
+          ],
+          "rumor": false,
+          "text": "你找到重领的那一笔。衣裳退回来，册上的数终于相合。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你找回衣裳，却得罪了一个经办人。往后领物不再顺畅。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "经办人不认账，缺额仍在。你多跑了几趟，也没能说清。"
+        },
+        "tags": [
+          "investigation"
+        ]
+      },
+      {
+        "id": "pay",
+        "text": "花三两补齐冬衣",
+        "check": null,
+        "cost": {
+          "SIL": 3
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把一件冬衣补进库里。有人不必挨冻了，这笔钱却回不来。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把一件冬衣补进库里。有人不必挨冻了，这笔钱却回不来。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把一件冬衣补进库里。有人不必挨冻了，这笔钱却回不来。"
+        },
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 2003,
+    "title": "传话传到半路",
+    "text": "指令传到你这里，已经有了两种说法。一个说今日办，一个说等明日。照哪一句做，出了错都可能记在你头上。",
+    "module": "duty",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "duty",
+      "speech"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "原样转交，说明不确定",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把两种说法都交出去，说明自己没有核实。事情慢了些，错话没有变成你的主意。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把两种说法都交出去，说明自己没有核实。事情慢了些，错话没有变成你的主意。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把两种说法都交出去，说明自己没有核实。事情慢了些，错话没有变成你的主意。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "回去核实",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_daily_2003"
+          ],
+          "rumor": false,
+          "text": "你找到发话的经办人，问清了日期。后来的人终于不必猜。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你问清了，却错过交差时辰。日期没有错，自己仍受了责备。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你追问到最后，两边都不肯认话。差事搁下，责任先落到了你身上。"
+        },
+        "tags": [
+          "speech"
+        ]
+      },
+      {
+        "id": "pay",
+        "text": "照自己理解执行",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你选了其中一句执行。别人开始把你当作能拿主意的人，也把这次责任交给了你。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你选了其中一句执行。别人开始把你当作能拿主意的人，也把这次责任交给了你。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你选了其中一句执行。别人开始把你当作能拿主意的人，也把这次责任交给了你。"
+        },
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 2004,
+    "title": "小账对不上",
+    "text": "日用小账里少了一笔炭钱。数额不大，轻易就能拿自己的钱补上。但那样一来，缺的是谁的账，就没人再问了。",
+    "module": "money",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "literacy",
+      "investigation"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "把差额报上去",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把缺额原样上报。小账没有平，责任也没有被你悄悄拿走。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把缺额原样上报。小账没有平，责任也没有被你悄悄拿走。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把缺额原样上报。小账没有平，责任也没有被你悄悄拿走。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "逐项核查",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_daily_2004"
+          ],
+          "rumor": false,
+          "text": "你找到一张漏入册的收条。炭钱已经付过，没有人需要再补。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你核出缺口，却拿不到那张收条。账暂时平了，仍有一笔待查。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把几笔数混在一起，反倒留下更大的疑点。这本小账还得交给别人。"
+        },
+        "tags": [
+          "investigation"
+        ]
+      },
+      {
+        "id": "pay",
+        "text": "拿三两补上",
+        "check": null,
+        "cost": {
+          "SIL": 3
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把缺额补齐。账本平了，银子少了，你记得这笔钱是替谁出的。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把缺额补齐。账本平了，银子少了，你记得这笔钱是替谁出的。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把缺额补齐。账本平了，银子少了，你记得这笔钱是替谁出的。"
+        },
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 2005,
+    "title": "节礼该送给谁",
+    "text": "节礼包得很齐整。照例送出去，可以少些议论；拿一份给正缺用度的人，也许能顶过这个冬天。你手里的钱只能安排一次。",
+    "module": "favor",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "social"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "这一年不送",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把礼单收起来。这年没有添出新的人情，银子留在自己手里。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把礼单收起来。这年没有添出新的人情，银子留在自己手里。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把礼单收起来。这年没有添出新的人情，银子留在自己手里。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "送三两给缺用度的当值人",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_daily_2005"
+          ],
+          "rumor": false,
+          "text": "你送到真正缺用度的人手里。他没有多说，往后见你却肯搭把手。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "礼送到了，消息也传开了。有人受了帮助，有人觉得你在偏心。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把钱托给经办人，最后只听见一句已经送到。收礼的人却并不知道。"
+        },
+        "tags": []
+      },
+      {
+        "id": "pay",
+        "text": "按例花三两送礼",
+        "check": null,
+        "cost": {
+          "SIL": 3
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2,
+            "TAI": 5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "礼按旧例送出去，没有谁格外得益，也少了一场礼数上的争论。礼数没有出错，慈宁宫的经办人也记下这份妥帖。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2,
+            "TAI": 5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "礼按旧例送出去，没有谁格外得益，也少了一场礼数上的争论。礼数没有出错，慈宁宫的经办人也记下这份妥帖。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2,
+            "TAI": 5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "礼按旧例送出去，没有谁格外得益，也少了一场礼数上的争论。礼数没有出错，慈宁宫的经办人也记下这份妥帖。"
+        },
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 2006,
+    "title": "外头又换了一批人",
+    "text": "新当值的人站在廊下，认不清差事，也不敢多问。你曾经也站过那里。现在你可以教一句，也可以只管自己的那一份。",
+    "module": "duty",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "duty",
+      "speech"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "只守住自己的差事",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的差事办完，没有接下教人的责任。新人仍要另找人问。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的差事办完，没有接下教人的责任。新人仍要另找人问。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的差事办完，没有接下教人的责任。新人仍要另找人问。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "教新人规矩",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_daily_2006"
+          ],
+          "rumor": false,
+          "text": "你把要紧的几条讲清楚。新人少挨了一次罚，往后认得你的声音。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "规矩讲了，新人却会错了一条。你陪着补救，自己也受了牵连。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "新人照你的话办错了差事。你不能再说自己只是顺口提了一句。"
+        },
+        "tags": [
+          "speech"
+        ]
+      },
+      {
+        "id": "pay",
+        "text": "给最需要的人留个位置",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你在安排里留出一个不那么难熬的位置。有人得了喘息，也有人觉得你越过旧例。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "规矩讲了，新人却会错了一条。你陪着补救，自己也受了牵连。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "新人照你的话办错了差事。你不能再说自己只是顺口提了一句。"
+        },
+        "tags": [
+          "speech"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2007,
+    "title": "身子不大舒服",
+    "text": "早晨起来，身子有些沉。未必是大病，却也不能当作没有。照旧当差、放慢一些、花钱求诊，都会占去这一年的一部分。",
+    "module": "care",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "care"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "减少当值，慢慢休养",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你让这一年慢下来。没有添出新功劳，旧日的劳累却缓过来一些。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你让这一年慢下来。没有添出新功劳，旧日的劳累却缓过来一些。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你让这一年慢下来。没有添出新功劳，旧日的劳累却缓过来一些。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "照常把差事做完",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_daily_2007"
+          ],
+          "rumor": false,
+          "text": "你撑住了，差事没有耽误。到了夜里，你才敢承认自己累了。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你把差事做完，身子却更沉了。别人看不见的代价只好自己养。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你倒在当差途中，病了几日。那一年的差事也失去了一份机会。"
+        },
+        "tags": []
+      },
+      {
+        "id": "pay",
+        "text": "花二十五两求诊",
+        "check": null,
+        "cost": {
+          "SIL": 25
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你付了诊费，把身子交给医者看。要不要再问一位，还需自己决定。",
+          "enqueue": [
+            2022
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你付了诊费，把身子交给医者看。要不要再问一位，还需自己决定。",
+          "enqueue": [
+            2022
+          ]
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你付了诊费，把身子交给医者看。要不要再问一位，还需自己决定。",
+          "enqueue": [
+            2022
+          ]
+        },
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 2008,
+    "title": "这一年的银子",
+    "text": "俸银已经入账。你把手头的银子摊开，有些可以补眼前的用度，有些可以留给未来。花出去的一笔，总得有个去处。",
+    "module": "money",
+    "act": 2,
+    "grade": 0,
+    "weight": 5,
+    "once": false,
+    "condition": {},
+    "tags": [
+      "money"
+    ],
+    "choices": [
+      {
+        "id": "safe",
+        "text": "留作应急",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把银子包好，留在手边。它没有变成人情，却给将来留了一点余地。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把银子包好，留在手边。它没有变成人情，却给将来留了一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把银子包好，留在手边。它没有变成人情，却给将来留了一点余地。"
+        },
+        "tags": []
+      },
+      {
+        "id": "work",
+        "text": "核查旧支出",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "SIL": 3
+          },
+          "flags": [
+            "did_daily_2008"
+          ],
+          "rumor": false,
+          "text": "你发现一笔本不该重付的用度，追回了三两。以后不会再交第二遍。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你理清了支出，却发现自己曾多付一笔。钱已回不来，只好记住。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "几张旧收条对不上。你没有赚到银子，反而发现一笔要补的缺额。"
+        },
+        "tags": []
+      },
+      {
+        "id": "pay",
+        "text": "拨三两给外头受托的人",
+        "check": null,
+        "cost": {
+          "SIL": 3
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "三两托人送出去。你把收款人的去处记在信上，不再假装钱会自己找到家。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "三两托人送出去。你把收款人的去处记在信上，不再假装钱会自己找到家。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "三两托人送出去。你把收款人的去处记在信上，不再假装钱会自己找到家。"
+        },
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 2009,
+    "title": "名册换了一页",
+    "text": "经办人翻到新的一页，念出你的名字。去处、差事和责任都已经列好，只有你想走哪条路，还需要自己开口。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 100,
+    "timing": "main",
+    "tags": [
+      "duty",
+      "power"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 45
+    },
+    "choices": [
+      {
+        "id": "accept",
+        "text": "接下安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把册上的去处记下来。新一年的差事从这里开始，未来的机会没有因这一句话被关上。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把册上的去处记下来。新一年的差事从这里开始，未来的机会没有因这一句话被关上。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把册上的去处记下来。新一年的差事从这里开始，未来的机会没有因这一句话被关上。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "recommend",
+        "text": "主动争取御前出路",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "seek_promotion",
+            "promotion_recommended"
+          ],
+          "rumor": false,
+          "text": "你办好经办人交来的小差事。他把你的名字递了上去，推荐正式落实；年末将办理官女子交接。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -1
+          },
+          "flags": [
+            "seek_promotion"
+          ],
+          "rumor": false,
+          "text": "差事办得勉强，经办人暂未递名。你仍愿意争取，其他机会也还在。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "seek_promotion"
+          ],
+          "rumor": false,
+          "text": "经办人退回了差事，说这次还不能推荐。你记住这次失误，没有失去别处的机会。"
+        },
+        "tags": [],
+        "condition": {
+          "routes": [
+            "open"
+          ],
+          "maxAge": 25
+        }
+      },
+      {
+        "id": "responsibility",
+        "text": "先问清责任",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "know_new_duty"
+          ],
+          "rumor": false,
+          "text": "你问清由谁经办、什么事须自己承担。名册上的一行字，终于有了具体分量。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "know_new_duty"
+          ],
+          "rumor": false,
+          "text": "你问清由谁经办、什么事须自己承担。名册上的一行字，终于有了具体分量。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "know_new_duty"
+          ],
+          "rumor": false,
+          "text": "你问清由谁经办、什么事须自己承担。名册上的一行字，终于有了具体分量。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {}
+      }
+    ],
+    "variants": [
+      {
+        "condition": {
+          "origins": [
+            "3"
+          ]
+        },
+        "text": "辛者库的旧籍翻到你的名字。经办人问你是照旧当差，还是愿意试一条新的出路。你没有御前旧事可讲，只有这些年真正办过的差事。"
+      },
+      {
+        "condition": {
+          "routes": [
+            "consort"
+          ]
+        },
+        "text": "你已获官女子身份，终于从下房搬出来。经办人递来新住处的册子，连替你当值的人是谁安排的，也写在里面。"
+      }
+    ]
+  },
+  {
+    "id": 2010,
+    "title": "寿宴上的一件差事",
+    "text": "寿宴忙到最后，仍缺一个能把事情办稳的人。你可以把本事露出来，也可以只把礼数做足。这一次被看见，往后就会有人记住。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "duty",
+      "literacy"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 27
+    },
+    "choices": [
+      {
+        "id": "yield",
+        "text": "让出这一次机会",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把机会让过去，只做手头差事。没有新的赏识，也没有替别人担下出头的风险。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把机会让过去，只做手头差事。没有新的赏识，也没有替别人担下出头的风险。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把机会让过去，只做手头差事。没有新的赏识，也没有替别人担下出头的风险。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "show",
+        "text": "把才艺展示出来",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "FAV": 12,
+            "REP": 3
+          },
+          "flags": [
+            "seek_promotion",
+            "promotion_recommended",
+            "did_audience"
+          ],
+          "rumor": false,
+          "text": "你把那件差事做得漂亮，皇帝问了你的名字。若尚是宫女，推荐也随之落实；年末才正式封位。"
+        },
+        "partial": {
+          "effect": {
+            "FAV": 5,
+            "REP": -1
+          },
+          "flags": [
+            "seek_promotion",
+            "did_audience"
+          ],
+          "rumor": false,
+          "text": "你被看见了，却没有得到明确推荐。圣宠微薄，仍需要下一次机会。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "才艺出了错，你被遣回去。这次没得到赏识，也没有因此失去别处的机会。"
+        },
+        "tags": [
+          "audience",
+          "favor"
+        ],
+        "condition": {
+          "routes": [
+            "open",
+            "consort"
+          ],
+          "npcAlive": [
+            "emperor"
+          ]
+        },
+        "targetNpc": "emperor"
+      },
+      {
+        "id": "accounts",
+        "text": "把礼单核清",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4,
+            "TAI": 10
+          },
+          "flags": [
+            "did_ritual_accounts"
+          ],
+          "rumor": false,
+          "text": "礼单没有再出差错。经办人知道你能把账核稳，所得是办事的口碑。礼单呈到慈宁宫，太后听说这次办得齐整。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你补了礼单，仍漏了一处。差事办完，人情却没留下。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "礼单对不上，你只好把实情报出去，承担核账失误。"
+        },
+        "tags": [
+          "literacy"
+        ],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2011,
+    "title": "李公公说只是个小忙",
+    "text": "李公公把一个名字压在你手边。“留个位置，不费什么事。”你看着那个陌生名字，知道方便从来不是白给的。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "speech",
+      "power"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 31,
+      "npcAlive": [
+        "li_gonggong"
+      ]
+    },
+    "choices": [
+      {
+        "id": "refuse",
+        "text": "不替他留位置",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_li_staff"
+          ],
+          "rumor": false,
+          "text": "你把名字还给他。他没说什么，往后递到你手里的消息却少了。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_li_staff"
+          ],
+          "rumor": false,
+          "text": "你把名字还给他。他没说什么，往后递到你手里的消息却少了。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_li_staff"
+          ],
+          "rumor": false,
+          "text": "你把名字还给他。他没说什么，往后递到你手里的消息却少了。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "agree",
+        "text": "把人安排进来",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_place_li_staff"
+          ],
+          "rumor": false,
+          "text": "人进来了，李公公也把消息递得更快。你在册上留下的名字，将来有人问起时不能说不知道。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_place_li_staff"
+          ],
+          "rumor": false,
+          "text": "人进来了，李公公也把消息递得更快。你在册上留下的名字，将来有人问起时不能说不知道。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_place_li_staff"
+          ],
+          "rumor": false,
+          "text": "人进来了，李公公也把消息递得更快。你在册上留下的名字，将来有人问起时不能说不知道。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "investigate",
+        "text": "先查清来历",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "know_li_staff"
+          ],
+          "rumor": false,
+          "text": "你查明这人替谁办过事，再决定只给他外围差事。便利与风险终于分开了一点。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_place_li_staff"
+          ],
+          "rumor": false,
+          "text": "你只查到一半。他仍被安排进来，你却已经得罪了经办人。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "enemy_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "查问的话传回李公公耳中。他扣下消息，也记住你想追查他的安排。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [
+          "investigation"
+        ],
+        "condition": {},
+        "targetNpc": "li_gonggong"
+      }
+    ],
+    "variants": [
+      {
+        "condition": {
+          "min": {
+            "GUI": 7
+          }
+        },
+        "text": "他先把名字递过来，再说不费什么事。你看得明白：他要的不是一声谢，而是你在册上留下的责任。"
+      },
+      {
+        "condition": {
+          "requireFlags": [
+            "owe_li_gonggong",
+            "好差事"
+          ]
+        },
+        "text": "李公公提起当年给你换过的差事，接着递来一个陌生名字。旧交易已经兑现过，这回他要的是你的安排。"
+      },
+      {
+        "condition": {
+          "requireFlags": [
+            "owe_li_gonggong"
+          ],
+          "excludeFlags": [
+            "好差事"
+          ]
+        },
+        "text": "李公公又递来一个名字。你记得钱已经付过，差事却没换成。这次你可以追问，而不必把失败的交易当作恩情。"
+      }
+    ],
+    "targetNpc": "li_gonggong"
+  },
+  {
+    "id": 2012,
+    "title": "那十五两有了回信",
+    "text": "托人寄出去的十五两，终于有了回音。信里既有那笔钱的去向，也有新的求助。看完之后，你把信折了很久。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 60,
+    "timing": "main",
+    "tags": [
+      "social"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 31,
+      "requireFlags": [
+        "顾家"
+      ]
+    },
+    "choices": [
+      {
+        "id": "reply",
+        "text": "说明暂时无力再寄",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_family_reply"
+          ],
+          "rumor": false,
+          "text": "你把难处写清楚，没有凭空许下一笔钱。信仍寄出，关系却要承受这次拒绝。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_family_reply"
+          ],
+          "rumor": false,
+          "text": "你把难处写清楚，没有凭空许下一笔钱。信仍寄出，关系却要承受这次拒绝。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_family_reply"
+          ],
+          "rumor": false,
+          "text": "你把难处写清楚，没有凭空许下一笔钱。信仍寄出，关系却要承受这次拒绝。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "send",
+        "text": "再寄十两",
+        "check": null,
+        "cost": {
+          "SIL": 10
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_family_support"
+          ],
+          "rumor": false,
+          "text": "十两托人带出去。对方得以再撑一阵，你也把收款人的去处记得更清楚。",
+          "changes": {}
+        },
+        "partial": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_family_support"
+          ],
+          "rumor": false,
+          "text": "十两托人带出去。对方得以再撑一阵，你也把收款人的去处记得更清楚。",
+          "changes": {}
+        },
+        "failure": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_family_support"
+          ],
+          "rumor": false,
+          "text": "十两托人带出去。对方得以再撑一阵，你也把收款人的去处记得更清楚。",
+          "changes": {}
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "trace",
+        "text": "问清收款去向",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "GUI": 1
+          },
+          "flags": [
+            "know_family_money"
+          ],
+          "rumor": false,
+          "text": "你核清了收款的人和用处。以后再寄钱，不必只凭一句带到了。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_family_reply"
+          ],
+          "rumor": false,
+          "text": "去处查清一半，信里仍有遮掩。你没有再寄，也没有轻易断绝。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "回信迟迟不来。你花了周折，却无法确认那笔钱到底到了谁手里。"
+        },
+        "tags": [
+          "investigation"
+        ],
+        "condition": {}
+      }
+    ],
+    "variants": [
+      {
+        "condition": {
+          "origins": [
+            "3"
+          ]
+        },
+        "text": "受托人送来一封信，写的是尚存亲属的去处。十五两没有寄给早已不在的人；它曾帮一个活着的人熬过最难的日子。"
+      }
+    ]
+  },
+  {
+    "id": 2013,
+    "title": "新来的人是谁安排的",
+    "text": "新经办的人进了院子，手脚利索，却总把话递给外头的人。方便与不安一起来到你身边。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "duty",
+      "power"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 33
+    },
+    "choices": [
+      {
+        "id": "limit",
+        "text": "先分派外围差事",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_limit_staff"
+          ],
+          "rumor": false,
+          "text": "你没赶走他，也没把要害交给他。少了些便利，却保住了一点余地。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_limit_staff"
+          ],
+          "rumor": false,
+          "text": "你没赶走他，也没把要害交给他。少了些便利，却保住了一点余地。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_limit_staff"
+          ],
+          "rumor": false,
+          "text": "你没赶走他，也没把要害交给他。少了些便利，却保住了一点余地。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "keep",
+        "text": "留下这个帮手",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_keep_staff"
+          ],
+          "rumor": false,
+          "text": "差事顺了许多，你也开始依靠这个人。将来问到他的来路，你不能说从未留过。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_keep_staff"
+          ],
+          "rumor": false,
+          "text": "差事顺了许多，你也开始依靠这个人。将来问到他的来路，你不能说从未留过。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_keep_staff"
+          ],
+          "rumor": false,
+          "text": "差事顺了许多，你也开始依靠这个人。将来问到他的来路，你不能说从未留过。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "replace",
+        "text": "花十五两换一个经办人",
+        "check": null,
+        "cost": {
+          "SIL": 15
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_replace_staff"
+          ],
+          "rumor": false,
+          "text": "旧人调走，新人另来。钱花出去了，消息渠道也随之换了一条。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_replace_staff"
+          ],
+          "rumor": false,
+          "text": "旧人调走，新人另来。钱花出去了，消息渠道也随之换了一条。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_replace_staff"
+          ],
+          "rumor": false,
+          "text": "旧人调走，新人另来。钱花出去了，消息渠道也随之换了一条。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2014,
+    "title": "德妃替你挡了一次",
+    "text": "德妃替你挡下了一次责问，随后把一件小差事交来。她没有催你谢恩，只问愿不愿意接下。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social"
+    ],
+    "condition": {
+      "minAge": 22,
+      "maxAge": 35,
+      "npcAlive": [
+        "deifei"
+      ]
+    },
+    "choices": [
+      {
+        "id": "decline",
+        "text": "不接这份情",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_deifei"
+          ],
+          "rumor": false,
+          "text": "你谢过她，却没有接差事。原来的麻烦仍要自己面对，这份庇护也没有落到你手里。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_deifei"
+          ],
+          "rumor": false,
+          "text": "你谢过她，却没有接差事。原来的麻烦仍要自己面对，这份庇护也没有落到你手里。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_deifei"
+          ],
+          "rumor": false,
+          "text": "你谢过她，却没有接差事。原来的麻烦仍要自己面对，这份庇护也没有落到你手里。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "recommend",
+        "text": "接受御前推荐，先把差事办完",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "seek_promotion",
+            "promotion_recommended",
+            "ally_deifei",
+            "did_deifei_task"
+          ],
+          "rumor": false,
+          "text": "你办完差事，她当面让人递了名。推荐已经落实，不需要先攒够圣宠才能在年末交接。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "seek_promotion"
+          ],
+          "rumor": false,
+          "text": "差事办到一半出了岔子，她暂缓递名。你仍可向别处争取，不必把这一回当作终局。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "seek_promotion"
+          ],
+          "rumor": false,
+          "text": "差事办砸了，推荐没有递出。她退回册子，也让你自己收拾原来的麻烦。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {
+          "routes": [
+            "open"
+          ],
+          "maxAge": 25
+        },
+        "targetNpc": "deifei"
+      },
+      {
+        "id": "ask",
+        "text": "先问她要你做什么",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "ally_deifei",
+            "did_deifei_task"
+          ],
+          "rumor": false,
+          "text": "你问清了差事的用途，再接下它。庇护有了条件，你没有装作不知道。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 1
+          },
+          "flags": [
+            "did_deifei_task"
+          ],
+          "rumor": false,
+          "text": "她只说了半句。你得到一些庇护，也留下一个尚未问清的任务。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "她把差事收回去。你没有进她的圈子，也没能借到这次庇护。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {},
+        "targetNpc": "deifei"
+      }
+    ],
+    "targetNpc": "deifei",
+    "variants": [
+      {
+        "condition": {
+          "min": {
+            "GUI": 7
+          }
+        },
+        "text": "她挡下责问后才递差事。你听明白其中的次序：庇护已经给过，这一回她在等你自己说愿意。"
+      }
+    ]
+  },
+  {
+    "id": 2015,
+    "title": "药匣上的封条",
+    "text": "贵妃的人把一个药匣放在你面前。封条已经揭过一次，里面的药要送往德妃宫里。“只换个经办名字。”那人说。你知道换的不止名字。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 70,
+    "timing": "main",
+    "tags": [
+      "scheme",
+      "power"
+    ],
+    "condition": {
+      "minAge": 24,
+      "maxAge": 34,
+      "npcAlive": [
+        "guifei",
+        "deifei"
+      ]
+    },
+    "choices": [
+      {
+        "id": "silent",
+        "text": "装作不知道",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "scheme_case",
+            "scheme_silent",
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "你把药匣推回去，没有动它。但你看见过封条，这件事查起来时仍可能问到你。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "scheme_case",
+            "scheme_silent",
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "你把药匣推回去，没有动它。但你看见过封条，这件事查起来时仍可能问到你。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "scheme_case",
+            "scheme_silent",
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "你把药匣推回去，没有动它。但你看见过封条，这件事查起来时仍可能问到你。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "join",
+        "text": "参与调换",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "SIL": 20,
+            "REP": -8
+          },
+          "flags": [
+            "scheme_case",
+            "scheme_joined",
+            "case_unresolved",
+            "did_poison_delivery"
+          ],
+          "rumor": false,
+          "text": "你换了经办名字，把药匣送出。有人记得你肯做事，也有人留下了你的签名。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "guifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "SIL": 20,
+            "REP": -8
+          },
+          "flags": [
+            "scheme_case",
+            "scheme_joined",
+            "case_unresolved",
+            "did_poison_delivery"
+          ],
+          "rumor": false,
+          "text": "你换了经办名字，把药匣送出。有人记得你肯做事，也有人留下了你的签名。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "guifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "SIL": 20,
+            "REP": -8
+          },
+          "flags": [
+            "scheme_case",
+            "scheme_joined",
+            "case_unresolved",
+            "did_poison_delivery"
+          ],
+          "rumor": false,
+          "text": "你换了经办名字，把药匣送出。有人记得你肯做事，也有人留下了你的签名。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "guifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "tags": [
+          "scheme"
+        ],
+        "condition": {},
+        "targetNpc": "guifei"
+      },
+      {
+        "id": "report",
+        "text": "告发这次安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "scheme_case",
+            "scheme_reported",
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "你把封条和经办名字报了上去。匣子被扣下，消息来源也随之暴露。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "guifei",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "scheme_case",
+            "scheme_reported",
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "你把封条和经办名字报了上去。匣子被扣下，消息来源也随之暴露。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "guifei",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "scheme_case",
+            "scheme_reported",
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "你把封条和经办名字报了上去。匣子被扣下，消息来源也随之暴露。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "guifei",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {},
+        "targetNpc": "guifei"
+      }
+    ],
+    "targetNpc": "guifei"
+  },
+  {
+    "id": 2016,
+    "title": "翠儿让你换一句话",
+    "text": "翠儿来得很急。“有人问那只药匣。你能不能换一句话？”她没先说自己已经答过什么。你们之间那些旧事，忽然都挤在这一句里。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 80,
+    "timing": "main",
+    "tags": [
+      "social"
+    ],
+    "condition": {
+      "minAge": 24,
+      "maxAge": 36,
+      "requireFlags": [
+        "scheme_case"
+      ],
+      "npcAlive": [
+        "cuier"
+      ]
+    },
+    "choices": [
+      {
+        "id": "refuse",
+        "text": "不替她改口",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "cuier_testimony_done"
+          ],
+          "rumor": false,
+          "text": "你拒绝改口。她只能面对自己已经说过的话，你也失去一次相互遮掩的机会。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "cuier_testimony_done"
+          ],
+          "rumor": false,
+          "text": "你拒绝改口。她只能面对自己已经说过的话，你也失去一次相互遮掩的机会。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "cuier_testimony_done"
+          ],
+          "rumor": false,
+          "text": "你拒绝改口。她只能面对自己已经说过的话，你也失去一次相互遮掩的机会。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "shield",
+        "text": "替她遮掩",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "cuier_testimony_done",
+            "did_cover_cuier"
+          ],
+          "rumor": false,
+          "text": "你把话改得与她相合。翠儿暂时安全了，你却在证词里留下了自己承担的一部分。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "cuier_testimony_done",
+            "did_cover_cuier"
+          ],
+          "rumor": false,
+          "text": "你把话改得与她相合。翠儿暂时安全了，你却在证词里留下了自己承担的一部分。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "cuier_testimony_done",
+            "did_cover_cuier"
+          ],
+          "rumor": false,
+          "text": "你把话改得与她相合。翠儿暂时安全了，你却在证词里留下了自己承担的一部分。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "truth",
+        "text": "请她把事实说清",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "cuier_testimony_done",
+            "know_cuier_testimony"
+          ],
+          "rumor": false,
+          "text": "她终于说出当时谁在场。你们的证词不再全靠默契，也有了可以核对的事实。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "cuier_testimony_done"
+          ],
+          "rumor": false,
+          "text": "她说了半句，仍藏着要紧一处。你只能把这半句带去查问。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "cuier_testimony_done",
+            "enemy_cuier"
+          ],
+          "rumor": false,
+          "text": "她改口称你才是经办者，把责任推过来。这次构陷有了明确的人，不再是下房里的无名敌意。",
+          "harmedBy": "cuier",
+          "changes": {
+            "npcs": [
+              {
+                "id": "cuier",
+                "relationDelta": -2
+              }
+            ]
+          }
+        },
+        "tags": [
+          "speech",
+          "investigation"
+        ],
+        "condition": {},
+        "targetNpc": "cuier"
+      }
+    ],
+    "targetNpc": "cuier"
+  },
+  {
+    "id": 2017,
+    "title": "谁来回答这句话",
+    "text": "药匣、经办册和证词排在桌上。主持查问的人问你：哪一件是亲眼见过，哪一句只是听别人说的？这一次，答话有了证据的重量。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 90,
+    "timing": "main",
+    "tags": [
+      "power"
+    ],
+    "condition": {
+      "minAge": 24,
+      "maxAge": 45,
+      "requireFlags": [
+        "scheme_case"
+      ],
+      "any": [
+        {
+          "requireFlags": [
+            "cuier_testimony_done"
+          ]
+        },
+        {
+          "npcDead": [
+            "cuier"
+          ]
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "own",
+        "text": "承认自己承担的部分",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "case_closed"
+          ],
+          "rumor": false,
+          "text": "你把自己做过和没做过的事分开说清。责任没有全消失，案子却不再靠猜来定。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "case_closed"
+          ],
+          "rumor": false,
+          "text": "你把自己做过和没做过的事分开说清。责任没有全消失，案子却不再靠猜来定。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "case_closed"
+          ],
+          "rumor": false,
+          "text": "你把自己做过和没做过的事分开说清。责任没有全消失，案子却不再靠猜来定。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "evidence",
+        "text": "交出可核对的证据",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 6
+          },
+          "flags": [
+            "case_closed",
+            "did_case_evidence"
+          ],
+          "rumor": false,
+          "text": "经办册与证词对上了。你交出去的材料成为结案的一部分，药匣的责任不再随意往下压。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "证据只能证明一半。嫌疑暂时没有洗清，仍要等下一次核对。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "证据说不通，你的证词反而被记下。责任还悬着，没有人答应就此放过。"
+        },
+        "tags": [
+          "investigation"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "witness",
+        "text": "请求再核对证人",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "case_closed"
+          ],
+          "rumor": false,
+          "text": "新的证人补足了缺口。你没有删去自己的责任，也没有替别人背走全部。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "证人来得迟，只能暂缓定案。你得保住这份口供，等下一次查问。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -6
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "证人不肯改口，你承担了眼下的处罚。案子仍未结清，旧事会再追来。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2018,
+    "title": "这句话该带到哪一宫",
+    "text": "一位仍掌权的妃嫔托经办人递来一句话。照原样带过去，便是差事；改一句，便成了你自己的站队。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social"
+    ],
+    "condition": {
+      "minAge": 23,
+      "maxAge": 37,
+      "any": [
+        {
+          "npcAlive": [
+            "queen"
+          ]
+        },
+        {
+          "npcAlive": [
+            "guifei"
+          ]
+        },
+        {
+          "npcAlive": [
+            "deifei"
+          ]
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "leave",
+        "text": "不当传话人",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你退回这次传话。没有借到新的关系，也没有让别人拿你的嘴去做事。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你退回这次传话。没有借到新的关系，也没有让别人拿你的嘴去做事。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你退回这次传话。没有借到新的关系，也没有让别人拿你的嘴去做事。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "deliver",
+        "text": "把话原样带到",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_deliver_message"
+          ],
+          "rumor": false,
+          "text": "话照原样送到，收话的人知道这次经办可靠。你也记得自己带的是谁的意思。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_deliver_message"
+          ],
+          "rumor": false,
+          "text": "话送到了，却慢了一步。对方没有怪话本身，只记住你的迟误。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -6
+          },
+          "flags": [
+            "stain_message"
+          ],
+          "rumor": false,
+          "text": "你把要紧一处说错了。站队的话成了自己的话，责问也直接追来。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "warn",
+        "text": "提醒可能受牵连的人",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_warn_message"
+          ],
+          "rumor": false,
+          "text": "对方先有了准备。消息保住一个人，也让原来的发话者知道你没有只做传声筒。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_warn_message"
+          ],
+          "rumor": false,
+          "text": "提醒晚了一步，只能少些损失。你暴露了消息渠道，却没能完全保住对方。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "stain_message"
+          ],
+          "rumor": false,
+          "text": "提醒的话传回原处。消息没起作用，你却先失去了那条渠道。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2019,
+    "title": "一件洗旧的衣裳",
+    "text": "箱底翻出一件洗旧的衣裳。针脚有些眼熟，来处却要看你这些年究竟留过哪些人。它不值多少银子，去处仍得由你决定。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social"
+    ],
+    "condition": {
+      "minAge": 23,
+      "maxAge": 40
+    },
+    "choices": [
+      {
+        "id": "keep",
+        "text": "留下衣裳",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "kept_old_clothes"
+          ],
+          "rumor": false,
+          "text": "衣裳重新叠回箱底。你留下的是一件有来处的东西，不是一个凭空生出的盟友。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "kept_old_clothes"
+          ],
+          "rumor": false,
+          "text": "衣裳重新叠回箱底。你留下的是一件有来处的东西，不是一个凭空生出的盟友。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "kept_old_clothes"
+          ],
+          "rumor": false,
+          "text": "衣裳重新叠回箱底。你留下的是一件有来处的东西，不是一个凭空生出的盟友。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "give",
+        "text": "送给眼下需要的人",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3,
+            "TAI": 5
+          },
+          "flags": [
+            "gave_old_clothes"
+          ],
+          "rumor": false,
+          "text": "衣裳送到当值者手里。你失去一件旧物，换来一个人不必挨冻的冬天。这份接济传到慈宁宫，留下的是待人的口碑。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 3,
+            "TAI": 5
+          },
+          "flags": [
+            "gave_old_clothes"
+          ],
+          "rumor": false,
+          "text": "衣裳送到当值者手里。你失去一件旧物，换来一个人不必挨冻的冬天。这份接济传到慈宁宫，留下的是待人的口碑。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 3,
+            "TAI": 5
+          },
+          "flags": [
+            "gave_old_clothes"
+          ],
+          "rumor": false,
+          "text": "衣裳送到当值者手里。你失去一件旧物，换来一个人不必挨冻的冬天。这份接济传到慈宁宫，留下的是待人的口碑。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "sell",
+        "text": "卖掉换三两应急",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "SIL": 3
+          },
+          "flags": [
+            "sold_old_clothes"
+          ],
+          "rumor": false,
+          "text": "三两到手，衣裳离开箱底。此后不能再拿同一件东西换第二笔钱。"
+        },
+        "partial": {
+          "effect": {
+            "SIL": 3
+          },
+          "flags": [
+            "sold_old_clothes"
+          ],
+          "rumor": false,
+          "text": "三两到手，衣裳离开箱底。此后不能再拿同一件东西换第二笔钱。"
+        },
+        "failure": {
+          "effect": {
+            "SIL": 3
+          },
+          "flags": [
+            "sold_old_clothes"
+          ],
+          "rumor": false,
+          "text": "三两到手，衣裳离开箱底。此后不能再拿同一件东西换第二笔钱。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2020,
+    "title": "她这次是真的走不了",
+    "text": "有人求你保住一个受牵连的帮手。名字可能是你认得的旧人，也可能只是替你办过差事的人；无论是谁，求情都不再是一句话的事。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social",
+      "power"
+    ],
+    "condition": {
+      "minAge": 25,
+      "maxAge": 41
+    },
+    "choices": [
+      {
+        "id": "limit",
+        "text": "说明自己只能帮到这里",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_limit_help"
+          ],
+          "rumor": false,
+          "text": "你把能做的说清楚，没有许下做不到的庇护。对方失望，仍知道你不是在敷衍。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_limit_help"
+          ],
+          "rumor": false,
+          "text": "你把能做的说清楚，没有许下做不到的庇护。对方失望，仍知道你不是在敷衍。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_limit_help"
+          ],
+          "rumor": false,
+          "text": "你把能做的说清楚，没有许下做不到的庇护。对方失望，仍知道你不是在敷衍。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "pay",
+        "text": "花二十两保人",
+        "check": null,
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_protect_helper"
+          ],
+          "rumor": false,
+          "text": "银子换来一次重新核查，受牵连者得以留下。你把这笔钱和他的名字记在同一页。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_protect_helper"
+          ],
+          "rumor": false,
+          "text": "银子换来一次重新核查，受牵连者得以留下。你把这笔钱和他的名字记在同一页。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_protect_helper"
+          ],
+          "rumor": false,
+          "text": "银子换来一次重新核查，受牵连者得以留下。你把这笔钱和他的名字记在同一页。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "exchange",
+        "text": "拿掌握的材料交换",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_protect_helper",
+            "did_trade_secret"
+          ],
+          "rumor": false,
+          "text": "材料确实有用，对方答应留人。你保住了帮手，也交出一个不能再随意使用的秘密。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_trade_secret"
+          ],
+          "rumor": false,
+          "text": "材料只换来缓刑。你交出了秘密，还要继续为这个人承担后果。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -7
+          },
+          "flags": [
+            "did_trade_secret"
+          ],
+          "rumor": false,
+          "text": "材料没有换来庇护，反而暴露你知道得太多。人没保住，秘密也不再安全。"
+        },
+        "tags": [
+          "investigation"
+        ],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2021,
+    "title": "这个孩子托到你这里",
+    "text": "外头的受托人把一个七岁孩子的去处写在信里。你可以亲自照看，也可以替他找别的监护者。这份托付没有皇嗣名分，只有一个活人的将来。",
+    "act": 2,
+    "module": "care",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "care",
+      "social"
+    ],
+    "condition": {
+      "minAge": 25,
+      "maxAge": 40
+    },
+    "choices": [
+      {
+        "id": "refuse",
+        "text": "拒绝这份托付",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的难处说清楚，没有接下养不起、护不住的责任。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的难处说清楚，没有接下养不起、护不住的责任。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的难处说清楚，没有接下养不起、护不住的责任。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "care",
+        "text": "接下照料",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_entrust_child"
+          ],
+          "rumor": false,
+          "text": "你把孩子安顿下来，添了一份日常用度，也添了一份真实牵挂。他不是皇嗣，不能替你换来摄政资格。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": false,
+              "guardian": "player"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_entrust_child"
+          ],
+          "rumor": false,
+          "text": "你把孩子安顿下来，添了一份日常用度，也添了一份真实牵挂。他不是皇嗣，不能替你换来摄政资格。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": false,
+              "guardian": "player"
+            }
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_entrust_child"
+          ],
+          "rumor": false,
+          "text": "你把孩子安顿下来，添了一份日常用度，也添了一份真实牵挂。他不是皇嗣，不能替你换来摄政资格。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": false,
+              "guardian": "player"
+            }
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "outside",
+        "text": "花十两帮找外头监护者",
+        "check": null,
+        "cost": {
+          "SIL": 10
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_entrust_child"
+          ],
+          "rumor": false,
+          "text": "十两换来一处可靠去所。你没有把孩子留在身边，仍记得这次自己安排过他的去处。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": false,
+              "guardian": "outside"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_entrust_child"
+          ],
+          "rumor": false,
+          "text": "十两换来一处可靠去所。你没有把孩子留在身边，仍记得这次自己安排过他的去处。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": false,
+              "guardian": "outside"
+            }
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_entrust_child"
+          ],
+          "rumor": false,
+          "text": "十两换来一处可靠去所。你没有把孩子留在身边，仍记得这次自己安排过他的去处。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": false,
+              "guardian": "outside"
+            }
+          }
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2022,
+    "title": "再请一个人诊脉",
+    "text": "第二位医者翻过原来的诊案。“我可以再看，但不能许你一个更好的结果。”你看着桌上的诊费，知道再问一次也需要代价。",
+    "act": 2,
+    "module": "care",
+    "grade": 1,
+    "weight": 8,
+    "once": false,
+    "priority": 90,
+    "timing": "followup",
+    "tags": [
+      "care"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 45
+    },
+    "choices": [
+      {
+        "id": "accept",
+        "text": "接受现有判断，继续现有照护",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "accepted_medical_advice"
+          ],
+          "rumor": false,
+          "text": "你接受原来的判断。若正在妊娠，就按现有风险继续照护；寻常不适则回去休养。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "accepted_medical_advice"
+          ],
+          "rumor": false,
+          "text": "你接受原来的判断。若正在妊娠，就按现有风险继续照护；寻常不适则回去休养。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "accepted_medical_advice"
+          ],
+          "rumor": false,
+          "text": "你接受原来的判断。若正在妊娠，就按现有风险继续照护；寻常不适则回去休养。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "second",
+        "text": "付四十两请第二意见",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {
+          "SIL": 40
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [
+            "did_second_opinion"
+          ],
+          "rumor": false,
+          "text": "第二位医者补出了照护上的疏漏。风险没有凭一句话消失，但需要怎样安排终于更清楚。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_second_opinion"
+          ],
+          "rumor": false,
+          "text": "第二意见与原来相同。四十两已经付出，没有买到一次保证更好的结果。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_second_opinion"
+          ],
+          "rumor": false,
+          "text": "新诊案仍不能解除风险。你付了诊费，也必须面对原来那份判断。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "stop",
+        "text": "停止进一步求诊；若有妊娠，按医嘱终止",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "stopped_medical_care"
+          ],
+          "rumor": false,
+          "text": "你没有继续求诊。妊娠若已确认，就在医者照护下终止；寻常求诊则不再追加费用。",
+          "changes": {
+            "pregnancy": null
+          }
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "stopped_medical_care"
+          ],
+          "rumor": false,
+          "text": "你没有继续求诊。妊娠若已确认，就在医者照护下终止；寻常求诊则不再追加费用。",
+          "changes": {
+            "pregnancy": null
+          }
+        },
+        "failure": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "stopped_medical_care"
+          ],
+          "rumor": false,
+          "text": "你没有继续求诊。妊娠若已确认，就在医者照护下终止；寻常求诊则不再追加费用。",
+          "changes": {
+            "pregnancy": null
+          }
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2023,
+    "title": "谁来守这一夜",
+    "text": "这一夜需要有人照料。可能是托给你的孩子，也可能是旧差事里的病人。能守一夜的亲近，与能花钱请人的便利，不能全都留下。",
+    "act": 2,
+    "module": "care",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "care"
+    ],
+    "condition": {
+      "minAge": 25,
+      "maxAge": 42
+    },
+    "choices": [
+      {
+        "id": "return",
+        "text": "交还原来的照料安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把照料交回原处，没有许下长久陪护。眼前的人仍有人管，你也少了一次亲近。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把照料交回原处，没有许下长久陪护。眼前的人仍有人管，你也少了一次亲近。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把照料交回原处，没有许下长久陪护。眼前的人仍有人管，你也少了一次亲近。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "guard",
+        "text": "自己守这一夜",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": 4
+          },
+          "flags": [
+            "did_guard_night"
+          ],
+          "rumor": false,
+          "text": "你守到天亮，眼前的人终于安稳下来。亲近是实在的，劳累也落在你自己身上。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -2,
+            "REP": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你守了半夜便撑不住，只好再找人换下。留下了一点亲近，也留下更多劳累。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2,
+            "REP": -4
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你没能照料好，病人又发了热。别人接手后，你还要承担这次失误。"
+        },
+        "tags": [
+          "standing"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "hire",
+        "text": "花八两请人照护",
+        "check": null,
+        "cost": {
+          "SIL": 8
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_hire_carer"
+          ],
+          "rumor": false,
+          "text": "照护的人来了。你少受些劳累，却也少了一夜在身边的亲近。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_hire_carer"
+          ],
+          "rumor": false,
+          "text": "照护的人来了。你少受些劳累，却也少了一夜在身边的亲近。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_hire_carer"
+          ],
+          "rumor": false,
+          "text": "照护的人来了。你少受些劳累，却也少了一夜在身边的亲近。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2024,
+    "title": "那本账又推到面前",
+    "text": "一册账又推到你面前。纸上还是那些数字，你的位置却变了：有的人要核清它，有的人要决定这院里以后怎样花钱。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 60,
+    "timing": "main",
+    "tags": [
+      "power",
+      "literacy"
+    ],
+    "condition": {
+      "minAge": 33,
+      "maxAge": 42
+    },
+    "choices": [
+      {
+        "id": "report",
+        "text": "把实情上报",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_report_accounts"
+          ],
+          "rumor": false,
+          "text": "你把缺额和经办人照实报出去，没有替谁悄悄填平。账册留下了可以再查的事实。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_report_accounts"
+          ],
+          "rumor": false,
+          "text": "你把缺额和经办人照实报出去，没有替谁悄悄填平。账册留下了可以再查的事实。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_report_accounts"
+          ],
+          "rumor": false,
+          "text": "你把缺额和经办人照实报出去，没有替谁悄悄填平。账册留下了可以再查的事实。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "manage",
+        "text": "接下整顿一宫的责任",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 6,
+            "TAI": 10
+          },
+          "flags": [
+            "did_manage_palace"
+          ],
+          "rumor": false,
+          "text": "你把账核清，也把院务重新安排好。这一次，你真正掌过一宫的事。太后听说院务整顿有实效，对你的办事本领多了一份认可。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 1
+          },
+          "flags": [
+            "did_manage_attempt"
+          ],
+          "rumor": false,
+          "text": "账核清大半，院务仍有拖欠。你承担了整顿责任，还没办到足以据此晋升。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "stain_accounts"
+          ],
+          "rumor": false,
+          "text": "整顿办不下去，旧经办人把欠账推回来。你留下责任，没有得到掌事的成果。"
+        },
+        "tags": [
+          "literacy",
+          "investigation"
+        ],
+        "condition": {
+          "routes": [
+            "consort"
+          ]
+        }
+      },
+      {
+        "id": "audit",
+        "text": "只承担核账这份差事",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5,
+            "TAI": 5
+          },
+          "flags": [
+            "did_audit_accounts"
+          ],
+          "rumor": false,
+          "text": "你核清了账，交回经办册。这是办事本领，不会把宫女核账说成掌了一宫。实账呈上去，慈宁宫也知道你没有替谁遮掩。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 1
+          },
+          "flags": [
+            "did_audit_accounts"
+          ],
+          "rumor": false,
+          "text": "你核出一处缺额，仍有几笔不平。经办册里留下了你经手的部分。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -6
+          },
+          "flags": [
+            "stain_accounts"
+          ],
+          "rumor": false,
+          "text": "数字核不平，你只好如实交回。这个责任没有因沉默消失。"
+        },
+        "tags": [
+          "literacy"
+        ],
+        "condition": {}
+      }
+    ],
+    "variants": [
+      {
+        "condition": {
+          "min": {
+            "GUI": 7
+          }
+        },
+        "text": "你已经看出缺额背后的经办顺序。这次要决定的不是能不能核平数字，而是谁承认那一笔是自己写的。"
+      }
+    ]
+  },
+  {
+    "id": 2025,
+    "title": "姑姑也有求人这一天",
+    "text": "姑姑把旧册推过来，手指比当年慢了。“有一个人，能不能别交出去？”她没有说那个人也许就是自己。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social",
+      "power"
+    ],
+    "condition": {
+      "minAge": 32,
+      "maxAge": 43,
+      "npcAlive": [
+        "gugu"
+      ]
+    },
+    "choices": [
+      {
+        "id": "innocent",
+        "text": "只保无辜下人，交出实账",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_limit_gugu_help"
+          ],
+          "rumor": false,
+          "text": "你没有保下所有旧账，只把无辜的经办人分出来。姑姑知道你的援手有界限。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_limit_gugu_help"
+          ],
+          "rumor": false,
+          "text": "你没有保下所有旧账，只把无辜的经办人分出来。姑姑知道你的援手有界限。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_limit_gugu_help"
+          ],
+          "rumor": false,
+          "text": "你没有保下所有旧账，只把无辜的经办人分出来。姑姑知道你的援手有界限。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "save",
+        "text": "替她求情",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_save_gugu"
+          ],
+          "rumor": false,
+          "text": "你把人情和材料用上，姑姑得以留下。她当年给过的恩威，终于换到你手里处置。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_save_gugu"
+          ],
+          "rumor": false,
+          "text": "姑姑免去重罚，却失了原差事。你保住她的人，没保住她的权。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -6
+          },
+          "flags": [
+            "gugu_legacy"
+          ],
+          "rumor": false,
+          "text": "求情晚了一步。姑姑被处死，旧册留在你手里，往后不会再有人来替她说话。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "alive": false
+              }
+            ]
+          }
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {},
+        "targetNpc": "gugu"
+      },
+      {
+        "id": "give",
+        "text": "交出她留下的册子",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "did_expose_gugu"
+          ],
+          "rumor": false,
+          "text": "册子交到查问的人手里。你切开旧账，也切断了她最后向你求援的路。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": -2
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "did_expose_gugu"
+          ],
+          "rumor": false,
+          "text": "册子交到查问的人手里。你切开旧账，也切断了她最后向你求援的路。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": -2
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "did_expose_gugu"
+          ],
+          "rumor": false,
+          "text": "册子交到查问的人手里。你切开旧账，也切断了她最后向你求援的路。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "gugu",
+                "relationDelta": -2
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ],
+    "targetNpc": "gugu"
+  },
+  {
+    "id": 2026,
+    "title": "翠儿留下的那个人",
+    "text": "翠儿来问一份照料能不能落到你这里。若她已经不在，只有实际留下的托付会来到这页日记，不能凭一段回忆替她造出孩子。",
+    "act": 2,
+    "module": "care",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social",
+      "care"
+    ],
+    "condition": {
+      "minAge": 30,
+      "maxAge": 44,
+      "any": [
+        {
+          "npcAlive": [
+            "cuier"
+          ]
+        },
+        {
+          "npcDead": [
+            "cuier"
+          ],
+          "requireFlags": [
+            "cuier_legacy"
+          ]
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "refuse",
+        "text": "不继续承担",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_refuse_cuier_help"
+          ],
+          "rumor": false,
+          "text": "你说明自己不能再承担。旧情留在日记里，没有自动变成终身责任。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_refuse_cuier_help"
+          ],
+          "rumor": false,
+          "text": "你说明自己不能再承担。旧情留在日记里，没有自动变成终身责任。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_refuse_cuier_help"
+          ],
+          "rumor": false,
+          "text": "你说明自己不能再承担。旧情留在日记里，没有自动变成终身责任。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "once",
+        "text": "给十两，帮这一次",
+        "check": null,
+        "cost": {
+          "SIL": 10
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_help_cuier_once"
+          ],
+          "rumor": false,
+          "text": "十两交出去，这次困难暂时缓过。你把一次援手与长久照料分开了。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_help_cuier_once"
+          ],
+          "rumor": false,
+          "text": "十两交出去，这次困难暂时缓过。你把一次援手与长久照料分开了。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_help_cuier_once"
+          ],
+          "rumor": false,
+          "text": "十两交出去，这次困难暂时缓过。你把一次援手与长久照料分开了。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "care",
+        "text": "接下后续照料",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_keep_cuier_promise"
+          ],
+          "rumor": false,
+          "text": "你接下的是一个活人的后续，而不只是对旧事的怀念。翠儿的托付得到了具体安排。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_keep_cuier_promise"
+          ],
+          "rumor": false,
+          "text": "你接下的是一个活人的后续，而不只是对旧事的怀念。翠儿的托付得到了具体安排。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_keep_cuier_promise"
+          ],
+          "rumor": false,
+          "text": "你接下的是一个活人的后续，而不只是对旧事的怀念。翠儿的托付得到了具体安排。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ],
+    "variants": [
+      {
+        "condition": {
+          "npcDead": [
+            "cuier"
+          ]
+        },
+        "text": "翠儿留下的信被送到你这里。信中的托付确实存在；她已经不在，不会再站到你面前求一次。"
+      }
+    ]
+  },
+  {
+    "id": 2027,
+    "title": "李公公要你签个名字",
+    "text": "李公公把一张人员安排推过来。“签个名字，往后好办事。”你看见下面留给经办人的位置，知道签下去就不是旁观了。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "power"
+    ],
+    "condition": {
+      "minAge": 30,
+      "maxAge": 44,
+      "npcAlive": [
+        "li_gonggong"
+      ]
+    },
+    "choices": [
+      {
+        "id": "refuse",
+        "text": "不签这张安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_li_signature"
+          ],
+          "rumor": false,
+          "text": "你把纸推回去。便利少了一份，责任也没有因空白签名落到你头上。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_li_signature"
+          ],
+          "rumor": false,
+          "text": "你把纸推回去。便利少了一份，责任也没有因空白签名落到你头上。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "refused_li_signature"
+          ],
+          "rumor": false,
+          "text": "你把纸推回去。便利少了一份，责任也没有因空白签名落到你头上。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "sign",
+        "text": "签名保住安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_sign_li_staff"
+          ],
+          "rumor": false,
+          "text": "你签下名字。人员安排得以继续，未来的查问也有了你的字迹。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_sign_li_staff"
+          ],
+          "rumor": false,
+          "text": "你签下名字。人员安排得以继续，未来的查问也有了你的字迹。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_sign_li_staff"
+          ],
+          "rumor": false,
+          "text": "你签下名字。人员安排得以继续，未来的查问也有了你的字迹。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "check",
+        "text": "查清后再签",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "know_li_signature"
+          ],
+          "rumor": false,
+          "text": "你核清人员去向，只签自己愿意承担的那一部分。李公公不能再把空白责任推来。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_sign_li_staff"
+          ],
+          "rumor": false,
+          "text": "来路查清一半，李公公仍催你签。你留下的保留意见也写进册里。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "enemy_li_gonggong"
+          ],
+          "rumor": false,
+          "text": "查问的话惊动了经办人。李公公把责任反推给你，构陷来自谁已经清楚。",
+          "harmedBy": "li_gonggong",
+          "changes": {
+            "npcs": [
+              {
+                "id": "li_gonggong",
+                "relationDelta": -1
+              }
+            ]
+          }
+        },
+        "tags": [
+          "investigation"
+        ],
+        "condition": {},
+        "targetNpc": "li_gonggong"
+      }
+    ],
+    "targetNpc": "li_gonggong"
+  },
+  {
+    "id": 2028,
+    "title": "德妃说你变了",
+    "text": "德妃看着你，忽然说：“这些年，你变了。”她再递来一件事，你已经知道接下去会牵动多少人。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social",
+      "speech"
+    ],
+    "condition": {
+      "minAge": 30,
+      "maxAge": 44,
+      "npcAlive": [
+        "deifei"
+      ],
+      "requireFlags": [
+        "did_deifei_task"
+      ]
+    },
+    "choices": [
+      {
+        "id": "limit",
+        "text": "说明能帮的界限",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_limit_deifei"
+          ],
+          "rumor": false,
+          "text": "你把能做和不能做的说清楚。联盟少了无条件的承诺，却保住一份可以继续相处的真实。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_limit_deifei"
+          ],
+          "rumor": false,
+          "text": "你把能做和不能做的说清楚。联盟少了无条件的承诺，却保住一份可以继续相处的真实。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_limit_deifei"
+          ],
+          "rumor": false,
+          "text": "你把能做和不能做的说清楚。联盟少了无条件的承诺，却保住一份可以继续相处的真实。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "continue",
+        "text": "继续替她做事",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_deifei_late_task"
+          ],
+          "rumor": false,
+          "text": "你接下新任务，旧盟约也继续。往后的证词与安排，又多了一处共同责任。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_deifei_late_task"
+          ],
+          "rumor": false,
+          "text": "你接下新任务，旧盟约也继续。往后的证词与安排，又多了一处共同责任。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_deifei_late_task"
+          ],
+          "rumor": false,
+          "text": "你接下新任务，旧盟约也继续。往后的证词与安排，又多了一处共同责任。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": 1
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "evidence",
+        "text": "交出任务中的证据",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [
+            "did_expose_deifei"
+          ],
+          "rumor": false,
+          "text": "你交出证据，任务不再只是两人的私事。她把这次选择看作背弃，你却留下可以核对的事实。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": -2
+              }
+            ]
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [
+            "did_expose_deifei"
+          ],
+          "rumor": false,
+          "text": "你交出证据，任务不再只是两人的私事。她把这次选择看作背弃，你却留下可以核对的事实。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": -2
+              }
+            ]
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [
+            "did_expose_deifei"
+          ],
+          "rumor": false,
+          "text": "你交出证据，任务不再只是两人的私事。她把这次选择看作背弃，你却留下可以核对的事实。",
+          "changes": {
+            "npcs": [
+              {
+                "id": "deifei",
+                "relationDelta": -2
+              }
+            ]
+          }
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ],
+    "targetNpc": "deifei"
+  },
+  {
+    "id": 2029,
+    "title": "家里出了事",
+    "text": "外头的消息送进来：家族旧账、受托亲属或家乡关系，终于牵动宫中的查问。过去寄出去的钱和收进来的接济，都要说清来路。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 60,
+    "timing": "main",
+    "tags": [
+      "power"
+    ],
+    "condition": {
+      "minAge": 40,
+      "maxAge": 44
+    },
+    "choices": [
+      {
+        "id": "cut",
+        "text": "断开银钱往来",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "family_support_lost",
+            "did_cut_family"
+          ],
+          "rumor": false,
+          "text": "你停下往来的银钱。原来的接济不再入账，外头的人也知道你作了切割。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "family_support_lost",
+            "did_cut_family"
+          ],
+          "rumor": false,
+          "text": "你停下往来的银钱。原来的接济不再入账，外头的人也知道你作了切割。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "family_support_lost",
+            "did_cut_family"
+          ],
+          "rumor": false,
+          "text": "你停下往来的银钱。原来的接济不再入账，外头的人也知道你作了切割。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "plead",
+        "text": "带材料替外头的人求情",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_family_plea"
+          ],
+          "rumor": false,
+          "text": "材料能证明一部分事实。你替外头的人争到重新查问，也把自己的名字写进这件事。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "did_family_plea",
+            "family_support_lost"
+          ],
+          "rumor": false,
+          "text": "材料只换来暂缓。外头仍没有脱身，接济也先停了。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "family_support_lost",
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "材料没有说通，责问追到你这里。外头的银钱从此不能再照旧收进来。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "truth",
+        "text": "承认自己知道的事实",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_family_truth",
+            "family_support_lost"
+          ],
+          "rumor": false,
+          "text": "你把知道的部分说清楚，不替外头的人补写无辜，也不替自己造一份全不知情。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_family_truth",
+            "family_support_lost"
+          ],
+          "rumor": false,
+          "text": "你把知道的部分说清楚，不替外头的人补写无辜，也不替自己造一份全不知情。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_family_truth",
+            "family_support_lost"
+          ],
+          "rumor": false,
+          "text": "你把知道的部分说清楚，不替外头的人补写无辜，也不替自己造一份全不知情。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ],
+    "variants": [
+      {
+        "condition": {
+          "origins": [
+            "3"
+          ]
+        },
+        "text": "罪臣旧案被重新翻出。消息问到尚存亲属和当年的经办人，你不能凭自己已经活过这些年，就说旧籍不再有分量。"
+      }
+    ]
+  },
+  {
+    "id": 2030,
+    "title": "当年的证词重新摆上桌",
+    "text": "旧账、经办册和证词再摆上桌。没有污点的人也可能被叫来作证；有旧事的人，却不能只靠一句早忘了就收回当年的选择。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 80,
+    "timing": "main",
+    "tags": [
+      "power"
+    ],
+    "condition": {
+      "minAge": 41,
+      "maxAge": 45
+    },
+    "choices": [
+      {
+        "id": "own",
+        "text": "承认自己的部分责任",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "late_case_closed"
+          ],
+          "rumor": false,
+          "text": "你认下自己真正做过的部分。处罚有了边界，旧嫌疑也正式结清。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "late_case_closed"
+          ],
+          "rumor": false,
+          "text": "你认下自己真正做过的部分。处罚有了边界，旧嫌疑也正式结清。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "late_case_closed"
+          ],
+          "rumor": false,
+          "text": "你认下自己真正做过的部分。处罚有了边界，旧嫌疑也正式结清。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "records",
+        "text": "交出能够核对的材料",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 6,
+            "TAI": 10
+          },
+          "flags": [
+            "late_case_closed"
+          ],
+          "rumor": false,
+          "text": "材料与过去的证词相互印证。旧案结清，你没有把所有责任都推给别人。责任查明后，太后认可你没有把旧账再压给下人。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "材料只说清了一部分。你仍被记下嫌疑，后面的交接不能装作全无旧账。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "材料反而证明了经办责任。你承受这次问责，旧案仍留在册上。"
+        },
+        "tags": [
+          "investigation"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "protect",
+        "text": "保护一个证人的去处",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "late_case_closed",
+            "did_protect_witness"
+          ],
+          "rumor": false,
+          "text": "证人肯把事实说完，你也为他留下去处。案子结了，这份保护仍要继续承担。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "证人留下了，却只肯说半句。你保住一个人，没有因此清掉全部嫌疑。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -8
+          },
+          "flags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "保护没能换来证词，责任又追到你这里。花过的人情不能再要回来。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2031,
+    "title": "这次只能先保一个",
+    "text": "清算到了最后，你能用的银子、人情和便利都有限。有人等你开口。保自己、保一个人、交出便利换较小损失，总得先选一样。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 100,
+    "timing": "main",
+    "tags": [
+      "power",
+      "social"
+    ],
+    "condition": {
+      "minAge": 44,
+      "maxAge": 45
+    },
+    "choices": [
+      {
+        "id": "self",
+        "text": "先保自己",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [
+            "did_save_self"
+          ],
+          "rumor": false,
+          "text": "你把能留给自己的保住。有人因此失望，你也知道这一次把谁放在身后。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [
+            "did_save_self"
+          ],
+          "rumor": false,
+          "text": "你把能留给自己的保住。有人因此失望，你也知道这一次把谁放在身后。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "failure": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [
+            "did_save_self"
+          ],
+          "rumor": false,
+          "text": "你把能留给自己的保住。有人因此失望，你也知道这一次把谁放在身后。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "person",
+        "text": "花二十两保一个实际受牵连的人",
+        "check": null,
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 6
+          },
+          "flags": [
+            "did_save_person"
+          ],
+          "rumor": false,
+          "text": "你把钱和人情用在一个具体的人身上。他得以留下，你自己的余地却少了。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": 6
+          },
+          "flags": [
+            "did_save_person"
+          ],
+          "rumor": false,
+          "text": "你把钱和人情用在一个具体的人身上。他得以留下，你自己的余地却少了。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "failure": {
+          "effect": {
+            "REP": 6
+          },
+          "flags": [
+            "did_save_person"
+          ],
+          "rumor": false,
+          "text": "你把钱和人情用在一个具体的人身上。他得以留下，你自己的余地却少了。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "give",
+        "text": "放弃一份便利，换较小损失",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2,
+            "SIL": -5
+          },
+          "flags": [
+            "did_trade_position"
+          ],
+          "rumor": false,
+          "text": "你交出自己曾掌握的便利，替受牵连者减去一部分损失。你失去的是权力，不是一个未曾存在的孩子。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": 2,
+            "SIL": -5
+          },
+          "flags": [
+            "did_trade_position"
+          ],
+          "rumor": false,
+          "text": "你交出自己曾掌握的便利，替受牵连者减去一部分损失。你失去的是权力，不是一个未曾存在的孩子。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "failure": {
+          "effect": {
+            "REP": 2,
+            "SIL": -5
+          },
+          "flags": [
+            "did_trade_position"
+          ],
+          "rumor": false,
+          "text": "你交出自己曾掌握的便利，替受牵连者减去一部分损失。你失去的是权力，不是一个未曾存在的孩子。",
+          "enqueue": [
+            2033
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2032,
+    "title": "那封信终于送到了",
+    "text": "这些年寄出去的信，终于有一封回到手里。收款人、去处和曾经许过的援手，都有了可以问清的回音。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "social"
+    ],
+    "condition": {
+      "minAge": 40,
+      "maxAge": 45,
+      "any": [
+        {
+          "requireFlags": [
+            "顾家"
+          ]
+        },
+        {
+          "requireFlags": [
+            "did_family_support"
+          ]
+        },
+        {
+          "requireFlags": [
+            "did_daily_2008"
+          ]
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "reply",
+        "text": "只回一封信",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_late_reply"
+          ],
+          "rumor": false,
+          "text": "你回信说明现状，没有再许下一笔钱。关系仍在，但不能只靠旧日承诺延续。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_late_reply"
+          ],
+          "rumor": false,
+          "text": "你回信说明现状，没有再许下一笔钱。关系仍在，但不能只靠旧日承诺延续。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_late_reply"
+          ],
+          "rumor": false,
+          "text": "你回信说明现状，没有再许下一笔钱。关系仍在，但不能只靠旧日承诺延续。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "send",
+        "text": "再寄十两到明确的去处",
+        "check": null,
+        "cost": {
+          "SIL": 10
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_late_support"
+          ],
+          "rumor": false,
+          "text": "十两寄给信里确实活着的人。你把这笔钱的去向写明，往后的日记不会把它交给亡者。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_late_support"
+          ],
+          "rumor": false,
+          "text": "十两寄给信里确实活着的人。你把这笔钱的去向写明，往后的日记不会把它交给亡者。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_late_support"
+          ],
+          "rumor": false,
+          "text": "十两寄给信里确实活着的人。你把这笔钱的去向写明，往后的日记不会把它交给亡者。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "end",
+        "text": "不再往来",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_end_letters"
+          ],
+          "rumor": false,
+          "text": "你把信收好，停止新的往来。旧事留在日记里，未来却不再靠这条关系安排。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_end_letters"
+          ],
+          "rumor": false,
+          "text": "你把信收好，停止新的往来。旧事留在日记里，未来却不再靠这条关系安排。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_end_letters"
+          ],
+          "rumor": false,
+          "text": "你把信收好，停止新的往来。旧事留在日记里，未来却不再靠这条关系安排。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2033,
+    "title": "把这一宫交给后来的人",
+    "text": "交接的册子已经摊开。你可以交出实账，也可以留一份给自己，或向接手的人说明某人的处境。能交出的，只能是自己真正经手过的那一份。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 100,
+    "timing": "followup",
+    "tags": [
+      "power",
+      "literacy"
+    ],
+    "condition": {
+      "minAge": 44,
+      "maxAge": 45
+    },
+    "choices": [
+      {
+        "id": "honest",
+        "text": "交出实账",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_handover"
+          ],
+          "rumor": false,
+          "text": "你把经手的实账交出去。四十五岁将至，留下的身份、银子与旧事，都有了清楚的落点。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_handover"
+          ],
+          "rumor": false,
+          "text": "你把经手的实账交出去。四十五岁将至，留下的身份、银子与旧事，都有了清楚的落点。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_handover"
+          ],
+          "rumor": false,
+          "text": "你把经手的实账交出去。四十五岁将至，留下的身份、银子与旧事，都有了清楚的落点。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "copy",
+        "text": "留一份副本给自己",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_handover",
+            "kept_accounts_copy"
+          ],
+          "rumor": false,
+          "text": "你交出原账，留下一份副本。交接完成了，你仍知道过去哪些数是怎样写出来的。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_handover",
+            "kept_accounts_copy"
+          ],
+          "rumor": false,
+          "text": "你交出原账，留下一份副本。交接完成了，你仍知道过去哪些数是怎样写出来的。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_handover",
+            "kept_accounts_copy"
+          ],
+          "rumor": false,
+          "text": "你交出原账，留下一份副本。交接完成了，你仍知道过去哪些数是怎样写出来的。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "person",
+        "text": "说明一个实际受你照应之人的处境",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_handover",
+            "did_handover_promise"
+          ],
+          "rumor": false,
+          "text": "你把那个人的处境说明，再把职责交出去。是否继续护他，要由后来的人决定。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_handover",
+            "did_handover_promise"
+          ],
+          "rumor": false,
+          "text": "你把那个人的处境说明，再把职责交出去。是否继续护他，要由后来的人决定。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_handover",
+            "did_handover_promise"
+          ],
+          "rumor": false,
+          "text": "你把那个人的处境说明，再把职责交出去。是否继续护他，要由后来的人决定。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ],
+    "variants": [
+      {
+        "condition": {
+          "ranks": [
+            "宫女"
+          ]
+        },
+        "text": "你交接的是差事与经办册，不是一座从未归你掌管的宫院。册上的名字有些是你安排过的，交出去时仍要说明他们的处境。"
+      }
+    ]
+  },
+  {
+    "id": 2034,
+    "title": "第一次有人翻到你的名字",
+    "text": "经办人来传召。你已是官女子或更高位分，却还未真正留宿御前。这次去不去，不能由一份旧日圣宠替你决定。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 80,
+    "timing": "main",
+    "tags": [
+      "favor"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 40,
+      "routes": [
+        "consort"
+      ],
+      "npcAlive": [
+        "emperor"
+      ],
+      "excludeFlags": [
+        "did_intimacy"
+      ]
+    },
+    "choices": [
+      {
+        "id": "later",
+        "text": "请求改日",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你请求改日，错过了这次机会。没有发生侍寝，也没有凭退让获得新圣宠。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你请求改日，错过了这次机会。没有发生侍寝，也没有凭退让获得新圣宠。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你请求改日，错过了这次机会。没有发生侍寝，也没有凭退让获得新圣宠。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "go",
+        "text": "赴召，把仪态稳住",
+        "check": {
+          "attr": "CHR",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "FAV": 12
+          },
+          "flags": [
+            "did_audience",
+            "did_intimacy"
+          ],
+          "rumor": false,
+          "text": "你把仪态稳住，夜里被留宿御前。这次圣宠与实际侍寝都成为日记里发生过的事。"
+        },
+        "partial": {
+          "effect": {
+            "FAV": 5
+          },
+          "flags": [
+            "did_audience",
+            "did_intimacy"
+          ],
+          "rumor": false,
+          "text": "你有些失措，夜里仍被留下。圣宠不多，却确实发生过侍寝，不能把它说成只见了一面。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -4
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你没能接稳问话，被遣回去。没有留宿，也没有凭这次失败生成怀孕资格。"
+        },
+        "tags": [
+          "audience",
+          "intimacy",
+          "favor"
+        ],
+        "condition": {},
+        "targetNpc": "emperor",
+        "great": {
+          "effect": {
+            "FAV": 18,
+            "REP": 2
+          },
+          "flags": [
+            "did_audience",
+            "did_intimacy"
+          ],
+          "rumor": false,
+          "text": "仪态与问话都应对得妥当。你被留宿，翌日又得额外赏识；这次真实侍寝与更高圣宠一并留在日记里。"
+        }
+      },
+      {
+        "id": "decline",
+        "text": "婉辞这次召见",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "FAV": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你婉辞这次召见。身份仍是官女子，机会却不再像传话时那样等着你。"
+        },
+        "partial": {
+          "effect": {
+            "FAV": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你婉辞这次召见。身份仍是官女子，机会却不再像传话时那样等着你。"
+        },
+        "failure": {
+          "effect": {
+            "FAV": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你婉辞这次召见。身份仍是官女子，机会却不再像传话时那样等着你。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ],
+    "targetNpc": "emperor"
+  },
+  {
+    "id": 2035,
+    "title": "绿头牌被人换了位置",
+    "text": "绿头牌的次序换过，你的名字落在后面。争回机会需要本事，查清经办又会得罪人；让出去，也得接受这一年的冷落。",
+    "act": 2,
+    "module": "favor",
+    "grade": 1,
+    "weight": 8,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "favor"
+    ],
+    "condition": {
+      "minAge": 19,
+      "maxAge": 44,
+      "routes": [
+        "consort"
+      ],
+      "npcAlive": [
+        "emperor"
+      ],
+      "any": [
+        {
+          "seenAny": [
+            2034
+          ]
+        },
+        {
+          "requireFlags": [
+            "did_audience"
+          ]
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "yield",
+        "text": "让出本次机会",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有去争。这年没有新侍寝，若已过获宠缓冲，圣宠仍会按无互动年份衰减。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有去争。这年没有新侍寝，若已过获宠缓冲，圣宠仍会按无互动年份衰减。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有去争。这年没有新侍寝，若已过获宠缓冲，圣宠仍会按无互动年份衰减。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "favor",
+        "text": "争回这次留宿机会",
+        "check": {
+          "attr": "CHR",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "FAV": 12
+          },
+          "flags": [
+            "did_audience",
+            "did_intimacy"
+          ],
+          "rumor": false,
+          "text": "机会争回来了，你被留宿。皇帝重新记起你，实际侍寝也有了新的年份。"
+        },
+        "partial": {
+          "effect": {
+            "FAV": 5
+          },
+          "flags": [
+            "did_audience",
+            "did_intimacy"
+          ],
+          "rumor": false,
+          "text": "你得以留宿，却没得到多少赏识。圣宠只添一点，实际侍寝仍被记在这年。"
+        },
+        "failure": {
+          "effect": {
+            "FAV": -5,
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "机会没有争回来。经办人把次序留在原处，你没能见到御前。"
+        },
+        "tags": [
+          "favor",
+          "audience",
+          "intimacy"
+        ],
+        "condition": {},
+        "targetNpc": "emperor"
+      },
+      {
+        "id": "trace",
+        "text": "向经办人查清换牌的缘故",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "FAV": 8,
+            "REP": 2
+          },
+          "flags": [
+            "did_audience",
+            "know_card_order"
+          ],
+          "rumor": false,
+          "text": "你核清次序，得到一次真实召见。这一回只是御前问话，不能当作留宿来刷新怀孕资格。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你只核清一半。得罪了经办人，也没得到召见。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "经办人不肯交代，查问的话传了出去。你损了口碑，仍未见到御前。"
+        },
+        "tags": [
+          "investigation",
+          "speech"
+        ],
+        "condition": {}
+      }
+    ],
+    "cooldown": 2
+  },
+  {
+    "id": 2036,
+    "title": "月信迟了几日",
+    "text": "上一年末确实留宿过御前，如今月信迟了几日。医者确认这次妊娠，你要先争照护，还是先争庇护，消息又该交给谁？",
+    "act": 2,
+    "module": "care",
+    "grade": 1,
+    "weight": 8,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "pregnancy",
+      "care"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 40,
+      "routes": [
+        "consort"
+      ],
+      "pregnancy": "eligible"
+    },
+    "choices": [
+      {
+        "id": "quiet",
+        "text": "低调求诊，先按现有条件照护",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_confirm_pregnancy"
+          ],
+          "rumor": false,
+          "text": "妊娠得到确认。你暂时没有把消息张扬出去，照护会按眼前的身体与条件继续。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_confirm_pregnancy"
+          ],
+          "rumor": false,
+          "text": "妊娠得到确认。你暂时没有把消息张扬出去，照护会按眼前的身体与条件继续。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_confirm_pregnancy"
+          ],
+          "rumor": false,
+          "text": "妊娠得到确认。你暂时没有把消息张扬出去，照护会按眼前的身体与条件继续。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "doctor",
+        "text": "花二十五两安排照护",
+        "check": null,
+        "cost": {
+          "SIL": 25
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [
+            "did_confirm_pregnancy",
+            "did_pregnancy_care"
+          ],
+          "rumor": false,
+          "text": "你付清照护费用，再把消息留在可信的经办范围内。妊娠已确认，钱只能改善安排，不能保证结果。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "partial": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [
+            "did_confirm_pregnancy",
+            "did_pregnancy_care"
+          ],
+          "rumor": false,
+          "text": "你付清照护费用，再把消息留在可信的经办范围内。妊娠已确认，钱只能改善安排，不能保证结果。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "failure": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [
+            "did_confirm_pregnancy",
+            "did_pregnancy_care"
+          ],
+          "rumor": false,
+          "text": "你付清照护费用，再把消息留在可信的经办范围内。妊娠已确认，钱只能改善安排，不能保证结果。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "announce",
+        "text": "先让有权者知道消息",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "did_confirm_pregnancy",
+            "did_announce_pregnancy"
+          ],
+          "rumor": false,
+          "text": "消息传出，照护多了一份庇护，也少了一份隐私。实际妊娠已确认，别人开始把将来的孩子当作筹码。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "did_confirm_pregnancy",
+            "did_announce_pregnancy"
+          ],
+          "rumor": false,
+          "text": "消息传出，照护多了一份庇护，也少了一份隐私。实际妊娠已确认，别人开始把将来的孩子当作筹码。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "did_confirm_pregnancy",
+            "did_announce_pregnancy"
+          ],
+          "rumor": false,
+          "text": "消息传出，照护多了一份庇护，也少了一份隐私。实际妊娠已确认，别人开始把将来的孩子当作筹码。",
+          "changes": {
+            "pregnancy": {
+              "risk": "ordinary"
+            }
+          },
+          "enqueue": [
+            2037
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2037,
+    "title": "太医说这一次有风险",
+    "text": "诊案摊在眼前。风险有轻有重，继续照护、按医嘱终止，或求第二位医者的判断，都会留下不能撤回的一步。",
+    "act": 2,
+    "module": "care",
+    "grade": 1,
+    "weight": 8,
+    "once": false,
+    "priority": 100,
+    "timing": "followup",
+    "tags": [
+      "pregnancy",
+      "care"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 45,
+      "routes": [
+        "consort"
+      ],
+      "pregnancy": "active"
+    },
+    "choices": [
+      {
+        "id": "continue",
+        "text": "承担明确风险，继续保胎",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "did_continue_pregnancy"
+          ],
+          "rumor": false,
+          "text": "你决定继续，照护随之安排。若已经是高风险，这份选择会成为生产时必须面对的前提。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "did_continue_pregnancy"
+          ],
+          "rumor": false,
+          "text": "你决定继续，照护随之安排。若已经是高风险，这份选择会成为生产时必须面对的前提。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "failure": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "did_continue_pregnancy"
+          ],
+          "rumor": false,
+          "text": "你决定继续，照护随之安排。若已经是高风险，这份选择会成为生产时必须面对的前提。",
+          "enqueue": [
+            2038
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "stop",
+        "text": "按医嘱终止妊娠",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "did_end_pregnancy"
+          ],
+          "rumor": false,
+          "text": "你在医者照护下终止妊娠。身子要慢慢养，后面不会再发生这一次的生产。",
+          "changes": {
+            "pregnancy": null
+          }
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "did_end_pregnancy"
+          ],
+          "rumor": false,
+          "text": "你在医者照护下终止妊娠。身子要慢慢养，后面不会再发生这一次的生产。",
+          "changes": {
+            "pregnancy": null
+          }
+        },
+        "failure": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [
+            "did_end_pregnancy"
+          ],
+          "rumor": false,
+          "text": "你在医者照护下终止妊娠。身子要慢慢养，后面不会再发生这一次的生产。",
+          "changes": {
+            "pregnancy": null
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "second",
+        "text": "先求第二诊疗意见",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "asked_second_opinion"
+          ],
+          "rumor": false,
+          "text": "你把诊案交给另一位医者。是否再付诊费、是否继续，都将在这次同年求诊中决定。",
+          "enqueue": [
+            2022
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "asked_second_opinion"
+          ],
+          "rumor": false,
+          "text": "你把诊案交给另一位医者。是否再付诊费、是否继续，都将在这次同年求诊中决定。",
+          "enqueue": [
+            2022
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "asked_second_opinion"
+          ],
+          "rumor": false,
+          "text": "你把诊案交给另一位医者。是否再付诊费、是否继续，都将在这次同年求诊中决定。",
+          "enqueue": [
+            2022
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2038,
+    "title": "那一夜终于过去",
+    "text": "这一年里，保胎的诊案和生产的安排终于走到最后。灯在帐外亮着，每一份照护都要用实际条件接住，不能靠一句吉人天相保证。",
+    "act": 2,
+    "module": "care",
+    "grade": 1,
+    "weight": 8,
+    "once": false,
+    "priority": 100,
+    "timing": "followup",
+    "tags": [
+      "childbirth",
+      "care"
+    ],
+    "condition": {
+      "minAge": 18,
+      "maxAge": 45,
+      "routes": [
+        "consort"
+      ],
+      "pregnancy": "active"
+    },
+    "choices": [
+      {
+        "id": "existing",
+        "text": "接受现有照护",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": 3
+          },
+          "flags": [
+            "did_childbirth"
+          ],
+          "rumor": false,
+          "text": "生产平安结束，孩子活了下来。你把他记进日记，也把自己这一夜的耗损记下来。",
+          "changes": {
+            "pregnancy": null,
+            "addChild": {
+              "ageYears": 0,
+              "kinship": "birth",
+              "royal": true,
+              "guardian": "player"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "VIT": -2
+          },
+          "flags": [
+            "did_childbirth"
+          ],
+          "rumor": false,
+          "text": "母子撑过这一夜，身子伤得更重。孩子确实活着，所得不是没有代价的成功。",
+          "changes": {
+            "pregnancy": null,
+            "addChild": {
+              "ageYears": 0,
+              "kinship": "birth",
+              "royal": true,
+              "guardian": "player"
+            }
+          }
+        },
+        "failure": {
+          "effect": {
+            "VIT": -3,
+            "REP": -5
+          },
+          "flags": [
+            "lost_pregnancy"
+          ],
+          "rumor": false,
+          "text": "这一夜没能保住孩子，身体也受了重创。若你此前明知高风险仍继续、此时又失去庇护，这次失败可能成为难产终局。",
+          "changes": {
+            "pregnancy": null
+          },
+          "end": {
+            "kind": "death",
+            "cause": "难产",
+            "condition": {
+              "requireFlags": [
+                "did_continue_high_risk"
+              ],
+              "max": {
+                "REP": -25
+              }
+            }
+          }
+        },
+        "tags": [
+          "childbirth"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "extra",
+        "text": "花二十五两求额外照护",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 4
+        },
+        "cost": {
+          "SIL": 25
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": 3
+          },
+          "flags": [
+            "did_childbirth"
+          ],
+          "rumor": false,
+          "text": "额外照护安排及时，孩子平安活下。你花了银子，身子也仍需慢慢养。",
+          "changes": {
+            "pregnancy": null,
+            "addChild": {
+              "ageYears": 0,
+              "kinship": "birth",
+              "royal": true,
+              "guardian": "player"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "VIT": -2
+          },
+          "flags": [
+            "did_childbirth"
+          ],
+          "rumor": false,
+          "text": "额外照护帮母子熬过这一夜。钱已经付出，身体仍留下重伤。",
+          "changes": {
+            "pregnancy": null,
+            "addChild": {
+              "ageYears": 0,
+              "kinship": "birth",
+              "royal": true,
+              "guardian": "player"
+            }
+          }
+        },
+        "failure": {
+          "effect": {
+            "VIT": -3
+          },
+          "flags": [
+            "lost_pregnancy"
+          ],
+          "rumor": false,
+          "text": "照护没能保住孩子，付出的银子也回不来。你熬过来，留下更重的耗损。",
+          "changes": {
+            "pregnancy": null
+          }
+        },
+        "tags": [
+          "childbirth"
+        ],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2039,
+    "title": "有人提出替你养",
+    "text": "一位有照料资格的妃嫔提出代养你的孩子。她能给更稳的庇护，却也会决定孩子往后在哪里长大。生母是谁，不会因一句代养就改写。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "care",
+      "power"
+    ],
+    "condition": {
+      "minAge": 20,
+      "maxAge": 42,
+      "routes": [
+        "consort"
+      ],
+      "child": "birthAlive",
+      "npcAlive": [
+        "deifei"
+      ]
+    },
+    "choices": [
+      {
+        "id": "own",
+        "text": "仍由自己养",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_keep_birth_child"
+          ],
+          "rumor": false,
+          "text": "你把孩子留在身边。亲近和日常责任都由自己承担。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "player"
+            }
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_keep_birth_child"
+          ],
+          "rumor": false,
+          "text": "你把孩子留在身边。亲近和日常责任都由自己承担。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "player"
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_keep_birth_child"
+          ],
+          "rumor": false,
+          "text": "你把孩子留在身边。亲近和日常责任都由自己承担。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "player"
+            }
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "entrust",
+        "text": "托付德妃照料",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_entrust_royal_child"
+          ],
+          "rumor": false,
+          "text": "照料交给德妃。孩子有了新的庇护，你也少了亲自安排他日常的权利。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "deifei"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_entrust_royal_child"
+          ],
+          "rumor": false,
+          "text": "照料交给德妃。孩子有了新的庇护，你也少了亲自安排他日常的权利。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "deifei"
+            }
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_entrust_royal_child"
+          ],
+          "rumor": false,
+          "text": "照料交给德妃。孩子有了新的庇护，你也少了亲自安排他日常的权利。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "deifei"
+            }
+          }
+        },
+        "tags": [],
+        "condition": {
+          "npcAlive": [
+            "deifei"
+          ]
+        },
+        "targetNpc": "deifei"
+      },
+      {
+        "id": "limit",
+        "text": "只让对方协助，保留监护",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_limit_child_care"
+          ],
+          "rumor": false,
+          "text": "你把协助与监护分开说清。孩子仍归你照料，对方却不愿像原先那样无条件庇护。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "player"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_limit_child_care"
+          ],
+          "rumor": false,
+          "text": "你把协助与监护分开说清。孩子仍归你照料，对方却不愿像原先那样无条件庇护。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "player"
+            }
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_limit_child_care"
+          ],
+          "rumor": false,
+          "text": "你把协助与监护分开说清。孩子仍归你照料，对方却不愿像原先那样无条件庇护。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "guardian": "player"
+            }
+          }
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2040,
+    "title": "孩子的名字被写进册子",
+    "text": "孩子的名字被写进正式册子。生母、监护与皇嗣身份都是不同的几栏；你不能拿照料过一个孩子，就替自己填出母亲的名分。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "power",
+      "care"
+    ],
+    "condition": {
+      "minAge": 22,
+      "maxAge": 44,
+      "routes": [
+        "consort"
+      ],
+      "child": "royalAlive"
+    },
+    "choices": [
+      {
+        "id": "record",
+        "text": "按实际身份登记",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_register_royal_child"
+          ],
+          "rumor": false,
+          "text": "身份照实登记，生母与监护没有混作一栏。你得到一份可以核对的正式记录。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_register_royal_child"
+          ],
+          "rumor": false,
+          "text": "身份照实登记，生母与监护没有混作一栏。你得到一份可以核对的正式记录。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_register_royal_child"
+          ],
+          "rumor": false,
+          "text": "身份照实登记，生母与监护没有混作一栏。你得到一份可以核对的正式记录。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "proof",
+        "text": "交材料澄清监护",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_register_royal_child",
+            "know_child_status"
+          ],
+          "rumor": false,
+          "text": "材料把监护与血缘分开说清。孩子的去处有了依据，你的责任也更明确。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "did_register_royal_child"
+          ],
+          "rumor": false,
+          "text": "材料说清了半数，仍有争议要等以后核对。你保住记录，没有因此得到继承支持。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "材料不全，册上仍留着待核的一笔。名分不能凭你想要就写出来。"
+        },
+        "tags": [
+          "literacy"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "protect",
+        "text": "花二十两安排保护",
+        "check": null,
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_register_royal_child",
+            "did_protect_royal_child"
+          ],
+          "rumor": false,
+          "text": "银子换到照料与经办上的保护，不是军权或继承承诺。孩子的正式身份仍按事实登记。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_register_royal_child",
+            "did_protect_royal_child"
+          ],
+          "rumor": false,
+          "text": "银子换到照料与经办上的保护，不是军权或继承承诺。孩子的正式身份仍按事实登记。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_register_royal_child",
+            "did_protect_royal_child"
+          ],
+          "rumor": false,
+          "text": "银子换到照料与经办上的保护，不是军权或继承承诺。孩子的正式身份仍按事实登记。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2041,
+    "title": "有人提起你的旗籍",
+    "text": "有人提醒你，汉军旗的旧籍仍会挡在某些门前。要争取新的身份，得有具体支持与正式程序，不能只凭听过前朝女主的传说。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "power"
+    ],
+    "condition": {
+      "minAge": 24,
+      "maxAge": 44,
+      "routes": [
+        "consort"
+      ],
+      "origins": [
+        "1"
+      ],
+      "ranks": [
+        "贵人",
+        "嫔",
+        "妃",
+        "贵妃",
+        "皇贵妃",
+        "皇后"
+      ],
+      "excludeFlags": [
+        "did_raise_banner"
+      ]
+    },
+    "choices": [
+      {
+        "id": "wait",
+        "text": "暂保现有身份",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有开始这次抬旗安排。位分仍在，新的身份没有凭一次退让自动落定。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有开始这次抬旗安排。位分仍在，新的身份没有凭一次退让自动落定。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有开始这次抬旗安排。位分仍在，新的身份没有凭一次退让自动落定。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "raise",
+        "text": "筹备正式抬旗",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 7
+        },
+        "cost": {
+          "SIL": 30
+        },
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "STA": 3,
+            "REP": -3
+          },
+          "flags": [
+            "did_raise_banner"
+          ],
+          "rumor": false,
+          "text": "支持与材料都办妥，正式身份程序完成。你留下抬旗记录，也留下谁替你办成的依赖。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [
+            "asked_raise_banner"
+          ],
+          "rumor": false,
+          "text": "材料递了上去，正式程序尚未完成。银子已花，不能把待办说成已抬旗。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -6
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "材料被退回。钱花出去了，旧籍仍在，也有人记下你想跨过这道门。"
+        },
+        "tags": [
+          "speech"
+        ],
+        "condition": {}
+      },
+      {
+        "id": "records",
+        "text": "先核查旧籍材料",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "know_banner_records"
+          ],
+          "rumor": false,
+          "text": "你核清了旧籍中能用的材料。真正的身份变更仍需程序，没有在核账时凭空完成。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "只查到一半，仍缺经办人的证据。你暂时停在原身份。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "查问没有得到材料，反而惹来门第上的议论。"
+        },
+        "tags": [
+          "literacy"
+        ],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2042,
+    "title": "圣宠冷下来的那一年",
+    "text": "两年冷落已经过去。你可以争一次真正的御前问话，也可以把余下人情放到别处，或承认眼下的失宠安排。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "tags": [
+      "power",
+      "favor"
+    ],
+    "condition": {
+      "minAge": 19,
+      "maxAge": 45,
+      "routes": [
+        "consort"
+      ],
+      "favorState": "waning"
+    },
+    "choices": [
+      {
+        "id": "accept",
+        "text": "接受眼下安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有去争新互动。这一年继续按失宠规则结算，位分至少保留在官女子。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有去争新互动。这一年继续按失宠规则结算，位分至少保留在官女子。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有去争新互动。这一年继续按失宠规则结算，位分至少保留在官女子。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "audience",
+        "text": "争一次真实召见",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "FAV": 10
+          },
+          "flags": [
+            "did_audience"
+          ],
+          "rumor": false,
+          "text": "你得到一次真正的御前问话，圣宠稍回。这不是留宿，不会刷新怀孕资格。"
+        },
+        "partial": {
+          "effect": {
+            "FAV": 3
+          },
+          "flags": [
+            "did_audience"
+          ],
+          "rumor": false,
+          "text": "召见得到了，问话却不尽人意。圣宠只回一点，仍算这年真实发生过的互动。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "召见没有安排成。经办人退回话，你仍要面对这年的冷落。"
+        },
+        "tags": [
+          "audience",
+          "favor"
+        ],
+        "condition": {
+          "npcAlive": [
+            "emperor"
+          ]
+        },
+        "targetNpc": "emperor"
+      },
+      {
+        "id": "support",
+        "text": "把余下人情转给其他庇护",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_seek_other_support"
+          ],
+          "rumor": false,
+          "text": "你用人情换来一份外围照应，没有把它说成皇帝重新宠爱。圣宠仍照规则结算。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_seek_other_support"
+          ],
+          "rumor": false,
+          "text": "你用人情换来一份外围照应，没有把它说成皇帝重新宠爱。圣宠仍照规则结算。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "did_seek_other_support"
+          ],
+          "rumor": false,
+          "text": "你用人情换来一份外围照应，没有把它说成皇帝重新宠爱。圣宠仍照规则结算。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2043,
+    "title": "放归册上有你的名字",
+    "text": "二十五岁的放归册摊到你面前。离宫，先结清已有处分，再走自己的路；留下，往后便只走掌事与当差这条路，妃嫔入口由你亲手关上。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 100,
+    "timing": "main",
+    "tags": [
+      "power"
+    ],
+    "condition": {
+      "minAge": 25,
+      "maxAge": 26,
+      "routes": [
+        "open"
+      ],
+      "ranks": [
+        "宫女"
+      ]
+    },
+    "choices": [
+      {
+        "id": "leave",
+        "text": "离宫，结束这段宫中人生",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把名字从留宫册上划去。旧处分结清后，门外的路终于归自己。",
+          "end": {
+            "kind": "leave_palace"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把名字从留宫册上划去。旧处分结清后，门外的路终于归自己。",
+          "end": {
+            "kind": "leave_palace"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把名字从留宫册上划去。旧处分结清后，门外的路终于归自己。",
+          "end": {
+            "kind": "leave_palace"
+          }
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "stay",
+        "text": "留下，往后不再进入妃嫔线",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_choose_service"
+          ],
+          "rumor": false,
+          "text": "你在留宫一栏按下手印。差事、账册与人情仍在，御前晋升这扇门却由自己关上。",
+          "changes": {
+            "route": "service"
+          },
+          "removeFlags": [
+            "seek_promotion",
+            "promotion_recommended"
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_choose_service"
+          ],
+          "rumor": false,
+          "text": "你在留宫一栏按下手印。差事、账册与人情仍在，御前晋升这扇门却由自己关上。",
+          "changes": {
+            "route": "service"
+          },
+          "removeFlags": [
+            "seek_promotion",
+            "promotion_recommended"
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_choose_service"
+          ],
+          "rumor": false,
+          "text": "你在留宫一栏按下手印。差事、账册与人情仍在，御前晋升这扇门却由自己关上。",
+          "changes": {
+            "route": "service"
+          },
+          "removeFlags": [
+            "seek_promotion",
+            "promotion_recommended"
+          ]
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2044,
+    "title": "掌事把钥匙交过来",
+    "text": "掌事把钥匙和册子一并递来。你已经选择留宫，眼前的权力不是位分，而是由谁值夜、由谁经办、哪一笔要上报。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 60,
+    "timing": "main",
+    "tags": [
+      "duty",
+      "power",
+      "literacy"
+    ],
+    "condition": {
+      "minAge": 26,
+      "maxAge": 35,
+      "routes": [
+        "service"
+      ]
+    },
+    "choices": [
+      {
+        "id": "old",
+        "text": "继续原来的差事",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_keep_service_duty"
+          ],
+          "rumor": false,
+          "text": "你没有接下新的钥匙。留宫仍是自己选的路，不必为了像晋升才承认它有分量。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_keep_service_duty"
+          ],
+          "rumor": false,
+          "text": "你没有接下新的钥匙。留宫仍是自己选的路，不必为了像晋升才承认它有分量。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_keep_service_duty"
+          ],
+          "rumor": false,
+          "text": "你没有接下新的钥匙。留宫仍是自己选的路，不必为了像晋升才承认它有分量。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "roster",
+        "text": "接管排班",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_service_manage"
+          ],
+          "rumor": false,
+          "text": "你接下排班责任。从这年起，别人夜里的去处开始由你写。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_service_manage"
+          ],
+          "rumor": false,
+          "text": "你接下排班责任。从这年起，别人夜里的去处开始由你写。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 4
+          },
+          "flags": [
+            "did_service_manage"
+          ],
+          "rumor": false,
+          "text": "你接下排班责任。从这年起，别人夜里的去处开始由你写。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "accounts",
+        "text": "只接账册",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_service_accounts"
+          ],
+          "rumor": false,
+          "text": "你接下账册，不接全部院务。每一笔经办责任有了自己的位置。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_service_accounts"
+          ],
+          "rumor": false,
+          "text": "你接下账册，不接全部院务。每一笔经办责任有了自己的位置。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "did_service_accounts"
+          ],
+          "rumor": false,
+          "text": "你接下账册，不接全部院务。每一笔经办责任有了自己的位置。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  },
+  {
+    "id": 2045,
+    "title": "新人的去处由你写",
+    "text": "新人等在门外，排班册等在桌上。你当年也是被分配的人，如今却能决定谁先去难熬的差事，谁能得到一个缓一口气的位置。",
+    "act": 2,
+    "module": "power",
+    "grade": 1,
+    "weight": 8,
+    "once": true,
+    "priority": 70,
+    "timing": "main",
+    "tags": [
+      "duty",
+      "power",
+      "social"
+    ],
+    "condition": {
+      "minAge": 33,
+      "maxAge": 44,
+      "routes": [
+        "service"
+      ],
+      "any": [
+        {
+          "requireFlags": [
+            "did_service_manage"
+          ]
+        },
+        {
+          "requireFlags": [
+            "did_service_accounts"
+          ]
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "rules",
+        "text": "按原规矩办理",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_service_roster"
+          ],
+          "rumor": false,
+          "text": "你按旧规矩写册子，没拿新人的去处换私下便利。有人仍要去最难熬的差事，你知道那不是没有后果的中立。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_service_roster"
+          ],
+          "rumor": false,
+          "text": "你按旧规矩写册子，没拿新人的去处换私下便利。有人仍要去最难熬的差事，你知道那不是没有后果的中立。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_service_roster"
+          ],
+          "rumor": false,
+          "text": "你按旧规矩写册子，没拿新人的去处换私下便利。有人仍要去最难熬的差事，你知道那不是没有后果的中立。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "need",
+        "text": "把好差事给最需要的人",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_service_roster",
+            "did_service_help"
+          ],
+          "rumor": false,
+          "text": "你把好差事留给真正需要的人，承担了打破旧例的责任。对方记得这次安排，别人也会来问为什么。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_service_roster",
+            "did_service_help"
+          ],
+          "rumor": false,
+          "text": "你把好差事留给真正需要的人，承担了打破旧例的责任。对方记得这次安排，别人也会来问为什么。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 5
+          },
+          "flags": [
+            "did_service_roster",
+            "did_service_help"
+          ],
+          "rumor": false,
+          "text": "你把好差事留给真正需要的人，承担了打破旧例的责任。对方记得这次安排，别人也会来问为什么。"
+        },
+        "tags": [],
+        "condition": {}
+      },
+      {
+        "id": "connections",
+        "text": "留给有门路的人",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "success": {
+          "effect": {
+            "SIL": 15,
+            "REP": -6
+          },
+          "flags": [
+            "did_service_roster",
+            "did_service_trade"
+          ],
+          "rumor": false,
+          "text": "便利从外头递回来，新人的去处却被当作交换。你终于用了当年自己恨过的办法。"
+        },
+        "partial": {
+          "effect": {
+            "SIL": 15,
+            "REP": -6
+          },
+          "flags": [
+            "did_service_roster",
+            "did_service_trade"
+          ],
+          "rumor": false,
+          "text": "便利从外头递回来，新人的去处却被当作交换。你终于用了当年自己恨过的办法。"
+        },
+        "failure": {
+          "effect": {
+            "SIL": 15,
+            "REP": -6
+          },
+          "flags": [
+            "did_service_roster",
+            "did_service_trade"
+          ],
+          "rumor": false,
+          "text": "便利从外头递回来，新人的去处却被当作交换。你终于用了当年自己恨过的办法。"
+        },
+        "tags": [],
+        "condition": {}
+      }
+    ]
+  }
+]

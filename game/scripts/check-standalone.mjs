@@ -1,6 +1,5 @@
 import { readFile } from 'node:fs/promises';
 import { runInNewContext } from 'node:vm';
-import { webcrypto } from 'node:crypto';
 import assert from 'node:assert/strict';
 
 const html = await readFile(new URL('../dist/standalone.html', import.meta.url), 'utf8');
@@ -14,7 +13,7 @@ function load() {
   // This verifies application rendering and actions without controlling a live browser.
   runInNewContext(source, {
     document: { createElement: () => ({ relList: { supports: () => true } }), querySelector: () => root },
-    crypto: webcrypto, structuredClone,
+    crypto: { getRandomValues: array => { array[0] = 14; return array; } }, structuredClone,
     localStorage: { getItem: () => stored, setItem: (_key, value) => { stored = value; } },
     window: { scrollTo() {} },
   });
@@ -39,10 +38,12 @@ assert.equal(run.allocationPoints, 21);
 const resumed = load();
 resumed.click({ action: 'resume' });
 assert.ok(resumed.root.innerHTML.includes('你会怎么做'), '刷新后恢复选择页');
-for (let count = 0; run.phase !== 'finished'; count++) {
-  assert.ok(count < 20);
+const acts = new Set();
+for (let count = 0; run.phase === 'choice'; count++) {
+  assert.ok(count < 100, '多幕与同年跟进应在有限步内结束');
+  acts.add(run.act);
   const choiceTag = resumed.root.innerHTML.match(/<button\b[^>]*data-choice="\d+"[^>]*>/g).find(tag => !tag.includes('disabled'));
-  const index = choiceTag.match(/data-choice="(\d+)"/)[1];
+  const index = [1041, 2043, 2037].includes(run.currentEventId) ? '1' : choiceTag.match(/data-choice="(\d+)"/)[1];
   resumed.click({ choice: index });
   assert.equal(JSON.parse(stored).phase, 'result');
   const afterResult = stored;
@@ -54,7 +55,10 @@ for (let count = 0; run.phase !== 'finished'; count++) {
   resumed.click({ action: 'advance' });
   run = JSON.parse(stored);
 }
-assert.ok(resumed.root.innerHTML.includes('本次试玩止于第一幕'));
+assert.deepEqual([...acts], [1, 2]);
+assert.equal(run.phase, 'interlude');
+assert.equal(run.age, 45);
+assert.ok(resumed.root.innerHTML.includes('第三幕晚年仍待展开'));
 resumed.click({ action: 'new' });
 assert.ok(resumed.root.innerHTML.includes('先记下来处'), '结算后可重开');
-console.log('离线启动及页面流程通过：创建 → 选择 → 结果 → 刷新续玩 → 第一幕回顾 → 重开');
+console.log('离线流程通过：创建 → 第一幕 → 第二幕 → 刷新续玩 → 45岁待续回顾 → 重开；重复点击不重扣费用');

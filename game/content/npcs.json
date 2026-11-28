@@ -1,0 +1,10 @@
+[
+  { "id": "emperor", "name": "皇帝", "guile": 5 },
+  { "id": "queen", "name": "皇后", "guile": 9 },
+  { "id": "guifei", "name": "贵妃", "guile": 8 },
+  { "id": "deifei", "name": "德妃", "guile": 6 },
+  { "id": "gugu", "name": "掌事姑姑", "guile": 7 },
+  { "id": "li_gonggong", "name": "李公公", "guile": 8 },
+  { "id": "doctor", "name": "太医", "guile": 4 },
+  { "id": "cuier", "name": "翠儿", "guile": 3 }
+]

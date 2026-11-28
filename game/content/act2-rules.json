@@ -1,0 +1,25 @@
+{
+  "status": "calibration-candidate",
+  "endAge": 45,
+  "reputationScale": 1,
+  "reputationDecay": 0,
+  "favorDecay": 3,
+  "favorGraceYears": 2,
+  "demoteYears": 3,
+  "demoteRatio": 0.6,
+  "fertilityMaxAge": 40,
+  "pregnancyHighRiskVitality": 3,
+  "familySupport": 10,
+  "ranks": [
+    { "name": "宫女", "salary": 8, "favor": 0, "reputation": -100 },
+    { "name": "官女子", "salary": 8, "favor": 10, "reputation": -100 },
+    { "name": "答应", "salary": 10, "favor": 25, "reputation": -100 },
+    { "name": "常在", "salary": 16, "favor": 40, "reputation": 0 },
+    { "name": "贵人", "salary": 32, "favor": 55, "reputation": 10 },
+    { "name": "嫔", "salary": 68, "favor": 65, "reputation": -100, "royalChildOrTai": 50 },
+    { "name": "妃", "salary": 100, "favor": 75, "reputation": 20, "flags": ["did_manage_palace"] },
+    { "name": "贵妃", "salary": 100, "favor": 85, "reputation": -100, "tai": 60 },
+    { "name": "皇贵妃", "salary": 100, "favor": 90, "reputation": -100, "royalChild": true, "excludeFlags": ["case_unresolved"] },
+    { "name": "皇后", "salary": 332, "favor": 85, "reputation": -100, "tai": 70, "status": 7, "flags": ["queen_vacancy"] }
+  ]
+}

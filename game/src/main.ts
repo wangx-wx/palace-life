@@ -1,8 +1,8 @@
 import './style.css';
 import { attributes, type Attribute, type GameState, type Key, type HistoryEntry } from './core/types';
-import { advance, choose, createGame, choiceAffordable, choiceVisible, random, visibleRisk } from './core/game';
+import { advance, choose, createGame, choiceAffordable, choiceVisible, random, visibleRisk, eventText } from './core/game';
 import { eligibleTalents, hasTalent } from './core/talents';
-import { eventById, origins, rules, talentById, validateContent } from './data';
+import { eventById, origins, rules, talentById, validateContent, npcs } from './data';
 import { readRun, writeRun } from './storage/local';
 
 validateContent();
@@ -14,7 +14,7 @@ let notice = saved.error;
 let focusTarget = '';
 const names: Record<Key, string> = { CHR: '容', TAL: '才', GUI: '心', VIT: '体', FATE: '运', STA: '势', REP: '人缘', SIL: '银子', FAV: '圣宠', TAI: '太后好感' };
 const meanings: Record<Attribute, string> = { CHR: '仪态与容貌', TAL: '诗书与手艺', GUI: '看懂弦外之音', VIT: '撑住长夜与责罚', FATE: '机缘与失手后的退路' };
-const modules: Record<string, string> = { duty: '当差', punish: '责罚', eavesdrop: '听墙角', favor: '人情', money: '银子', encounter: '御前', power: '权力', exit: '去留' };
+const modules: Record<string, string> = { duty: '当差', punish: '责罚', eavesdrop: '听墙角', favor: '人情', money: '银子', encounter: '御前', power: '权力', exit: '去留', care: '照护' };
 const outcomeNames = { great: '大成功', success: '成功', partial: '惨胜', failure: '失手', free: '落定' };
 const seasons = ['春', '夏', '秋', '冬'];
 let draft = freshDraft();
@@ -27,7 +27,9 @@ function freshDraft() {
     selected: [] as number[], offered: [] as number[], seed, rng: seed };
 }
 function h(value: unknown): string { return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]!); }
-function age(step: number) { return `${14 + Math.floor((step - 1) / 4)}岁 · ${seasons[(step - 1) % 4]}`; }
+function age(value: number, act = 1) { return act === 1 ? `${Math.floor(value)}岁 · ${seasons[Math.round((value % 1) * 4)]}` : `${value}—${value + (act === 2 ? 1 : 2)}岁`; }
+const actNames = ['', '第一幕 · 宫女', '第二幕 · 后宫', '第三幕 · 晚年'];
+const paused = (state: GameState) => state.phase === 'finished' || state.phase === 'interlude';
 function button(label: string, action: string, className = 'button primary', disabled = false) {
   return `<button class="${className}" data-action="${action}"${disabled ? ' disabled' : ''}>${label}</button>`;
 }
@@ -45,12 +47,12 @@ function setRun(next: GameState) {
   if (!writeRun(next)) notice = '这台浏览器暂时不能保存日记。本局仍可继续，刷新后可能无法续玩。';
 }
 function shell(content: string, layout = '') {
-  root.innerHTML = `<div class="page ${layout}"><header class="site-header"><button class="wordmark" data-action="home" aria-label="宫墙之内，回到封面"><span class="wordmark-seal">宫</span><span>宫墙之内<small>PALACE LIFE</small></span></button><div class="header-right"><span class="edition">宫女人生 · 第一幕</span>${screen !== 'home' ? button('回到封面', 'home', 'text-button') : '<span class="edition-label">一段尚未写完的人生</span>'}</div></header>${notice ? `<div class="notice" role="status">${h(notice)}</div>` : ''}${content}<footer class="site-footer"><span>宫门深锁，纸上留名。</span><span>十四岁入宫 · 第一幕试玩</span></footer></div>`;
+  root.innerHTML = `<div class="page ${layout}"><header class="site-header"><button class="wordmark" data-action="home" aria-label="宫墙之内，回到封面"><span class="wordmark-seal">宫</span><span>宫墙之内<small>PALACE LIFE</small></span></button><div class="header-right"><span class="edition">宫女人生 · 第一、二幕</span>${screen !== 'home' ? button('回到封面', 'home', 'text-button') : '<span class="edition-label">一段尚未写完的人生</span>'}</div></header>${notice ? `<div class="notice" role="status">${h(notice)}</div>` : ''}${content}<footer class="site-footer"><span>宫门深锁，纸上留名。</span><span>十四岁入宫 · 后宫岁月试玩</span></footer></div>`;
   if (focusTarget) { root.querySelector<HTMLElement>(focusTarget)?.focus(); focusTarget = ''; }
 }
 function home() {
-  const resume = run ? button(run.phase === 'finished' ? '翻看上一段日记' : '续写这段人生', 'resume', 'button secondary') : '';
-  shell(`<main class="cover"><section class="cover-copy"><div class="eyebrow"><span class="red-line"></span>第一幕 / 宫女</div><h1>宫墙<span>之内</span><i aria-hidden="true">入宫录</i></h1><p class="cover-quote">你入宫那年十四岁。<br>这座宫殿，会决定你能活多久。</p><p class="cover-description">从一碗凉饭、一趟夜差开始。<br>银子要攒，人情要还。说出口的话，不能收回。</p><div class="cover-actions">${button('写下我的名字 <span aria-hidden="true">→</span>', 'new')}${resume}</div><p class="cover-note">四种出身 · ${rules.steps}个季度 · 每一步，自己选</p>${run && run.phase !== 'finished' ? '<p class="cover-note">新人生踏进宫门后，会替换当前日记。</p>' : ''}</section><aside class="cover-art" aria-label="宫门与入宫名册插画"><div class="moon" aria-hidden="true"></div><div class="palace-gate" aria-hidden="true"><div class="roof"></div><div class="lintel">内廷</div><div class="gate-doors"><span></span><span></span></div><div class="gate-step"></div></div><div class="ledger-paper"><span class="ledger-label">内务府 · 入宫名册</span><div class="ledger-lines"><span>姓名　尚未记下</span><span>年岁　十四</span><span>前程　未定</span></div><span class="round-seal">待<br>入宫</span></div><span class="art-caption">红墙之下，皆是人间。</span></aside></main><section class="cover-rules"><article><b>一</b><div><h2>出身，是你的来处</h2><p>御前、洒扫、浣衣局、辛者库。<br>去处不同，看见的宫殿也不同。</p></div></article><article><b>二</b><div><h2>选择，会留下痕迹</h2><p>撑过一夜，欠下一份情。<br>旧事会回来找你。</p></div></article><article><b>三</b><div><h2>活着，也是一个答案</h2><p>失手不一定致命。<br>人缘尽失、再犯旧错，才真要命。</p></div></article></section>`, 'cover-page');
+  const resume = run ? button(paused(run) ? '翻看这段日记' : '续写这段人生', 'resume', 'button secondary') : '';
+  shell(`<main class="cover"><section class="cover-copy"><div class="eyebrow"><span class="red-line"></span>第一幕 / 宫女</div><h1>宫墙<span>之内</span><i aria-hidden="true">入宫录</i></h1><p class="cover-quote">你入宫那年十四岁。<br>这座宫殿，会决定你能活多久。</p><p class="cover-description">从一碗凉饭、一趟夜差开始。<br>银子要攒，人情要还。说出口的话，不能收回。</p><div class="cover-actions">${button('写下我的名字 <span aria-hidden="true">→</span>', 'new')}${resume}</div><p class="cover-note">四种出身 · ${rules.steps}个季度入宫 · 后宫岁月至45岁</p>${run && !paused(run) ? '<p class="cover-note">新人生踏进宫门后，会替换当前日记。</p>' : ''}</section><aside class="cover-art" aria-label="宫门与入宫名册插画"><div class="moon" aria-hidden="true"></div><div class="palace-gate" aria-hidden="true"><div class="roof"></div><div class="lintel">内廷</div><div class="gate-doors"><span></span><span></span></div><div class="gate-step"></div></div><div class="ledger-paper"><span class="ledger-label">内务府 · 入宫名册</span><div class="ledger-lines"><span>姓名　尚未记下</span><span>年岁　十四</span><span>前程　未定</span></div><span class="round-seal">待<br>入宫</span></div><span class="art-caption">红墙之下，皆是人间。</span></aside></main><section class="cover-rules"><article><b>一</b><div><h2>出身，是你的来处</h2><p>御前、洒扫、浣衣局、辛者库。<br>去处不同，看见的宫殿也不同。</p></div></article><article><b>二</b><div><h2>选择，会留下痕迹</h2><p>撑过一夜，欠下一份情。<br>旧事会回来找你。</p></div></article><article><b>三</b><div><h2>活着，也是一个答案</h2><p>失手不一定致命。<br>人缘尽失、再犯旧错，才真要命。</p></div></article></section>`, 'cover-page');
 }
 function setupHeader(step: number, title: string, subtitle: string) {
   return `<div class="setup-heading"><div class="setup-steps">${['出身', '资质', '性情'].map((name, index) => `<span class="${index === step ? 'active' : index < step ? 'done' : ''}"><i>${index + 1}</i>${name}</span>`).join('')}</div><h1 tabindex="-1" id="screen-title">${title}</h1><p>${subtitle}</p></div>`;
@@ -71,19 +73,24 @@ function talentScreen() {
 }
 function statPanel(state: GameState) {
   const origin = origins.find(origin => origin.id === state.originId)!;
-  const relation = state.flags.includes('ally_cuier') ? '翠儿 · 相互照应' : state.flags.includes('cuier_失望') ? '翠儿 · 有了隔阂' : state.flags.includes('owe_cuier') ? '翠儿 · 欠一份情' : '翠儿 · 同屋而居';
-  return `<aside class="profile-panel"><div class="profile-name"><span class="tiny-seal">名册</span><h2>${h(state.name)}</h2><p>${h(origin.name)} · ${h(origin.place)}</p></div><div class="resource-grid"><div><span>银子</span><b data-stat="SIL">${state.values.SIL}<small>两</small></b></div><div><span>人缘</span><b data-stat="REP" class="${state.values.REP < 0 ? 'negative' : ''}">${state.values.REP}</b></div></div><div class="profile-attributes">${[...attributes, 'STA' as const].map(key => `<div><span>${names[key]}</span><div class="mini-bar" aria-hidden="true"><i style="width:${Math.min(100, state.values[key] * 10)}%"></i></div><b data-stat="${key}">${state.values[key]}</b></div>`).join('')}</div><div class="profile-section"><span>性情</span><p>${state.talents.map(id => `<b class="small-tag">${h(talentById.get(id)!.name)}</b>`).join('')}</p></div><div class="profile-section"><span>宫里的人</span><p class="relationship">${relation}</p>${state.flags.includes('owe_gugu') ? '<p class="relationship">姑姑 · 留过情面</p>' : ''}${state.flags.includes('enemy_li_gonggong') ? '<p class="relationship negative">李公公 · 记了你的账</p>' : ''}</div>${state.rumors.length || hasTalent(state, '野心') ? `<div class="profile-section"><span>墙后旧闻</span><p>${state.rumors.length} / 3 条${state.rumors.length === 3 || hasTalent(state, '野心') ? ' · 另一条路已浮现' : ''}</p></div>` : ''}${state.pending ? `<div class="pending-note"><b>一笔旧账尚未结清</b><span>将在${age(Math.min(state.pending.due, state.maxSteps))}追来</span></div>` : ''}<details class="profile-extra"><summary>翻看更多</summary><p>圣宠 ${state.values.FAV} · 太后好感 ${state.values.TAI}</p><p>${state.lifeSaved ? '命硬，已经救过你一次。' : '话说出口，不能收回。'}</p></details></aside>`;
+  const relation = state.flags.includes('ally_cuier') ? '翠儿 · 相互照应' : state.flags.includes('cuier_失望') ? '翠儿 · 有了隔阂' : state.flags.includes('owe_cuier') ? '翠儿 · 曾替她担过事' : '翠儿 · 同屋而居';
+  const unit = state.act === 1 ? 0.25 : 1;
+  const due = state.pending ? state.age + (state.pending.dueTurn - state.turn) * unit : 0;
+  const people = state.act === 1 ? `<p class="relationship">${relation}</p>` : npcs.map(npc => `<p class="relationship ${state.npcs[npc.id as keyof typeof state.npcs].relation < 0 ? 'negative' : ''}">${h(npc.name)} · ${!state.npcs[npc.id as keyof typeof state.npcs].alive ? '已故' : ['结怨', '疏远', '往来', '照应', '亲近'][state.npcs[npc.id as keyof typeof state.npcs].relation + 2]}</p>`).join('');
+  const children = state.children.map((child, index) => `<p>${index + 1} · ${child.kinship === 'birth' ? '亲生' : '受托'}${child.royal ? '皇嗣' : '晚辈'} · ${child.alive ? `由${child.guardian === 'player' ? '你' : child.guardian === 'outside' ? '外头亲友' : h(npcs.find(npc => npc.id === child.guardian)!.name)}照料` : '已故'}</p>`).join('');
+  return `<aside class="profile-panel"><div class="profile-name"><span class="tiny-seal">名册</span><h2>${h(state.name)}</h2><p>${h(state.rank)} · ${h(origin.name)}</p></div><div class="resource-grid"><div><span>银子</span><b data-stat="SIL">${state.values.SIL}<small>两</small></b></div><div><span>人缘</span><b data-stat="REP" class="${state.values.REP < 0 ? 'negative' : ''}">${state.values.REP}</b></div>${state.act > 1 ? `<div><span>圣宠</span><b>${state.values.FAV}</b></div><div><span>太后好感</span><b>${state.values.TAI}</b></div>` : ''}</div><div class="profile-attributes">${[...attributes, 'STA' as const].map(key => `<div><span>${names[key]}</span><div class="mini-bar" aria-hidden="true"><i style="width:${Math.min(100, state.values[key] * 10)}%"></i></div><b>${state.values[key]}</b></div>`).join('')}</div><div class="profile-section"><span>性情</span><p>${state.talents.map(id => `<b class="small-tag">${h(talentById.get(id)!.name)}</b>`).join('')}</p></div><div class="profile-section"><span>宫里的人</span>${people}</div>${children || state.pregnancy ? `<div class="profile-section"><span>牵挂</span>${state.pregnancy ? `<p>妊娠已确认 · ${state.pregnancy.risk === 'high' ? '有明确风险' : '照护中'}</p>` : ''}${children}</div>` : ''}${state.route === 'service' ? '<div class="profile-section"><span>留下的路</span><p>当差与掌事 · 不再进入妃嫔线</p></div>' : ''}${state.rumors.length || hasTalent(state, '野心') ? `<div class="profile-section"><span>墙后旧闻</span><p>${state.rumors.length} / 3 条 · 后续路线线索</p></div>` : ''}${state.pending ? `<div class="pending-note"><b>一笔旧账尚未结清</b><span>${due >= (state.act === 1 ? 14 + state.maxSteps / 4 : 45) ? '幕末清算' : `将在${age(due, state.act)}追来`}</span></div>` : ''}<details class="profile-extra"><summary>翻看更多</summary>${state.act === 1 ? `<p>圣宠 ${state.values.FAV} · 太后好感 ${state.values.TAI}</p>` : ''}<p>${state.lifeSaved ? '命硬，已经救过你一次。' : '话说出口，不能收回。'}</p></details></aside>`;
 }
 function changes(entry: HistoryEntry) {
   return Object.entries(entry.delta).map(([key, value]) => `<span class="change ${value < 0 ? 'loss' : 'gain'}">${names[key as Key]} ${value > 0 ? '+' : ''}${value}${key === 'SIL' ? '两' : ''}</span>`).join('');
 }
 function playScreen() {
   if (!run) { screen = 'home'; render(); return; }
-  if (run.phase === 'finished') { screen = 'summary'; summaryScreen(); return; }
+  if (paused(run)) { screen = 'summary'; summaryScreen(); return; }
   const state = run;
   const event = eventById.get(state.currentEventId!)!;
   const last = state.history.at(-1);
-  const progress = `<div class="season-track" aria-label="第${state.step}季，共${state.maxSteps}季">${Array.from({ length: state.maxSteps }, (_, index) => `<i class="${index + 1 < state.step ? 'past' : index + 1 === state.step ? 'current' : ''}" title="第${index + 1}季"></i>`).join('')}</div>`;
+  const unit = state.act === 1 ? '季' : '年';
+  const progress = `<div class="season-track" aria-label="第${state.step}${unit}，共${state.maxSteps}${unit}">${Array.from({ length: state.maxSteps }, (_, index) => `<i class="${index + 1 < state.step ? 'past' : index + 1 === state.step ? 'current' : ''}" title="第${index + 1}${unit}"></i>`).join('')}</div>`;
   const choices = event.choices.map((choice, index) => {
     if (!choiceVisible(choice, state)) return '';
     const affordable = choiceAffordable(choice, state);
@@ -92,21 +99,19 @@ function playScreen() {
     return `<button class="choice ${choice.hidden ? 'hidden-choice' : ''}" data-choice="${index}"${affordable ? '' : ' disabled'}><span class="choice-number">${String(index + 1).padStart(2, '0')}</span><span class="choice-copy"><b>${h(choice.text)}</b>${cost ? `<small>${h(cost)}${affordable ? '' : ' · 尚不足'}</small>` : ''}</span>${risk ? `<span class="risk">${h(risk)}</span>` : ''}<span class="choice-arrow" aria-hidden="true">→</span></button>`;
   }).join('');
   const result = last ? `<div class="event-result ${state.death ? 'fatal-result' : ''}" role="status"><span class="result-label ${last.kind}">${state.death ? h(state.death) : outcomeNames[last.kind]}</span><p>${h(last.text)}</p><div class="changes">${changes(last)}</div></div>` : '';
-  const nextLabel = state.death ? '合上这段人生 →' : state.step >= state.maxSteps || (state.flags.includes('官女子') && !state.flags.includes('选择留下')) ? '回看这些宫女日子 →' : '下一季 →';
-  shell(`<main class="play-layout">${statPanel(state)}<section class="diary-panel"><div class="diary-heading"><div><span class="eyebrow">第一幕 · 宫女</span><h1 id="screen-title" tabindex="-1">${age(state.step)}</h1></div><span class="season-count">第 <b>${state.step}</b> / ${state.maxSteps} 季</span></div>${progress}<article class="event-card"><div class="event-meta"><span>${modules[event.module]}</span><span>宫中日记 · 第${state.step}页</span></div><h2>${h(event.title.replace(/（.*?）/g, ''))}</h2><p class="event-text">${h(event.text)}</p>${state.phase === 'choice' ? `<div class="choice-prompt"><span></span>你会怎么做<span></span></div><div class="choices">${choices}</div><p class="choice-note">${state.values.GUI < 4 ? '话里的意思，你还看不太明白。' : '你看出了些端倪。但这一步，还得自己走。'}</p>` : result + `<div class="next-action">${button(nextLabel, 'advance')}</div>`}</article>${state.history.length > 0 ? `<details class="past-pages"><summary>翻看旧页 <span>${state.history.length}件旧事</span></summary>${timeline(state.history.slice(0, state.phase === 'result' ? -1 : undefined))}</details>` : ''}</section></main>`, 'play-page');
+  const nextLabel = state.death || state.route === 'left' ? '合上这段人生 →' : state.eventQueue.some(item => eventById.get(item.eventId)?.timing === 'followup') ? '接着记这一年的事 →' : state.act === 1 && state.step >= state.maxSteps ? '交接差事，进入后宫岁月 →' : state.age >= 44 && state.act === 2 ? '回看这些后宫岁月 →' : `下一${unit} →`;
+  shell(`<main class="play-layout">${statPanel(state)}<section class="diary-panel"><div class="diary-heading"><div><span class="eyebrow">${actNames[state.act]}</span><h1 id="screen-title" tabindex="-1">${age(state.age, state.act)}</h1></div><span class="season-count">第 <b>${state.step}</b> / ${state.maxSteps} ${unit}${event.timing === 'followup' ? ' · 同年续页' : ''}</span></div>${progress}<article class="event-card"><div class="event-meta"><span>${modules[event.module]}</span><span>宫中日记 · 第${state.step}页</span></div><h2>${h(event.title.replace(/（.*?）/g, ''))}</h2><p class="event-text">${h(eventText(event, state))}</p>${state.phase === 'choice' ? `<div class="choice-prompt"><span></span>你会怎么做<span></span></div><div class="choices">${choices}</div><p class="choice-note">${state.values.GUI + (hasTalent(state, '会看眼色') ? 2 : 0) < 4 ? '话里的意思，你还看不太明白。' : '你看出了些端倪。但这一步，还得自己走。'}</p>` : result + `<div class="next-action">${button(nextLabel, 'advance')}</div>`}</article>${state.history.length > 0 ? `<details class="past-pages"><summary>翻看旧页 <span>${state.history.length}件旧事</span></summary>${timeline(state.history.slice(0, state.phase === 'result' ? -1 : undefined))}</details>` : ''}</section></main>`, 'play-page');
 }
 function timeline(entries: HistoryEntry[]) {
-  return `<ol class="timeline">${entries.map(entry => `<li><time>${age(entry.step)}</time><div><h3>${h(entry.title)}<span>${outcomeNames[entry.kind]}</span></h3><p class="timeline-choice">${h(entry.choice)}</p><p>${h(entry.text)}</p><div class="changes">${changes(entry)}</div></div></li>`).join('')}</ol>`;
+  return `<ol class="timeline">${entries.map(entry => `<li><time>${entry.source === 'settlement' ? `${entry.age}岁 · 年末` : age(entry.age ?? 14 + (entry.step - 1) / 4, entry.act ?? 1)}</time><div><h3>${h(entry.title)}<span>${outcomeNames[entry.kind]}</span></h3><p class="timeline-choice">${h(entry.choice)}</p><p>${h(entry.text)}</p><div class="changes">${changes(entry)}</div></div></li>`).join('')}</ol>`;
 }
 function summaryScreen() {
   if (!run) return home();
   const state = run;
-  const promoted = state.flags.includes('官女子') && !state.flags.includes('选择留下');
-  const title = state.death ? '这段人生，止在这里' : promoted ? '你换了身衣裳' : '宫女的日子，暂且落笔';
-  const description = state.death ? `你没能走出这座宫殿。名册上的${h(state.name)}，后来被划去了。`
-    : promoted ? '你从下房搬了出去。迈过这道门，后面的路还很长。'
-      : '你活着走过了这些季度。有些事记在纸上，有些人留在心里。后宫的岁月，还没有写到。';
-  shell(`<main class="summary-page"><div class="summary-heading"><span class="ending-stamp ${state.death ? 'death-stamp' : ''}">${state.death ? '终' : '第一幕'}</span><span class="eyebrow">${state.death ? h(state.death) : '入宫日记 · 第一幕完'}</span><h1 id="screen-title" tabindex="-1">${title}</h1><p>${description}</p></div><div class="summary-stats"><div><span>名册上的名字</span><b>${h(state.name)}</b></div><div><span>走过的季度</span><b>${state.step}<small>季</small></b></div><div><span>留下的银子</span><b>${state.values.SIL}<small>两</small></b></div><div><span>宫中的人缘</span><b>${state.values.REP}</b></div></div><div class="summary-recap"><span class="eyebrow">一页一页，成了一段人生</span>${timeline(state.history)}</div><div class="summary-actions">${button('再写一段人生 →', 'new')}${button('回到封面', 'home', 'button secondary')}</div><p class="summary-note">本次试玩止于第一幕。第二幕的故事，尚待展开。</p></main>`, 'summary-layout');
+  const waiting = state.phase === 'interlude';
+  const title = state.death ? '这段人生，止在这里' : waiting ? '后宫岁月，暂且落笔' : '你终于走出宫门';
+  const description = state.death ? `名册上的${h(state.name)}，后来被划去了。你做过的选择，仍留在这些旧页里。` : waiting ? '你走到四十五岁。留下的位分、亲近与旧账，会跟你进入下一段人生。' : '旧处分已经结清。宫门之外的路，终于归自己走。';
+  shell(`<main class="summary-page"><div class="summary-heading"><span class="ending-stamp ${state.death ? 'death-stamp' : ''}">${waiting ? '第二幕' : '终'}</span><span class="eyebrow">${waiting ? '后宫日记 · 第二幕完' : state.death ? h(state.death) : '出宫归家'}</span><h1 id="screen-title" tabindex="-1">${title}</h1><p>${description}</p></div><div class="summary-stats"><div><span>名册上的名字</span><b>${h(state.name)}</b></div><div><span>走到的年岁</span><b>${Math.floor(state.age)}<small>岁</small></b></div><div><span>留下的位分</span><b>${h(state.rank)}</b></div><div><span>留下的银子</span><b>${state.values.SIL}<small>两</small></b></div></div><div class="summary-recap"><span class="eyebrow">一页一页，成了一段人生</span>${timeline(state.history)}</div><div class="summary-actions">${button('再写一段人生 →', 'new')}${button('回到封面', 'home', 'button secondary')}</div><p class="summary-note">${waiting ? '第三幕晚年仍待展开。这份日记已保留，当前可以回顾或重开。' : '这段人生已经结束。可以翻看旧页，或重新入宫。'}</p></main>`, 'summary-layout');
 }
 function render() {
   if (screen === 'home') home();
@@ -148,8 +153,8 @@ root.addEventListener('click', event => {
     else if (action === 'allocation') screen = 'allocation';
     else if (action === 'talents') { draft.selected = []; drawTalents(); screen = 'talents'; }
     else if (action === 'start') { setRun(createGame(draft.name, draft.originId, draft.allocation, draft.selected, draft.seed)); screen = 'play'; }
-    else if (action === 'resume') screen = run?.phase === 'finished' ? 'summary' : 'play';
-    else if (action === 'advance' && run?.phase === 'result') { const next = advance(run); setRun(next); screen = next.phase === 'finished' ? 'summary' : 'play'; }
+    else if (action === 'resume') screen = run && paused(run) ? 'summary' : 'play';
+    else if (action === 'advance' && run?.phase === 'result') { const next = advance(run); setRun(next); screen = paused(next) ? 'summary' : 'play'; }
     focusTarget = '#screen-title'; render(); window.scrollTo({ top: 0, behavior: 'instant' });
   } catch (error) { notice = error instanceof Error ? error.message : '这一步没有落定，请再试一次。'; render(); }
 });

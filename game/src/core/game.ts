@@ -1,5 +1,5 @@
-import { events, eventById, origins, talentById, rules } from '../data';
-import { attributes, type Attribute, type Choice, type Condition, type GameEvent, type GameState, type Key, type Outcome, type OutcomeKind, type Values } from './types';
+import { events, eventById, origins, talentById, rules, act2Rules } from '../data';
+import { attributes, npcIds, ranks, type Attribute, type Choice, type Condition, type GameEvent, type GameState, type Key, type Outcome, type OutcomeKind, type Values } from './types';
 import { adjustOutcome, checkModifiers, eligibleTalents, hasTalent, startingEffects } from './talents';
 
 export function random(state: { rng: number }): number {
@@ -19,20 +19,55 @@ export function clamp(key: Key, value: number): number {
   return Math.max(0, Math.min(key === 'STA' ? 9 : rules.attributeCap, value));
 }
 
+export function initialNpcs(flags: string[] = []): GameState['npcs'] {
+  return Object.fromEntries(npcIds.map(id => [id, { alive: true, relation: flags.includes(`enemy_${id}`) ? -1
+    : id === 'cuier' ? flags.includes('ally_cuier') ? 1 : flags.includes('cuier_失望') ? -1 : 0
+    : id === 'gugu' && flags.includes('owe_gugu') ? 1 : 0 }])) as GameState['npcs'];
+}
+
 export function conditionMatches(condition: Condition, state: GameState): boolean {
+  const aliveChildren = state.children.filter(child => child.alive);
+  const pregnancy = condition.pregnancy;
+  const recent = state.lastIntimacyAge !== null && state.age >= state.lastIntimacyAge && state.age - state.lastIntimacyAge < 1;
+  const eligible = state.route === 'consort' && state.age < act2Rules.fertilityMaxAge && !state.pregnancy && recent;
+  const grace = state.firstFavorAge !== null && state.age < state.firstFavorAge + act2Rules.favorGraceYears;
   return Object.entries(condition.min ?? {}).every(([key, value]) => state.values[key as Key] >= value)
     && Object.entries(condition.max ?? {}).every(([key, value]) => state.values[key as Key] <= value)
     && (condition.minStep === undefined || state.step >= condition.minStep)
+    && (condition.maxStep === undefined || state.step <= condition.maxStep)
+    && (condition.minAge === undefined || state.age >= condition.minAge)
+    && (condition.maxAge === undefined || state.age < condition.maxAge)
+    && (!condition.act || condition.act.includes(state.act))
+    && (!condition.ranks || condition.ranks.includes(state.rank))
+    && (!condition.routes || condition.routes.includes(state.route))
+    && (!condition.origins || condition.origins.includes(state.originId))
+    && (condition.requireFlags ?? []).every(flag => state.flags.includes(flag))
+    && (condition.excludeFlags ?? []).every(flag => !state.flags.includes(flag))
+    && (condition.npcAlive ?? []).every(id => state.npcs[id].alive)
+    && (condition.npcDead ?? []).every(id => !state.npcs[id].alive)
+    && (!pregnancy || (pregnancy === 'none' ? !state.pregnancy : pregnancy === 'eligible' ? eligible : pregnancy === 'highRisk' ? state.pregnancy?.risk === 'high' : !!state.pregnancy))
+    && (!condition.favorState || (condition.favorState === 'never' ? state.firstFavorAge === null : condition.favorState === 'grace' ? grace : state.firstFavorAge !== null && !grace && state.demoteCounter >= 2))
+    && (!condition.child || aliveChildren.some(child => condition.child === 'anyAlive' || (condition.child === 'royalAlive' ? child.royal : condition.child === 'birthAlive' ? child.kinship === 'birth' : child.kinship === 'entrusted')))
+    && (!condition.talents || condition.talents.some(id => state.talents.includes(id)))
     && (condition.maxRumors === undefined || state.rumors.length <= condition.maxRumors)
     && (!condition.seenAny || condition.seenAny.some(id => state.lastSeen[id] !== undefined))
     && (!condition.any || condition.any.some(child => conditionMatches(child, state)));
 }
 
 export function choiceVisible(choice: Choice, state: GameState): boolean {
-  return Object.entries(choice.require).every(([key, minimum]) => {
+  const condition = structuredClone(choice.condition ?? {});
+  if (choice.hidden && hasTalent(state, '洞察') && condition.min?.GUI === 9) condition.min.GUI = 7;
+  return conditionMatches(condition, state) && Object.entries(choice.require).every(([key, minimum]) => {
     const requirement = choice.hidden && hasTalent(state, '洞察') && minimum === 9 ? 7 : minimum;
     return state.values[key as Key] >= requirement;
   });
+}
+
+export function eventText(event: GameEvent, state: GameState): string {
+  const text = event.variants?.find(variant => conditionMatches(variant.condition, state))?.text ?? event.text;
+  const origin = origins.find(row => row.id === state.originId)!;
+  const words: Record<string, string> = { NAME: state.name, AGE: String(state.age), RANK: state.rank, ORIGIN: origin.name, PLACE: origin.place };
+  return text.replace(/\{(NAME|AGE|RANK|ORIGIN|PLACE)\}/g, (_, word: string) => words[word]);
 }
 
 export function choiceAffordable(choice: Choice, state: GameState): boolean {
@@ -72,16 +107,21 @@ function applyValues(state: GameState, effect: Partial<Values>, scaleRep = false
     const key = rawKey as Key;
     let value = rawValue;
     if (scaleRep && key === 'REP') {
-      value = roundEven(value * rules.reputationScale);
-      if (rawValue > 0) value = Math.max(1, value);
+      value = state.act === 1 ? roundEven(value * rules.reputationScale) : value * act2Rules.reputationScale;
+      if (state.act === 1 && rawValue > 0) value = Math.max(1, value);
     }
     const next = state.values[key] + value;
-    state.values[key] = clamp(key, next);
+    state.values[key] = key === 'VIT' && hasTalent(state, '有孕相') ? Math.min(9, clamp(key, next)) : clamp(key, next);
     if (attributes.includes(key as Attribute) && next < 0) addFlags(state, ['attribute_floored']);
   }
 }
 
 function fatalCause(state: GameState, eventId: number, choice: string, outcome: Outcome, priorFlags: string[]): string | null {
+  if (state.act === 2) {
+    const values = { ...state.values };
+    for (const [key, value] of Object.entries(outcome.effect)) values[key as Key] = clamp(key as Key, values[key as Key] + value * (key === 'REP' ? act2Rules.reputationScale : 1));
+    return outcome.end?.kind === 'death' && conditionMatches(outcome.end.condition ?? {}, { ...state, values, flags: priorFlags }) ? outcome.end.cause ?? '赐死' : null;
+  }
   const rule = rules.deathRules.find(rule => rule.event === eventId && rule.choice === choice);
   const repAfter = clamp('REP', state.values.REP + roundEven((outcome.effect.REP ?? 0) * rules.reputationScale));
   return rule && priorFlags.includes(rule.priorFlag) && outcome.flags.includes(rule.punishmentFlag) && repAfter <= rule.threshold ? rule.cause : null;
@@ -93,7 +133,8 @@ function settle(state: GameState, event: GameEvent, choice: string, outcome: Out
   const cause = kind === 'failure' ? fatalCause(state, event.id, choice, outcome, priorFlags) : null;
   if (cause && hasTalent(state, '命硬') && !state.lifeSaved) {
     state.lifeSaved = true;
-    effective = adjustOutcome(state, event, event.choices.find(item => item.text === choice)!.partial);
+    const selectedChoice = event.choices.find(item => item.text === choice)!;
+    effective = adjustOutcome(state, event, selectedChoice.partial, selectedChoice);
     for (const key of Object.keys(effective.effect) as Key[]) {
       if ((effective.effect[key] ?? 0) < 0) effective.effect[key] = Math.floor(effective.effect[key]! * 1.5);
     }
@@ -104,8 +145,48 @@ function settle(state: GameState, event: GameEvent, choice: string, outcome: Out
     state.death = cause;
     text = `${text} 这一次，宫门再也没有为你打开。`;
   }
+  if (state.act === 2 && (effective.effect.FAV ?? 0) > 0) {
+    if (!state.npcs.emperor.alive || state.route === 'service') effective.effect.FAV = 0;
+    else if (hasTalent(state, '熬得住') && state.talentUses.favorHalvings > 0) { effective.effect.FAV! *= 0.5; state.talentUses.favorHalvings -= 1; }
+  }
+  if (effective.flags.includes('did_audience')) state.annual.interacted = true;
+  if (effective.flags.includes('did_intimacy')) state.lastIntimacyAge = state.age + 1;
+  if (state.pregnancy?.risk === 'high' && effective.enqueue?.some(id => eventById.get(id)?.tags?.includes('childbirth'))) effective.flags.push('did_continue_high_risk');
   applyValues(state, effective.effect, true);
   addFlags(state, effective.flags);
+  state.flags = state.flags.filter(flag => !(effective.removeFlags ?? []).includes(flag));
+  const changes = effective.changes;
+  if (changes?.rank && changes.rank !== state.rank) { state.rank = changes.rank; state.annual.rankChanged = true; }
+  if (changes?.route && !(state.route === 'service' && changes.route === 'consort')) state.route = changes.route;
+  if (changes?.promotionQualified !== undefined) state.promotionQualified = changes.promotionQualified;
+  if (changes?.pregnancy !== undefined) {
+    if (!state.pregnancy || changes.pregnancy === null) state.flags = state.flags.filter(flag => flag !== 'did_continue_high_risk');
+    state.pregnancy = changes.pregnancy === null ? null : { id: state.pregnancy?.id ?? `pregnancy-${state.turn}`, openedTurn: state.pregnancy?.openedTurn ?? state.turn,
+      risk: !state.pregnancy && state.values.VIT <= act2Rules.pregnancyHighRiskVitality ? 'high' : changes.pregnancy.risk };
+  }
+  if (changes?.addChild) {
+    const child = changes.addChild;
+    state.children.push({ id: `child-${state.turn}-${state.children.length}`, bornAge: child.kinship === 'birth' ? state.age + 1 : state.age - child.ageYears, alive: true, kinship: child.kinship, royal: child.royal, guardian: child.guardian });
+  }
+  if (changes?.child) {
+    const child = state.children.find(child => child.id === (changes.child!.id === '$context' ? state.currentContextId : changes.child!.id));
+    if (!child) throw new Error('这件事对应的孩子已不在日记中。');
+    if (changes.child.alive !== undefined) child.alive = child.alive && changes.child.alive;
+    if (changes.child.guardian) child.guardian = changes.child.guardian;
+  }
+  for (const change of changes?.npcs ?? []) {
+    const npc = state.npcs[change.id];
+    if (change.alive !== undefined) npc.alive = npc.alive && change.alive;
+    npc.relation = Math.max(-2, Math.min(2, npc.relation + (change.relationDelta ?? 0)));
+  }
+  if (effective.harmedBy && hasTalent(state, '记仇')) state.talentUses.grudges = [...new Set([...state.talentUses.grudges, effective.harmedBy])];
+  if (state.act === 2 && !state.death && effective.end?.kind === 'leave_palace') { state.endReason = 'leave_palace'; state.route = 'left'; }
+  if (!state.death) for (const id of effective.enqueue ?? []) {
+    const contextId = state.pregnancy?.id ?? state.currentContextId ?? `event-${state.turn}-${event.id}`;
+    if (!state.eventQueue.some(item => item.eventId === id && item.contextId === contextId)) state.eventQueue.push({ eventId: id, queuedTurn: state.turn, contextId });
+  }
+  if (state.act === 1) state.promotionQualified = state.flags.includes('官女子') && !state.flags.includes('选择留下');
+  if ((effective.effect.FAV ?? 0) > 0 && state.firstFavorAge === null) state.firstFavorAge = state.age;
   if (effective.rumor && state.rumors.length < 3) {
     const next = `rumor_${state.rumors.length + 1}`;
     state.rumors.push(next);
@@ -126,22 +207,100 @@ function settlePending(state: GameState) {
   const event = eventById.get(pending.eventId)!;
   const before = { ...state.values };
   const result = settle(state, event, pending.choice, pending.outcome, 'failure', pending.priorFlags);
-  state.history.push({ step: state.step, eventId: event.id, title: '迟来的处分', choice: pending.choice,
+  state.history.push({ step: state.step, eventId: event.id, title: '迟来的处分', choice: pending.choice, source: 'event', act: state.act, age: state.age, turn: state.turn,
     ...result, delta: delta(before, state.values) });
 }
 
+function paySalary(state: GameState) {
+  if (state.annual.salaryPaid) return;
+  const salary = state.act === 1 ? rules.salary : act2Rules.ranks.find(row => row.name === state.rank)!.salary;
+  const family = state.act === 2 && ['0', '1'].includes(state.originId) && !state.flags.includes('family_support_lost') ? act2Rules.familySupport : 0;
+  applyValues(state, { SIL: salary * (hasTalent(state, '会攒钱') ? 1.5 : 1) + family });
+  state.annual.salaryPaid = true;
+}
+
+function settleYear(state: GameState) {
+  const oldRank = state.rank;
+  const current = act2Rules.ranks.find(row => row.name === oldRank)!;
+  const grace = state.firstFavorAge !== null && state.age < state.firstFavorAge + act2Rules.favorGraceYears;
+  if (state.route === 'consort' && state.npcs.emperor.alive) {
+    if (!grace && !state.annual.interacted && state.firstFavorAge !== null) applyValues(state, { FAV: -act2Rules.favorDecay * (hasTalent(state, '狐媚') ? 0.5 : 1) });
+    if (hasTalent(state, '狐媚')) applyValues(state, { TAI: -1 });
+    state.demoteCounter = !grace && state.firstFavorAge !== null && state.values.FAV < current.favor * act2Rules.demoteRatio ? state.demoteCounter + 1 : 0;
+  }
+  if (state.annual.rankChanged) { state.demoteCounter = 0; return; }
+  if (state.route === 'consort' && state.demoteCounter >= act2Rules.demoteYears && ranks.indexOf(oldRank) > 1) {
+    state.rank = ranks[ranks.indexOf(oldRank) - 1];
+  } else if (state.npcs.emperor.alive && !state.flags.includes('case_unresolved')) {
+    const next = act2Rules.ranks[ranks.indexOf(oldRank) + 1];
+    const royal = state.children.some(child => child.alive && child.royal);
+    if (next && (oldRank !== '宫女' || (state.route === 'open' && state.age < 25 && state.flags.includes('seek_promotion')))
+      && state.route !== 'service' && (state.values.FAV >= next.favor || (oldRank === '宫女' && state.flags.includes('promotion_recommended')))
+      && state.values.REP >= next.reputation && state.values.TAI >= (next.tai ?? 0) && state.values.STA >= (next.status ?? 0)
+      && (!next.royalChild || royal) && (!next.royalChildOrTai || royal || state.values.TAI >= next.royalChildOrTai)
+      && (next.flags ?? []).every(flag => state.flags.includes(flag)) && (next.excludeFlags ?? []).every(flag => !state.flags.includes(flag))) {
+      state.rank = next.name as GameState['rank'];
+      state.route = 'consort';
+      state.flags = state.flags.filter(flag => !['seek_promotion', 'promotion_recommended'].includes(flag));
+    }
+  }
+  if (state.rank !== oldRank) {
+    state.demoteCounter = 0;
+    state.annual.rankChanged = true;
+    state.history.push({ source: 'settlement', act: state.act, age: state.age + 1, turn: state.turn, step: state.step, eventId: null,
+      title: ranks.indexOf(state.rank) > ranks.indexOf(oldRank) ? '年末封位' : '年末降位', choice: '年度结算', kind: 'free',
+      text: `册上的位分从${oldRank}改为${state.rank}。新的俸银，从来年算起。`, delta: {}, flags: [], rankFrom: oldRank, rankTo: state.rank });
+  }
+}
+
 function drawEvent(state: GameState): number {
+  const available = (event: GameEvent) => (event.act ?? 1) === state.act && event.timing !== 'followup'
+    && !(event.once && state.lastSeen[event.id] !== undefined)
+    && (state.lastSeen[event.id] === undefined || state.turn - state.lastSeen[event.id] >= (event.cooldown ?? rules.cooldown));
+  for (const event of events.filter(event => (event.priority ?? 0) > 0 && available(event) && conditionMatches(event.condition, state))) {
+    if (!state.eventQueue.some(item => item.eventId === event.id)) state.eventQueue.push({ eventId: event.id, queuedTurn: state.turn });
+  }
+  const queued = takeQueued(state, 'main');
+  if (queued !== null) return queued;
   const candidates = events.filter(event => {
-    const last = state.lastSeen[event.id];
     const condition = structuredClone(event.condition);
     if (event.id === 1060 && hasTalent(state, '学业好')) condition.min!.REP = condition.min!.REP! - 5;
-    return !(event.once && last !== undefined) && (last === undefined || state.step - last >= rules.cooldown)
+    return available(event) && !(event.priority ?? 0)
       && conditionMatches(condition, state)
       && event.choices.some(choice => choiceVisible(choice, state) && choiceAffordable(choice, state));
   });
   if (!candidates.length) throw new Error('这一步没有可用事件，请检查事件数据。');
-  let ticket = random(state) * candidates.reduce((sum, event) => sum + event.weight, 0);
-  return candidates.find(event => (ticket -= event.weight) < 0)!.id;
+  const weight = (event: GameEvent) => event.weight * (event.tags?.includes('pregnancy') && hasTalent(state, '有孕相') ? 2 : 1);
+  let ticket = random(state) * candidates.reduce((sum, event) => sum + weight(event), 0);
+  const chosen = candidates.find(event => (ticket -= weight(event)) < 0)!;
+  setContext(state, chosen);
+  return chosen.id;
+}
+
+function setContext(state: GameState, event: GameEvent, contextId?: string) {
+  const child = state.children.find(child => child.alive && (event.condition.child === 'royalAlive' ? child.royal : event.condition.child === 'birthAlive' ? child.kinship === 'birth' : event.condition.child === 'entrustedAlive' ? child.kinship === 'entrusted' : true));
+  state.currentContextId = contextId ?? (event.condition.child ? child?.id : null) ?? state.pregnancy?.id ?? `event-${state.turn}-${event.id}`;
+}
+
+function takeQueued(state: GameState, timing: 'main' | 'followup'): number | null {
+  state.eventQueue.sort((a, b) => (eventById.get(b.eventId)!.priority ?? 0) - (eventById.get(a.eventId)!.priority ?? 0) || a.queuedTurn - b.queuedTurn || a.eventId - b.eventId);
+  for (let index = 0; index < state.eventQueue.length;) {
+    const item = state.eventQueue[index];
+    const event = eventById.get(item.eventId)!;
+    const condition = { ...event.condition };
+    if (event.timing !== 'followup') { delete condition.minAge; delete condition.maxAge; delete condition.minStep; delete condition.maxStep; }
+    const invalid = (event.act ?? 1) !== state.act || condition.routes && !condition.routes.includes(state.route)
+      || (condition.npcAlive ?? []).some(id => !state.npcs[id].alive)
+      || event.timing === 'followup' && condition.pregnancy && !state.pregnancy;
+    if (invalid) { state.eventQueue.splice(index, 1); continue; }
+    if ((event.timing ?? 'main') === timing && conditionMatches(condition, state) && event.choices.some(choice => choiceVisible(choice, state) && choiceAffordable(choice, state))) {
+      state.eventQueue.splice(index, 1);
+      setContext(state, event, item.contextId);
+      return event.id;
+    }
+    index += 1;
+  }
+  return null;
 }
 
 export function createGame(name: string, originId: string, allocation: Record<Attribute, number>, selected: number[], seed: number, allocationPoints = rules.allocationPoints): GameState {
@@ -158,7 +317,12 @@ export function createGame(name: string, originId: string, allocation: Record<At
   }
   if (budget > 0 && eligibleTalents(checked, budget).length) throw new Error('请选择完四点性情。');
   const state: GameState = {
-    version: 1, name: name.trim().slice(0, 16) || '清禾', originId, seed: seed >>> 0, rng: seed >>> 0,
+    version: 2, act: 1, age: 14, turn: 1, rank: '宫女', route: 'open', promotionQualified: false,
+    pregnancy: null, children: [], npcs: initialNpcs(),
+    demoteCounter: 0, firstFavorAge: null, lastIntimacyAge: null,
+    talentUses: { favorHalvings: 2, grudges: [] }, eventQueue: [], currentContextId: null,
+    annual: { salaryPaid: true, interacted: false, mainResolved: false, rankChanged: false, followups: 0 }, endReason: null,
+    name: name.trim().slice(0, 16) || '清禾', originId, seed: seed >>> 0, rng: seed >>> 0,
     allocationPoints, talents: [...selected], values: { ...allocation, STA: origin.status, REP: origin.reputation, SIL: origin.silver, FAV: 0, TAI: 0 },
     flags: [], rumors: [], lastSeen: {}, step: 1, maxSteps: rules.steps + (selected.some(id => talentById.get(id)?.name === '熬得住') ? 4 : 0),
     phase: 'choice', currentEventId: null, history: [], pending: null, lifeSaved: false, death: null,
@@ -166,6 +330,7 @@ export function createGame(name: string, originId: string, allocation: Record<At
   applyValues(state, origin.bonus);
   applyValues(state, startingEffects(selected));
   if (hasTalent(state, '野心')) addFlags(state, ['野心', 'enemy_gugu', 'enemy_li_gonggong', 'enemy_guifei']);
+  state.npcs = initialNpcs(state.flags);
   applyValues(state, { SIL: rules.salary * (hasTalent(state, '会攒钱') ? 1.5 : 1) });
   state.currentEventId = drawEvent(state);
   return state;
@@ -174,6 +339,11 @@ export function createGame(name: string, originId: string, allocation: Record<At
 export function choose(state: GameState, choiceIndex: number): GameState {
   if (state.phase !== 'choice' || state.currentEventId === null) throw new Error('这一步已经落定。');
   const event = eventById.get(state.currentEventId)!;
+  if (state.act === 2) {
+    const condition = { ...event.condition };
+    if ((event.priority ?? 0) > 0 && event.timing !== 'followup') { delete condition.minAge; delete condition.maxAge; delete condition.minStep; delete condition.maxStep; }
+    if (!conditionMatches(condition, state)) throw new Error('这件事的身份或前提已经改变，当前无法继续。');
+  }
   const choice = event.choices[choiceIndex];
   if (!choice || !choiceVisible(choice, state) || !choiceAffordable(choice, state)) throw new Error('当前无法选择这一项。');
   const next = structuredClone(state);
@@ -184,14 +354,17 @@ export function choose(state: GameState, choiceIndex: number): GameState {
   const costDelta = delta(before, next.values);
   let outcome = result.kind === 'failure' ? choice.failure : result.kind === 'partial' ? choice.partial
     : result.kind === 'great' ? choice.great ?? choice.success : choice.success;
-  outcome = adjustOutcome(next, event, outcome);
+  outcome = adjustOutcome(next, event, outcome, choice);
+  const target = choice.targetNpc ?? event.targetNpc;
+  if (choice.check && target && hasTalent(next, '记仇')) next.talentUses.grudges = next.talentUses.grudges.filter(id => id !== target);
   let settled = { kind: result.kind, text: outcome.text, flags: [...outcome.flags] };
   let ownBefore = { ...next.values };
   let postponed = false;
-  if (result.kind === 'failure' && hasTalent(next, '隐忍') && !next.pending) {
-    next.pending = { due: next.step + 3, eventId: event.id, choice: choice.text, outcome, priorFlags };
+  const delayable = next.act === 1 || (!outcome.changes && !outcome.end && !outcome.enqueue && event.timing !== 'followup');
+  if (result.kind === 'failure' && hasTalent(next, '隐忍') && !next.pending && delayable) {
+    next.pending = { dueTurn: next.turn + 3, eventId: event.id, choice: choice.text, outcome, priorFlags };
     addFlags(next, outcome.flags);
-    settled.text = `你暂时压下了这件事。处分将在三季后追来；在那之前再失手，旧账会一并结算。`;
+    settled.text = `你暂时压下了这件事。处分将在三${next.act === 1 ? '季' : '年'}后追来；在那之前再失手，旧账会一并结算。`;
     postponed = true;
   } else {
     if (result.kind === 'failure' && next.pending) settlePending(next);
@@ -201,9 +374,10 @@ export function choose(state: GameState, choiceIndex: number): GameState {
   }
   const ownDelta = delta(ownBefore, next.values);
   for (const [key, amount] of Object.entries(costDelta)) ownDelta[key as Key] = (ownDelta[key as Key] ?? 0) + amount;
-  next.lastSeen[event.id] = next.step;
+  next.lastSeen[event.id] = next.turn;
   next.history.push({ step: next.step, eventId: event.id, title: event.title, choice: choice.text, ...settled,
-    delta: ownDelta, postponed });
+    delta: ownDelta, postponed, source: 'event', act: next.act, age: next.age, turn: next.turn, choiceId: choice.id ?? `choice-${choiceIndex}`, contextId: next.currentContextId ?? undefined });
+  if (event.timing !== 'followup') next.annual.mainResolved = true;
   next.phase = 'result';
   return next;
 }
@@ -211,18 +385,64 @@ export function choose(state: GameState, choiceIndex: number): GameState {
 export function advance(state: GameState): GameState {
   if (state.phase !== 'result') throw new Error('先决定眼前这件事。');
   const next = structuredClone(state);
-  const leaving = next.flags.includes('官女子') && !next.flags.includes('选择留下');
-  if (next.death || next.step >= next.maxSteps || leaving) {
-    if (!next.death) settlePending(next);
+  if (next.route === 'left' && next.pending) settlePending(next);
+  if (next.route === 'left' && !next.death) { next.phase = 'finished'; next.currentEventId = null; next.eventQueue = []; return next; }
+  if (!next.death) {
+    const followup = takeQueued(next, 'followup');
+    if (followup !== null) {
+      if (++next.annual.followups > 3) throw new Error('同年后续事件过多，请检查剧情链。');
+      next.phase = 'choice'; next.currentEventId = followup; return next;
+    }
+  }
+  if (next.act === 2 && !next.death) {
+    if (next.age + 1 >= act2Rules.endAge) settlePending(next);
+    if (!next.death) settleYear(next);
+    if (!next.death) {
+      next.age += 1;
+      next.turn += 1;
+      next.step += 1;
+      next.annual = { salaryPaid: false, interacted: false, mainResolved: false, rankChanged: false, followups: 0 };
+      if (next.age >= act2Rules.endAge) {
+        next.act = 3; next.step = 1; next.maxSteps = 12; next.phase = 'interlude'; next.currentEventId = null;
+        return next;
+      }
+      if (next.pending && next.pending.dueTurn <= next.turn) settlePending(next);
+      if (!next.death) { paySalary(next); next.currentEventId = drawEvent(next); next.phase = 'choice'; return next; }
+    }
+  }
+  if (next.death) {
     next.phase = 'finished';
+    next.endReason = next.death;
     next.currentEventId = null;
+    next.eventQueue = [];
+    return next;
+  }
+  if (next.step >= next.maxSteps) {
+    if (!next.death) settlePending(next);
+    if (next.death) { next.phase = 'finished'; next.endReason = next.death; next.currentEventId = null; next.eventQueue = []; return next; }
+    next.age += 0.25;
+    next.turn += 1;
+    next.act = 2;
+    next.step = 1;
+    next.maxSteps = act2Rules.endAge - next.age;
+    if (next.promotionQualified) { next.rank = '官女子'; next.route = 'consort'; }
+    const relations = initialNpcs(next.flags);
+    for (const id of npcIds) next.npcs[id].relation = relations[id].relation;
+    next.annual = { salaryPaid: false, interacted: false, mainResolved: false, rankChanged: false, followups: 0 };
+    paySalary(next);
+    next.phase = 'choice';
+    next.currentEventId = drawEvent(next);
     return next;
   }
   next.step += 1;
-  if (next.pending && next.pending.due <= next.step) settlePending(next);
+  next.turn += 1;
+  next.age += 0.25;
+  if (next.pending && next.pending.dueTurn <= next.turn) settlePending(next);
   if (next.death) {
     next.phase = 'finished';
+    next.endReason = next.death;
     next.currentEventId = null;
+    next.eventQueue = [];
     return next;
   }
   applyValues(next, { SIL: rules.salary * (hasTalent(next, '会攒钱') ? 1.5 : 1) });
