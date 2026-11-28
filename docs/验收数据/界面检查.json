@@ -1,0 +1,72 @@
+[
+  {
+    "tag": "3007",
+    "mobile": false,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "3007",
+    "mobile": true,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "3009",
+    "mobile": false,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "3009",
+    "mobile": true,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "3016",
+    "mobile": false,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "3016",
+    "mobile": true,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "emperor",
+    "mobile": false,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "emperor",
+    "mobile": true,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "death",
+    "mobile": false,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  },
+  {
+    "tag": "death",
+    "mobile": true,
+    "overflow": false,
+    "placeholders": false,
+    "errors": []
+  }
+]

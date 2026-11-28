@@ -55,10 +55,11 @@ for (let count = 0; run.phase === 'choice'; count++) {
   resumed.click({ action: 'advance' });
   run = JSON.parse(stored);
 }
-assert.deepEqual([...acts], [1, 2]);
-assert.equal(run.phase, 'interlude');
-assert.equal(run.age, 45);
-assert.ok(resumed.root.innerHTML.includes('第三幕晚年仍待展开'));
+assert.deepEqual([...acts], [1, 2, 3]);
+assert.equal(run.phase, 'finished');
+assert.equal(run.age, 69);
+assert.ok(resumed.root.innerHTML.includes('宫女晚年'));
+assert.equal(run.ending.kind, 'service_life');
 resumed.click({ action: 'new' });
 assert.ok(resumed.root.innerHTML.includes('先记下来处'), '结算后可重开');
-console.log('离线流程通过：创建 → 第一幕 → 第二幕 → 刷新续玩 → 45岁待续回顾 → 重开；重复点击不重扣费用');
+console.log('离线流程通过：创建 → 第一幕 → 第二幕 → 第三幕 → 刷新续玩 → 69岁人生回顾 → 重开；重复点击不重扣费用');

@@ -4,11 +4,12 @@ import rawTalents from '../../content/talents.json';
 import rulesData from '../../content/rules.json';
 import act2Events from '../../content/act2-events.json';
 import act2RulesData from '../../content/act2-rules.json';
+import act3Events from '../../content/act3-events.json';
 import npcsData from '../../content/npcs.json';
 import type { GameEvent, Origin, Talent, Condition, Key, Outcome } from '../core/types';
 import { npcIds, ranks } from '../core/types';
 
-export const events = [...rawEvents, ...act2Events] as GameEvent[];
+export const events = [...rawEvents, ...act2Events, ...act3Events] as GameEvent[];
 export const origins = rawOrigins as Origin[];
 export const talents = rawTalents as Talent[];
 export const rules = rulesData;
@@ -32,6 +33,7 @@ export function validateContent(): void {
     validateValues(value.max ?? {}, source);
     value.seenAny?.forEach(id => { if (!eventById.has(id)) throw new Error(`${source}引用不存在的事件${id}`); });
     value.any?.forEach(child => condition(child, source));
+    value.all?.forEach(child => condition(child, source));
     for (const age of [value.minAge, value.maxAge, value.minStep, value.maxStep]) if (age !== undefined && (!Number.isFinite(age) || age < 0)) throw new Error(`${source}时间条件无效`);
     for (const id of [...(value.npcAlive ?? []), ...(value.npcDead ?? [])]) if (!npcIds.includes(id)) throw new Error(`${source}人物不存在`);
     for (const rank of value.ranks ?? []) if (!ranks.includes(rank)) throw new Error(`${source}位分不存在`);
@@ -82,5 +84,5 @@ export function validateContent(): void {
       for (const next of result?.enqueue ?? []) follow(next, [...path, id]);
     }
   };
-  for (const event of events.filter(event => event.act === 2)) follow(event.id, []);
+  for (const event of events.filter(event => (event.act ?? 1) > 1)) follow(event.id, []);
 }

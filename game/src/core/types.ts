@@ -8,6 +8,17 @@ export type Rank = typeof ranks[number];
 export type Route = 'open' | 'consort' | 'service' | 'left';
 export const npcIds = ['emperor', 'queen', 'guifei', 'deifei', 'gugu', 'li_gonggong', 'doctor', 'cuier'] as const;
 export type NpcId = typeof npcIds[number];
+export interface LateLife {
+  title: 'service' | 'consort' | 'dowager_consort' | 'empress_dowager' | 'empress_regnant';
+  restriction: 'none' | 'cold_palace' | 'detained';
+  regency: 'none' | 'active' | 'returned' | 'overreach';
+  usurpation: 'none' | 'seeking' | 'clan' | 'military' | 'mandate' | 'crowned' | 'withdrawn' | 'failed';
+  nomineeChildId: string | null;
+  regencyMandate: boolean;
+  approvedExit: 'none' | 'retire' | 'monastic';
+}
+export interface Succession { changedAge: number; heir: { childId: string | null; name: string; bornAge: number; alive: boolean; relation: number } }
+export interface Ending { kind: string; title: string; age: number; cause?: string; beneficiary?: string }
 export interface Child {
   id: string;
   bornAge: number;
@@ -15,6 +26,10 @@ export interface Child {
   kinship: 'birth' | 'entrusted';
   royal: boolean;
   guardian: 'player' | NpcId | 'outside';
+  name: string;
+  registered: boolean;
+  adoptedByPlayer: boolean;
+  relation: number;
 }
 export interface Pregnancy { id: string; openedTurn: number; risk: 'ordinary' | 'high' }
 export interface Condition {
@@ -36,9 +51,19 @@ export interface Condition {
   favorState?: 'never' | 'grace' | 'waning';
   child?: 'anyAlive' | 'birthAlive' | 'royalAlive' | 'entrustedAlive';
   talents?: number[];
+  lateTitles?: LateLife['title'][];
+  restrictions?: LateLife['restriction'][];
+  regencies?: LateLife['regency'][];
+  usurpations?: LateLife['usurpation'][];
+  heir?: 'minor' | 'adult' | 'alive' | 'playerChild';
+  mandate?: boolean;
+  contextKind?: ('succession' | 'majority' | 'withdrawal')[];
+  contextChild?: { royal?: boolean; alive?: boolean; registered?: boolean; adoptedByPlayer?: boolean };
+  contextRecipient?: boolean;
   maxRumors?: number;
   seenAny?: number[];
   any?: Condition[];
+  all?: Condition[];
 }
 export interface Outcome {
   effect: Partial<Record<Key, number>>;
@@ -51,13 +76,15 @@ export interface Outcome {
     route?: Route;
     promotionQualified?: boolean;
     pregnancy?: { risk: Pregnancy['risk'] } | null;
-    addChild?: { ageYears: number; kinship: Child['kinship']; royal: boolean; guardian: Child['guardian'] };
-    child?: { id: string; alive?: boolean; guardian?: Child['guardian'] };
+    addChild?: { ageYears: number; kinship: Child['kinship']; royal: boolean; guardian: Child['guardian']; name?: string; registered?: boolean; adoptedByPlayer?: boolean };
+    child?: { id: string; alive?: boolean; guardian?: Child['guardian']; registered?: boolean; relationDelta?: number };
     npcs?: { id: NpcId; alive?: boolean; relationDelta?: number }[];
+    lateLife?: Partial<LateLife>;
+    lateAction?: 'change_dynasty' | 'nominate' | 'adopt_nominate' | 'withdraw' | 'stop_usurpation' | 'retire' | 'monastic' | 'promise';
   };
   harmedBy?: NpcId;
   enqueue?: number[];
-  end?: { kind: 'leave_palace' | 'death'; cause?: string; condition?: Condition };
+  end?: { kind: 'leave_palace' | 'death' | 'ending'; cause?: string; condition?: Condition };
 }
 export interface Choice {
   id?: string;
@@ -139,7 +166,10 @@ export interface PendingOutcome {
   priorFlags: string[];
 }
 export interface GameState {
-  version: 2;
+  version: 3;
+  lateLife: LateLife | null;
+  succession: Succession | null;
+  ending: Ending | null;
   act: 1 | 2 | 3;
   age: number;
   turn: number;
@@ -155,7 +185,7 @@ export interface GameState {
   talentUses: { favorHalvings: number; grudges: NpcId[] };
   eventQueue: { eventId: number; queuedTurn: number; contextId?: string }[];
   currentContextId: string | null;
-  annual: { salaryPaid: boolean; interacted: boolean; mainResolved: boolean; rankChanged: boolean; followups: number };
+  annual: { salaryPeriodsPaid: number; interacted: boolean; mainResolved: boolean; rankChanged: boolean; followups: number };
   endReason: string | null;
   name: string;
   originId: string;

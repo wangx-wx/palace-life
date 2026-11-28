@@ -1,9 +1,9 @@
 {
-  "status": "calibration-candidate",
+  "status": "calibrated-candidate",
   "endAge": 45,
   "reputationScale": 1,
   "reputationDecay": 0,
-  "favorDecay": 3,
+  "favorDecay": 1,
   "favorGraceYears": 2,
   "demoteYears": 3,
   "demoteRatio": 0.6,

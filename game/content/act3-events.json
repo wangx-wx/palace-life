@@ -1,0 +1,3478 @@
+[
+  {
+    "id": 3001,
+    "act": 3,
+    "title": "钥匙已经换了一串",
+    "text": "值夜的人来问这两年的安排。熟悉的钥匙已经交给新人，你能接下多少事，也得重新说清。",
+    "module": "care",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "safe",
+        "text": "按现有安排生活",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你保留能承担的那份，没有替后来的人决定一切。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你保留能承担的那份，没有替后来的人决定一切。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你保留能承担的那份，没有替后来的人决定一切。"
+        }
+      },
+      {
+        "id": "work",
+        "text": "补上能力允许的一份差事",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [
+          "duty",
+          "standing"
+        ],
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "这一份确实办完，接手的人记下了你的帮助。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "事情办了，身子却有些吃不消。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你没能撑完，交还了自己接下的部分。"
+        }
+      },
+      {
+        "id": "pay",
+        "text": "花八两减轻劳累",
+        "check": null,
+        "cost": {
+          "SIL": 8
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {
+            "REP": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "有人接过劳累的部分，费用从自己的银钱中支付。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "有人接过劳累的部分，费用从自己的银钱中支付。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "有人接过劳累的部分，费用从自己的银钱中支付。"
+        }
+      }
+    ],
+    "tags": [
+      "duty",
+      "standing"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "lateTitles": [
+            "service"
+          ],
+          "restrictions": [
+            "none"
+          ]
+        },
+        "text": "新掌事来问这两年的排班。你还是宫女，接的是自己能承担的差事；曾交出的钥匙不因此重新回到手中。"
+      },
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3002,
+    "act": 3,
+    "title": "炭火只够照顾一处",
+    "text": "这一季炭火缺了一份。你可以保住自己的温暖，也可以为眼前确有需要的人匀出一点。",
+    "module": "care",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "safe",
+        "text": "保留自己的份额",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的那份留住。没有人因此欠你恩情。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的那份留住。没有人因此欠你恩情。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把自己的那份留住。没有人因此欠你恩情。"
+        }
+      },
+      {
+        "id": "give",
+        "text": "花三两补给缺炭的人",
+        "check": null,
+        "cost": {
+          "SIL": 3
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "late_helped_fuel"
+          ],
+          "rumor": false,
+          "text": "炭火送到当值者手里，帮助与这笔开支都有真实去处。"
+        },
+        "partial": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "late_helped_fuel"
+          ],
+          "rumor": false,
+          "text": "炭火送到当值者手里，帮助与这笔开支都有真实去处。"
+        },
+        "failure": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [
+            "late_helped_fuel"
+          ],
+          "rumor": false,
+          "text": "炭火送到当值者手里，帮助与这笔开支都有真实去处。"
+        }
+      },
+      {
+        "id": "share",
+        "text": "匀出一份，自己少用一些",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {
+            "VIT": -1,
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "对方得到了炭火，你承担了这次取舍。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1,
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "对方得到了炭火，你承担了这次取舍。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": -1,
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "对方得到了炭火，你承担了这次取舍。"
+        }
+      }
+    ],
+    "tags": [
+      "care",
+      "social"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3003,
+    "act": 3,
+    "title": "两年的账该合上了",
+    "text": "面前只是自己能接触的用度账。几行数目对不上，曾经留下的材料也还需要决定去处。",
+    "module": "care",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "safe",
+        "text": "照实登记差额",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "差额留在纸上，你没有把小错擅自定成谁的罪。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "差额留在纸上，你没有把小错擅自定成谁的罪。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "差额留在纸上，你没有把小错擅自定成谁的罪。"
+        }
+      },
+      {
+        "id": "verify",
+        "text": "把可核的支出重新对一遍",
+        "check": {
+          "attr": "TAL",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [
+          "literacy",
+          "investigation"
+        ],
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "差额有了出处，你把核对记录交给经办人。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "只核清一部分，其余照实记下。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你没找到去向，仍保留不确定的记录。"
+        }
+      },
+      {
+        "id": "pay",
+        "text": "花五两补齐差额",
+        "check": null,
+        "cost": {
+          "SIL": 5
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_filled_accounts"
+          ],
+          "rumor": false,
+          "text": "你补的是自己的账，不因此取得审军费的权力。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_filled_accounts"
+          ],
+          "rumor": false,
+          "text": "你补的是自己的账，不因此取得审军费的权力。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_filled_accounts"
+          ],
+          "rumor": false,
+          "text": "你补的是自己的账，不因此取得审军费的权力。"
+        }
+      }
+    ],
+    "tags": [
+      "literacy",
+      "investigation"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "min": {
+            "GUI": 7
+          }
+        },
+        "text": "你看出了小账上几处互相掩护的写法，但它仍只是自己能接触的用度。核对、补缺或照实留下记录，都不能变成审军费的权力。"
+      },
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3004,
+    "act": 3,
+    "title": "这句话还要不要传下去",
+    "text": "口信经过几个人，意思已经变了。是否核实、是否转交，仍会留下你的责任。",
+    "module": "care",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "safe",
+        "text": "不再转这句话",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "口信止在你这里，没有凭空变成新的秘密。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "口信止在你这里，没有凭空变成新的秘密。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "口信止在你这里，没有凭空变成新的秘密。"
+        }
+      },
+      {
+        "id": "verify",
+        "text": "通过允许的渠道核实",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [
+          "speech",
+          "social"
+        ],
+        "success": {
+          "effect": {
+            "REP": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你查清了这次口信的来路，只转交可确认的部分。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "答复仍有缺口，你说明自己尚未核实。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "核实没有结果，误会反而多了一层。"
+        }
+      },
+      {
+        "id": "forward",
+        "text": "原样转交，并说明不知真假",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有添话，也没有把未核实的东西称作证据。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有添话，也没有把未核实的东西称作证据。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你没有添话，也没有把未核实的东西称作证据。"
+        }
+      }
+    ],
+    "tags": [
+      "speech",
+      "social"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3005,
+    "act": 3,
+    "title": "留在匣里的这一点东西",
+    "text": "你整理真正留下的钱物和旧纸。没有传家物的人，也有自己写下的几页，不必借别人一生的物件来回忆。",
+    "module": "care",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "safe",
+        "text": "暂且自己保管",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "钱物与材料仍在自己的匣里。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "钱物与材料仍在自己的匣里。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "钱物与材料仍在自己的匣里。"
+        }
+      },
+      {
+        "id": "give",
+        "text": "把实际可交的材料交给接手人",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_gave_records"
+          ],
+          "rumor": false,
+          "text": "你交的是自己确有的记录，后来的人可以据此办理。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_gave_records"
+          ],
+          "rumor": false,
+          "text": "你交的是自己确有的记录，后来的人可以据此办理。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_gave_records"
+          ],
+          "rumor": false,
+          "text": "你交的是自己确有的记录，后来的人可以据此办理。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        }
+      },
+      {
+        "id": "pay",
+        "text": "花五两妥善收存",
+        "check": null,
+        "cost": {
+          "SIL": 5
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_stored_records"
+          ],
+          "rumor": false,
+          "text": "材料收好，保管费用也已付清。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_stored_records"
+          ],
+          "rumor": false,
+          "text": "材料收好，保管费用也已付清。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_stored_records"
+          ],
+          "rumor": false,
+          "text": "材料收好，保管费用也已付清。"
+        }
+      }
+    ],
+    "tags": [
+      "care",
+      "literacy"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3006,
+    "act": 3,
+    "title": "又有人来问脉",
+    "text": "来诊的人先问这些年的病与照护。旧太医若已离世，这一位只是接任医者，不能替过去的人说出未曾留下的秘密。",
+    "module": "care",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 0,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "basic",
+        "text": "接受基本照护",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你接受了现有照料，身子缓过一些；基本照护不是包治百病。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你接受了现有照料，身子缓过一些；基本照护不是包治百病。"
+        },
+        "failure": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你接受了现有照料，身子缓过一些；基本照护不是包治百病。"
+        }
+      },
+      {
+        "id": "extra",
+        "text": "花二十两增加照护",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 4
+        },
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [
+          "care"
+        ],
+        "success": {
+          "effect": {
+            "VIT": 2
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "诊治与休养一并安排，体力恢复了一些。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": 1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "治疗起了部分作用，仍需继续照看。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "critical_illness"
+          ],
+          "rumor": false,
+          "text": "诊治未能解除这次重症，需要认真面对后续风险。"
+        }
+      },
+      {
+        "id": "defer",
+        "text": "暂缓治疗（已有重症时可能致命）",
+        "check": {
+          "attr": "VIT",
+          "difficulty": 5
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [
+          "care"
+        ],
+        "success": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你暂缓诊治，付出了身体上的代价。"
+        },
+        "partial": {
+          "effect": {
+            "VIT": -1
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "你撑过这一段，但没有把病当作已经治好。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "critical_illness"
+          ],
+          "rumor": false,
+          "text": "已有的重症再次发作。若此前确有重症且体质低迷，这次拖延可能终结人生。",
+          "end": {
+            "kind": "death",
+            "cause": "病逝",
+            "condition": {
+              "requireFlags": [
+                "critical_illness"
+              ],
+              "max": {
+                "VIT": 2
+              }
+            }
+          }
+        }
+      }
+    ],
+    "tags": [
+      "care"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ],
+    "cooldown": 2
+  },
+  {
+    "id": 3007,
+    "act": 3,
+    "title": "四十五岁，名册又换了人",
+    "text": "第二幕交出的账与差事已经交出。如今来问的是新的安排：接多少责任，留多少空间，让后来的人自己做事。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 1000,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 47
+    },
+    "choices": [
+      {
+        "id": "accept",
+        "text": "接受能力允许的新安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_duty_accepted"
+          ],
+          "rumor": false,
+          "text": "你说明了能做的部分，新的差事记进册里。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_duty_accepted"
+          ],
+          "rumor": false,
+          "text": "你说明了能做的部分，新的差事记进册里。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_duty_accepted"
+          ],
+          "rumor": false,
+          "text": "你说明了能做的部分，新的差事记进册里。"
+        }
+      },
+      {
+        "id": "limit",
+        "text": "只保留自己能承担的部分",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_duty_limited"
+          ],
+          "rumor": false,
+          "text": "你没有把曾交出的钥匙重新攥回手里。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_duty_limited"
+          ],
+          "rumor": false,
+          "text": "你没有把曾交出的钥匙重新攥回手里。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_duty_limited"
+          ],
+          "rumor": false,
+          "text": "你没有把曾交出的钥匙重新攥回手里。"
+        }
+      },
+      {
+        "id": "request",
+        "text": "请求退养，等待正式安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_retirement_requested"
+          ],
+          "rumor": false,
+          "text": "请求记下，审批尚未完成；你仍按眼前身份生活。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_retirement_requested"
+          ],
+          "rumor": false,
+          "text": "请求记下，审批尚未完成；你仍按眼前身份生活。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_retirement_requested"
+          ],
+          "rumor": false,
+          "text": "请求记下，审批尚未完成；你仍按眼前身份生活。"
+        }
+      }
+    ],
+    "tags": [
+      "duty",
+      "power"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "ranks": [
+            "皇后"
+          ],
+          "npcAlive": [
+            "queen"
+          ]
+        },
+        "text": "你是册上的中宫，前任皇后仍活着，已经退居。新安排不能把她写成突然死亡，也不能让两人同时作为现朝中宫发号施令。"
+      },
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3008,
+    "act": 3,
+    "title": "钟声换了一位主人",
+    "text": "这两年间钟声响起，先帝的朝代在这里交接。继承人按实际册立与存亡核定，无子的人也要面对新的安排。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 1000,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 49,
+      "maxAge": 51,
+      "npcAlive": [
+        "emperor"
+      ]
+    },
+    "choices": [
+      {
+        "id": "accept",
+        "text": "按诏令完成交接",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "继位与奉养照册办理，旧宠不能自动转给新君。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "继位与奉养照册办理，旧宠不能自动转给新君。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "继位与奉养照册办理，旧宠不能自动转给新君。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        }
+      },
+      {
+        "id": "records",
+        "text": "递交真实册立与监护材料",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你交出的材料能核对继承人与自己的关系；它不等于无条件的摄政权。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你交出的材料能核对继承人与自己的关系；它不等于无条件的摄政权。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你交出的材料能核对继承人与自己的关系；它不等于无条件的摄政权。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        }
+      },
+      {
+        "id": "protect",
+        "text": "先说明实际旧人的处境",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把能说明的事留下，换朝仍然完成，不凭空保住所有人。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把能说明的事留下，换朝仍然完成，不凭空保住所有人。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你把能说明的事留下，换朝仍然完成，不凭空保住所有人。",
+          "changes": {
+            "lateAction": "change_dynasty"
+          },
+          "enqueue": [
+            3009
+          ]
+        }
+      }
+    ],
+    "tags": [
+      "power"
+    ]
+  },
+  {
+    "id": 3009,
+    "act": 3,
+    "title": "这份权柄要交到谁手里",
+    "text": "{HEIR_NAME}的名分已经确认。你得到什么礼遇、有没有授权、授权何时交回，是三件不同的事。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 100,
+    "timing": "followup",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "accept",
+        "text": "接受新朝安排，不受辅政授权",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextKind": [
+            "succession"
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你接受对应身份的安排，没有替自己添一份并不存在的权柄。",
+          "changes": {
+            "lateLife": {
+              "regency": "none",
+              "usurpation": "withdrawn"
+            }
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你接受对应身份的安排，没有替自己添一份并不存在的权柄。",
+          "changes": {
+            "lateLife": {
+              "regency": "none",
+              "usurpation": "withdrawn"
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你接受对应身份的安排，没有替自己添一份并不存在的权柄。",
+          "changes": {
+            "lateLife": {
+              "regency": "none",
+              "usurpation": "withdrawn"
+            }
+          }
+        }
+      },
+      {
+        "id": "curtain",
+        "text": "按授权依法垂帘",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextKind": [
+            "succession"
+          ],
+          "lateTitles": [
+            "empress_dowager"
+          ],
+          "heir": "minor",
+          "mandate": true
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你接受有期限的辅政授权，新君成年时须交还。",
+          "changes": {
+            "lateLife": {
+              "regency": "active",
+              "usurpation": "none"
+            }
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你接受有期限的辅政授权，新君成年时须交还。",
+          "changes": {
+            "lateLife": {
+              "regency": "active",
+              "usurpation": "none"
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你接受有期限的辅政授权，新君成年时须交还。",
+          "changes": {
+            "lateLife": {
+              "regency": "active",
+              "usurpation": "none"
+            }
+          }
+        }
+      },
+      {
+        "id": "usurp",
+        "text": "接受辅政，谋求独揽（野史方向）",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": true,
+        "condition": {
+          "contextKind": [
+            "succession"
+          ],
+          "lateTitles": [
+            "empress_dowager"
+          ],
+          "heir": "minor",
+          "mandate": true,
+          "any": [
+            {
+              "requireFlags": [
+                "rumor_3"
+              ]
+            },
+            {
+              "talents": [
+                25
+              ]
+            }
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "授权仍有期限。你明确想走更远的路，尚未因此取得宗室或军权。",
+          "changes": {
+            "lateLife": {
+              "regency": "active",
+              "usurpation": "seeking"
+            }
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "授权仍有期限。你明确想走更远的路，尚未因此取得宗室或军权。",
+          "changes": {
+            "lateLife": {
+              "regency": "active",
+              "usurpation": "seeking"
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "授权仍有期限。你明确想走更远的路，尚未因此取得宗室或军权。",
+          "changes": {
+            "lateLife": {
+              "regency": "active",
+              "usurpation": "seeking"
+            }
+          }
+        }
+      },
+      {
+        "id": "return",
+        "text": "依约交还权柄",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextKind": [
+            "majority"
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "成年之后，你交还权柄。已实施的事仍须由自己承担。",
+          "changes": {
+            "lateAction": "withdraw"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "成年之后，你交还权柄。已实施的事仍须由自己承担。",
+          "changes": {
+            "lateAction": "withdraw"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "成年之后，你交还权柄。已实施的事仍须由自己承担。",
+          "changes": {
+            "lateAction": "withdraw"
+          }
+        }
+      },
+      {
+        "id": "keep",
+        "text": "继续独揽，承担违背期限的责任",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextKind": [
+            "majority"
+          ],
+          "lateTitles": [
+            "empress_dowager"
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_overreach"
+          ],
+          "rumor": false,
+          "text": "你没有交还权柄，从此不能把这份控制称作合法的幼帝摄政。",
+          "changes": {
+            "lateLife": {
+              "regency": "overreach"
+            }
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_overreach"
+          ],
+          "rumor": false,
+          "text": "你没有交还权柄，从此不能把这份控制称作合法的幼帝摄政。",
+          "changes": {
+            "lateLife": {
+              "regency": "overreach"
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_overreach"
+          ],
+          "rumor": false,
+          "text": "你没有交还权柄，从此不能把这份控制称作合法的幼帝摄政。",
+          "changes": {
+            "lateLife": {
+              "regency": "overreach"
+            }
+          }
+        }
+      },
+      {
+        "id": "review",
+        "text": "接受撤回后的实际处置",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextKind": [
+            "withdrawal"
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "撤回停止了后续夺权。已有清洗或强夺者仍被限制，未实施者可回到常规生活。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "撤回停止了后续夺权。已有清洗或强夺者仍被限制，未实施者可回到常规生活。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "撤回停止了后续夺权。已有清洗或强夺者仍被限制，未实施者可回到常规生活。"
+        }
+      }
+    ],
+    "tags": [
+      "power"
+    ]
+  },
+  {
+    "id": 3010,
+    "act": 3,
+    "title": "宫门外还认不认这封信",
+    "text": "真正有过往来的人，才谈得上回信。若外头已无人接应，你可以为自己建立安排，但不能凭空写成家人守在门外。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 60,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 53,
+      "maxAge": 63
+    },
+    "choices": [
+      {
+        "id": "reply",
+        "text": "只写明自己的打算",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_replied"
+          ],
+          "rumor": false,
+          "text": "你把自己的处境写清，是否有回应仍取决于真实往来。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_replied"
+          ],
+          "rumor": false,
+          "text": "你把自己的处境写清，是否有回应仍取决于真实往来。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_replied"
+          ],
+          "rumor": false,
+          "text": "你把自己的处境写清，是否有回应仍取决于真实往来。"
+        }
+      },
+      {
+        "id": "send",
+        "text": "寄二十两到明确的接应渠道",
+        "check": null,
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "requireFlags": [
+            "did_late_reply"
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_outside_support"
+          ],
+          "rumor": false,
+          "text": "钱交给已有的受托渠道，接应安排有了实际开支。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_outside_support"
+          ],
+          "rumor": false,
+          "text": "钱交给已有的受托渠道，接应安排有了实际开支。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_outside_support"
+          ],
+          "rumor": false,
+          "text": "钱交给已有的受托渠道，接应安排有了实际开支。"
+        }
+      },
+      {
+        "id": "self",
+        "text": "不再向外托付",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_kept_own_way"
+          ],
+          "rumor": false,
+          "text": "你把自己的余钱与去处留在手里。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_kept_own_way"
+          ],
+          "rumor": false,
+          "text": "你把自己的余钱与去处留在手里。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_kept_own_way"
+          ],
+          "rumor": false,
+          "text": "你把自己的余钱与去处留在手里。"
+        }
+      }
+    ],
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": 3011,
+    "act": 3,
+    "title": "旧纸上的名字还在",
+    "text": "换朝重核旧籍与未结材料。已经审结的药案仍按审结处理，家族旧籍要核自己的条目，不能用一纸旧结论免除未来的责任。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 90,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 51,
+      "maxAge": 65
+    },
+    "choices": [
+      {
+        "id": "acknowledge",
+        "text": "说明已有结论与自己承担的部分",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "你确认实际旧事的结论，没有再替不存在的罪名受罚。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "你确认实际旧事的结论，没有再替不存在的罪名受罚。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "你确认实际旧事的结论，没有再替不存在的罪名受罚。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        }
+      },
+      {
+        "id": "verify",
+        "text": "核对本次出示的旧籍条目与证词",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "origins": [
+            "3"
+          ],
+          "excludeFlags": [
+            "origin_cleared"
+          ]
+        },
+        "tags": [
+          "investigation"
+        ],
+        "success": {
+          "effect": {
+            "STA": 3
+          },
+          "flags": [
+            "origin_cleared",
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "条目与证词核清，本项限制正式解除。普通药案与家族旧籍没有混为一谈。",
+          "removeFlags": [
+            "case_unresolved"
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "只核清部分材料，尚不能写成正式解除。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -3
+          },
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "材料不能支持解除，原限制仍在。"
+        }
+      },
+      {
+        "id": "records",
+        "text": "交出自己的真实剩余记录",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "记录交给经办人，已经交出的纸不能继续当作自己的把柄。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "记录交给经办人，已经交出的纸不能继续当作自己的把柄。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "记录交给经办人，已经交出的纸不能继续当作自己的把柄。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        }
+      },
+      {
+        "id": "defend",
+        "text": "为仍未结的调药责任辩解（失败可能入冷宫）",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "requireFlags": [
+            "case_unresolved",
+            "scheme_joined"
+          ],
+          "excludeFlags": [
+            "case_closed",
+            "late_case_closed"
+          ],
+          "routes": [
+            "consort"
+          ]
+        },
+        "tags": [
+          "investigation",
+          "speech"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "removeFlags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "旧案中的责任与材料核清，本案终于结案；其他独立责任没有被一起抹去。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "你说明了部分事实，却未能解除全部嫌疑，旧案仍有待核对。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "你实际参与、仍未审结的调药责任无法开脱。处分明确将你迁入冷宫，仍活着，行动从此受到限制。",
+          "changes": {
+            "lateLife": {
+              "restriction": "cold_palace",
+              "regency": "returned",
+              "usurpation": "withdrawn"
+            }
+          }
+        }
+      },
+      {
+        "id": "service_defend",
+        "text": "为仍未结的调药责任辩解（失败会受看管）",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "requireFlags": [
+            "case_unresolved",
+            "scheme_joined"
+          ],
+          "excludeFlags": [
+            "case_closed",
+            "late_case_closed"
+          ],
+          "routes": [
+            "service"
+          ]
+        },
+        "tags": [
+          "investigation",
+          "speech"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_review_done"
+          ],
+          "removeFlags": [
+            "case_unresolved"
+          ],
+          "rumor": false,
+          "text": "旧案中的责任与材料核清，本案终于结案；其他独立责任没有被一起抹去。"
+        },
+        "partial": {
+          "effect": {
+            "REP": -5
+          },
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "你说明了部分事实，却未能解除全部嫌疑，旧案仍有待核对。"
+        },
+        "failure": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [
+            "late_review_done"
+          ],
+          "rumor": false,
+          "text": "实际参与、仍未审结的调药责任无法开脱。你被迁到内院严加看管，仍是宫女，行动从此受到限制。",
+          "changes": {
+            "lateLife": {
+              "restriction": "detained",
+              "regency": "returned",
+              "usurpation": "withdrawn"
+            }
+          }
+        }
+      }
+    ],
+    "tags": [
+      "investigation",
+      "literacy"
+    ]
+  },
+  {
+    "id": 3012,
+    "act": 3,
+    "title": "旧人最后的往来",
+    "text": "这一页关乎{TARGET_NAME}。存活且真正相识的旧人可以来，也可以拒绝；若没有这样的关系，就只是你自己整理旧页。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 60,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 51,
+      "maxAge": 65
+    },
+    "choices": [
+      {
+        "id": "limit",
+        "text": "说明只能帮到这里",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_limited_promise"
+          ],
+          "rumor": false,
+          "text": "你没有许下自己办不到的事，过去的承诺也不能假称已经完成。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_limited_promise"
+          ],
+          "rumor": false,
+          "text": "你没有许下自己办不到的事，过去的承诺也不能假称已经完成。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_limited_promise"
+          ],
+          "rumor": false,
+          "text": "你没有许下自己办不到的事，过去的承诺也不能假称已经完成。"
+        }
+      },
+      {
+        "id": "promise",
+        "text": "花二十两落实一份真实照应",
+        "check": null,
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextRecipient": true
+        },
+        "tags": [],
+        "success": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "late_promise_fulfilled"
+          ],
+          "rumor": false,
+          "text": "帮助落在真实对象身上，代价由你承担。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "late_promise_fulfilled"
+          ],
+          "rumor": false,
+          "text": "帮助落在真实对象身上，代价由你承担。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": 3
+          },
+          "flags": [
+            "late_promise_fulfilled"
+          ],
+          "rumor": false,
+          "text": "帮助落在真实对象身上，代价由你承担。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        }
+      },
+      {
+        "id": "records",
+        "text": "交出确有的记录与安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_records_delivered"
+          ],
+          "rumor": false,
+          "text": "你交出实际材料，让接手人据此决定；死去的人没有再次走进屋里。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_records_delivered"
+          ],
+          "rumor": false,
+          "text": "你交出实际材料，让接手人据此决定；死去的人没有再次走进屋里。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_records_delivered"
+          ],
+          "rumor": false,
+          "text": "你交出实际材料，让接手人据此决定；死去的人没有再次走进屋里。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        }
+      }
+    ],
+    "tags": [
+      "social",
+      "care"
+    ]
+  },
+  {
+    "id": 3013,
+    "act": 3,
+    "title": "后来的人要走自己的路",
+    "text": "你可以为一个实际皇嗣核对登记、争取册立，也可以让晚辈自己生活。正式诏令另提出托付一名有来历的七岁皇嗣，高位且已有亲子者也可以接受，普通晚辈不会因此变成皇家。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 100,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 47,
+      "maxAge": 51,
+      "npcAlive": [
+        "emperor"
+      ]
+    },
+    "choices": [
+      {
+        "id": "respect",
+        "text": "尊重现有前程，只说明真实照料关系",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "后来的人不必永远按你的安排生活，照料者也不因此自动成为母后。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "后来的人不必永远按你的安排生活，照料者也不因此自动成为母后。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "后来的人不必永远按你的安排生活，照料者也不因此自动成为母后。"
+        }
+      },
+      {
+        "id": "nominate",
+        "text": "为最年幼的实际皇嗣核籍、争取册立与辅政安排",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {
+          "SIL": 40
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextChild": {
+            "royal": true,
+            "alive": true
+          }
+        },
+        "tags": [
+          "power"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_register_royal_child"
+          ],
+          "rumor": false,
+          "text": "登记材料核明，诏令确认了这一位继承人；辅政是否有效仍按换朝时的年龄与母后关系核定。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "registered": true
+            },
+            "lateAction": "nominate"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "登记材料已核明，但册立与辅政支持没有落实。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "registered": true
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "登记属实，册立请求却未获支持，没有把孩子的血缘改掉。",
+          "changes": {
+            "child": {
+              "id": "$context",
+              "registered": true
+            }
+          }
+        }
+      },
+      {
+        "id": "adopt",
+        "text": "接受正式幼嗣收养并争取册立",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 6
+        },
+        "cost": {
+          "SIL": 60
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "ranks": [
+            "嫔",
+            "妃",
+            "贵妃",
+            "皇贵妃",
+            "皇后"
+          ],
+          "min": {
+            "TAI": 50
+          }
+        },
+        "tags": [
+          "power",
+          "care"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "诏令与原监护材料已交接，你正式收养幼嗣并获得册立支持。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": true,
+              "guardian": "player",
+              "name": "诏令托付的幼嗣",
+              "registered": true,
+              "adoptedByPlayer": true
+            },
+            "lateAction": "adopt_nominate"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "正式收养成立，但册立与辅政请求未落实。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": true,
+              "guardian": "player",
+              "name": "诏令托付的幼嗣",
+              "registered": true,
+              "adoptedByPlayer": true
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "收养诏令有效，进一步册立未获支持；不能把已经承担的照料当作未发生。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": true,
+              "guardian": "player",
+              "name": "诏令托付的幼嗣",
+              "registered": true,
+              "adoptedByPlayer": true
+            }
+          }
+        }
+      },
+      {
+        "id": "care",
+        "text": "只接受有限皇家照料，不认作正式养母",
+        "check": null,
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "ranks": [
+            "嫔",
+            "妃",
+            "贵妃",
+            "皇贵妃",
+            "皇后"
+          ],
+          "min": {
+            "TAI": 50
+          }
+        },
+        "tags": [
+          "care"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你照料的是有来源的皇嗣，诏令没有授你养母名分。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": true,
+              "guardian": "player",
+              "name": "受托照料的皇嗣",
+              "registered": true,
+              "adoptedByPlayer": false
+            }
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你照料的是有来源的皇嗣，诏令没有授你养母名分。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": true,
+              "guardian": "player",
+              "name": "受托照料的皇嗣",
+              "registered": true,
+              "adoptedByPlayer": false
+            }
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你照料的是有来源的皇嗣，诏令没有授你养母名分。",
+          "changes": {
+            "addChild": {
+              "ageYears": 7,
+              "kinship": "entrusted",
+              "royal": true,
+              "guardian": "player",
+              "name": "受托照料的皇嗣",
+              "registered": true,
+              "adoptedByPlayer": false
+            }
+          }
+        }
+      }
+    ],
+    "tags": [
+      "care",
+      "power"
+    ]
+  },
+  {
+    "id": 3014,
+    "act": 3,
+    "title": "这一次是真的交出去",
+    "text": "这一回交的是如今真正掌握的差事与权柄。第二幕的旧钥匙已经交过，不能再交一次抵消后来做过的事。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 60,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 61,
+      "maxAge": 67
+    },
+    "choices": [
+      {
+        "id": "handover",
+        "text": "交出当前能交的差事或材料",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_handover_done"
+          ],
+          "rumor": false,
+          "text": "接手的人拿到真实记录，你保留自己的奉养安排。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_handover_done"
+          ],
+          "rumor": false,
+          "text": "接手的人拿到真实记录，你保留自己的奉养安排。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_handover_done"
+          ],
+          "rumor": false,
+          "text": "接手的人拿到真实记录，你保留自己的奉养安排。"
+        }
+      },
+      {
+        "id": "retire",
+        "text": "接受获准的退养安排，结束这段人生",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "restrictions": [
+            "none"
+          ],
+          "excludeFlags": [
+            "did_clan_purge",
+            "did_seize_troops",
+            "did_overreach",
+            "case_unresolved"
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "退养手续落实，你的日记止在真实获准的这一年。",
+          "changes": {
+            "lateAction": "retire"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "退养手续落实，你的日记止在真实获准的这一年。",
+          "changes": {
+            "lateAction": "retire"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "退养手续落实，你的日记止在真实获准的这一年。",
+          "changes": {
+            "lateAction": "retire"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        }
+      },
+      {
+        "id": "monastic",
+        "text": "接受获准的出家安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "restrictions": [
+            "none"
+          ],
+          "excludeFlags": [
+            "did_clan_purge",
+            "did_seize_troops",
+            "did_overreach",
+            "case_unresolved"
+          ]
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "申请与处置已办妥，往后的生活另有去处。",
+          "changes": {
+            "lateAction": "monastic"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "申请与处置已办妥，往后的生活另有去处。",
+          "changes": {
+            "lateAction": "monastic"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "申请与处置已办妥，往后的生活另有去处。",
+          "changes": {
+            "lateAction": "monastic"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        }
+      },
+      {
+        "id": "support",
+        "text": "接受实际晚辈提出的奉养安排",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextChild": {
+            "alive": true
+          }
+        },
+        "tags": [
+          "care"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [
+            "child_support_fulfilled"
+          ],
+          "rumor": false,
+          "text": "晚辈的照料与接手安排实际落实。你接受了帮助，也让对方承担属于自己的生活。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "child_support_fulfilled"
+          ],
+          "rumor": false,
+          "text": "晚辈的照料与接手安排实际落实。你接受了帮助，也让对方承担属于自己的生活。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "child_support_fulfilled"
+          ],
+          "rumor": false,
+          "text": "晚辈的照料与接手安排实际落实。你接受了帮助，也让对方承担属于自己的生活。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        }
+      }
+    ],
+    "tags": [
+      "duty",
+      "power"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3015,
+    "act": 3,
+    "title": "最后这一页写给谁",
+    "text": "日记到了最后一个两年回合。钱、纸和未兑的承诺仍要有真实去处；没有可信对象时，可以留作自己的奉养。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 1000,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 67,
+      "maxAge": 69
+    },
+    "choices": [
+      {
+        "id": "self",
+        "text": "留作自己奉养",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_legacy_self"
+          ],
+          "rumor": false,
+          "text": "这点钱与自己的旧纸，最后归自己保管。"
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_legacy_self"
+          ],
+          "rumor": false,
+          "text": "这点钱与自己的旧纸，最后归自己保管。"
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_legacy_self"
+          ],
+          "rumor": false,
+          "text": "这点钱与自己的旧纸，最后归自己保管。"
+        }
+      },
+      {
+        "id": "person",
+        "text": "花二十两交办已确认对象的照应",
+        "check": null,
+        "cost": {
+          "SIL": 20
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "contextRecipient": true
+        },
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_legacy_person"
+          ],
+          "rumor": false,
+          "text": "这份钱通过实际渠道交给{TARGET_NAME}的安排。你把照应落实，余下的旧事仍留在自己的日记里。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_legacy_person"
+          ],
+          "rumor": false,
+          "text": "这份钱通过实际渠道交给{TARGET_NAME}的安排。你把照应落实，余下的旧事仍留在自己的日记里。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_legacy_person"
+          ],
+          "rumor": false,
+          "text": "这份钱通过实际渠道交给{TARGET_NAME}的安排。你把照应落实，余下的旧事仍留在自己的日记里。",
+          "changes": {
+            "lateAction": "promise"
+          }
+        }
+      },
+      {
+        "id": "records",
+        "text": "把实际记录交给接手人",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "late_legacy_records"
+          ],
+          "rumor": false,
+          "text": "交接写明了材料去处，未兑的承诺仍按未兑记下。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "late_legacy_records"
+          ],
+          "rumor": false,
+          "text": "交接写明了材料去处，未兑的承诺仍按未兑记下。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "late_legacy_records"
+          ],
+          "rumor": false,
+          "text": "交接写明了材料去处，未兑的承诺仍按未兑记下。",
+          "removeFlags": [
+            "kept_accounts_copy"
+          ]
+        }
+      }
+    ],
+    "tags": [
+      "power",
+      "care"
+    ],
+    "variants": [
+      {
+        "condition": {
+          "restrictions": [
+            "cold_palace",
+            "detained"
+          ]
+        },
+        "text": "门外有人交来这两年的用度。你只能处理眼前的钱物和口信，宫门外的事务已不归你决定。"
+      }
+    ]
+  },
+  {
+    "id": 3016,
+    "act": 3,
+    "title": "宗室要你在这页上落印",
+    "text": "宗人府主事陈序送来一宗宗支粮款案。卷上列着经手人、署名与可核的钱粮去向，签发者只准你核问本案，并未准许株连。你已经见过这样的纸：从前它决定谁能留下，如今你也能在上面落印。有限查清后交回，能守住原授权；借案排除议政旧臣，会留下真正的伤亡与越界责任。银子只能使安排落地，不能把无证据的人写成有罪。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 80,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 51,
+      "maxAge": 61,
+      "lateTitles": [
+        "empress_dowager"
+      ],
+      "regencies": [
+        "active",
+        "overreach"
+      ],
+      "usurpations": [
+        "seeking"
+      ],
+      "mandate": true,
+      "heir": "alive",
+      "all": [
+        {
+          "any": [
+            {
+              "requireFlags": [
+                "rumor_3"
+              ]
+            },
+            {
+              "talents": [
+                25
+              ]
+            }
+          ]
+        },
+        {
+          "any": [
+            {
+              "origins": [
+                "0",
+                "2"
+              ]
+            },
+            {
+              "origins": [
+                "1"
+              ],
+              "requireFlags": [
+                "did_raise_banner"
+              ]
+            },
+            {
+              "origins": [
+                "3"
+              ],
+              "requireFlags": [
+                "origin_cleared"
+              ]
+            }
+          ]
+        }
+      ],
+      "restrictions": [
+        "none"
+      ]
+    },
+    "choices": [
+      {
+        "id": "limit",
+        "text": "有限核案，停止推进夺权",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "court_case_authorized"
+          ],
+          "rumor": false,
+          "text": "你接受本案有限授权后止步，没有把未实施的清洗写成已经发生。",
+          "changes": {
+            "lateAction": "stop_usurpation"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "court_case_authorized"
+          ],
+          "rumor": false,
+          "text": "你接受本案有限授权后止步，没有把未实施的清洗写成已经发生。",
+          "changes": {
+            "lateAction": "stop_usurpation"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "court_case_authorized"
+          ],
+          "rumor": false,
+          "text": "你接受本案有限授权后止步，没有把未实施的清洗写成已经发生。",
+          "changes": {
+            "lateAction": "stop_usurpation"
+          }
+        }
+      },
+      {
+        "id": "purge",
+        "text": "花三百两实施清洗（失败可能幽禁或赐死）",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 8
+        },
+        "cost": {
+          "SIL": 300
+        },
+        "require": {},
+        "hidden": true,
+        "condition": {
+          "min": {
+            "GUI": 9
+          }
+        },
+        "tags": [
+          "scheme",
+          "investigation"
+        ],
+        "success": {
+          "effect": {
+            "STA": 2
+          },
+          "flags": [
+            "court_case_authorized",
+            "did_clan_purge"
+          ],
+          "rumor": false,
+          "text": "宗室控制落到你手里，伤亡与越界责任也留在你的印下。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "clan"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "court_case_authorized",
+            "did_clan_purge"
+          ],
+          "rumor": false,
+          "text": "动手留下了真实伤亡，却未取得控制。反扑使你受到限制，后续夺权已经关闭。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "failed",
+              "restriction": "detained",
+              "regency": "returned"
+            }
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -20
+          },
+          "flags": [
+            "court_case_authorized",
+            "did_clan_purge"
+          ],
+          "rumor": false,
+          "text": "反扑追到你身边。本次明确动手失败，赐死处置已经落定。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "failed",
+              "restriction": "detained",
+              "regency": "returned"
+            }
+          },
+          "end": {
+            "kind": "death",
+            "cause": "宗室反扑赐死"
+          }
+        }
+      },
+      {
+        "id": "stop",
+        "text": "止步现有权位，结束本局",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你结束继续夺权的打算，实际已有的责任仍按处置保留。",
+          "changes": {
+            "lateAction": "stop_usurpation"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你结束继续夺权的打算，实际已有的责任仍按处置保留。",
+          "changes": {
+            "lateAction": "stop_usurpation"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你结束继续夺权的打算，实际已有的责任仍按处置保留。",
+          "changes": {
+            "lateAction": "stop_usurpation"
+          },
+          "end": {
+            "kind": "ending"
+          }
+        }
+      }
+    ],
+    "tags": [
+      "power",
+      "scheme"
+    ]
+  },
+  {
+    "id": 3017,
+    "act": 3,
+    "title": "宫门外的兵不听口谕",
+    "text": "九门当值军官委托副将赵承武来送一封具名回信。对方要的是给饷与调令的明确承诺，答应谈判不等于兵已经归你。宗室案中留下的责任仍在，你可以撤回请求接受审查，也可以承担交换的代价，争取实际控制。来使不会因你位高或有钱就无条件效忠；失败时，宫门外的兵可能先来找你。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 80,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 53,
+      "maxAge": 63,
+      "lateTitles": [
+        "empress_dowager"
+      ],
+      "usurpations": [
+        "clan"
+      ],
+      "regencies": [
+        "active",
+        "overreach"
+      ],
+      "heir": "alive",
+      "restrictions": [
+        "none"
+      ]
+    },
+    "choices": [
+      {
+        "id": "withdraw",
+        "text": "撤回请求，接受已发生责任的审查",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你撤回请求，后续夺权关闭。已经实施的宗室清洗不会因此消失。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你撤回请求，后续夺权关闭。已经实施的宗室清洗不会因此消失。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你撤回请求，后续夺权关闭。已经实施的宗室清洗不会因此消失。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        }
+      },
+      {
+        "id": "control",
+        "text": "花一百五十两争取军权（失败可能兵变致死）",
+        "check": {
+          "attr": "STA",
+          "difficulty": 7
+        },
+        "cost": {
+          "SIL": 150
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {
+          "min": {
+            "STA": 7
+          }
+        },
+        "tags": [
+          "power"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [
+            "military_contact_established",
+            "did_seize_troops"
+          ],
+          "rumor": false,
+          "text": "联络与条件落成，军方控制确实取得，代价也写进记录。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "military"
+            }
+          }
+        },
+        "partial": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [
+            "military_contact_established"
+          ],
+          "rumor": false,
+          "text": "联络建立，但军权未到手。你保住生命，仍受追责，隐藏线停止。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "failed",
+              "restriction": "detained",
+              "regency": "returned"
+            }
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -20
+          },
+          "flags": [
+            "military_contact_established"
+          ],
+          "rumor": false,
+          "text": "谈判失败引发兵变，你没能从这次反扑中脱身。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "failed",
+              "restriction": "detained",
+              "regency": "returned"
+            }
+          },
+          "end": {
+            "kind": "death",
+            "cause": "兵变身亡"
+          }
+        }
+      }
+    ],
+    "tags": [
+      "power"
+    ]
+  },
+  {
+    "id": 3018,
+    "act": 3,
+    "title": "劝进的折子不能无限等下去",
+    "text": "参与劝进的官员交来署名折子，要你公布调令、宗室处置与将来的承诺。纸上的名字各有利益，不能拿一条祥瑞传闻代替他们。{HEIR_NAME}是否已经成年、你是否交还过授权，仍决定眼前控制的性质。你可以接受真实支持并承担改元的后果，也可以撤回，接受已经做过之事的处置。折子只送这一回，失败不能无限重试。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": true,
+    "priority": 80,
+    "timing": "main",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 55,
+      "maxAge": 65,
+      "lateTitles": [
+        "empress_dowager"
+      ],
+      "usurpations": [
+        "military"
+      ],
+      "regencies": [
+        "active",
+        "overreach"
+      ],
+      "heir": "alive",
+      "restrictions": [
+        "none"
+      ]
+    },
+    "choices": [
+      {
+        "id": "withdraw",
+        "text": "撤回劝进，接受实际处置",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "劝进撤回，已有控制与责任交由新朝处置。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "劝进撤回，已有控制与责任交由新朝处置。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "劝进撤回，已有控制与责任交由新朝处置。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        }
+      },
+      {
+        "id": "mandate",
+        "text": "花八十两公布具体支持材料",
+        "check": {
+          "attr": "GUI",
+          "difficulty": 8
+        },
+        "cost": {
+          "SIL": 80
+        },
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [
+          "power",
+          "speech"
+        ],
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_mandate"
+          ],
+          "rumor": false,
+          "text": "诏令与支持材料落实，下一页才是是否真正接受改元废立。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "mandate"
+            }
+          },
+          "enqueue": [
+            3019
+          ]
+        },
+        "partial": {
+          "effect": {
+            "REP": -10
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "支持没有形成足以登基的依据。你保住生命，仍受限制，不能再试一次。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "failed",
+              "restriction": "detained",
+              "regency": "returned"
+            }
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "failure": {
+          "effect": {
+            "REP": -15
+          },
+          "flags": [],
+          "rumor": false,
+          "text": "支持崩散，清算以明确赐死收场。",
+          "changes": {
+            "lateLife": {
+              "usurpation": "failed",
+              "restriction": "detained",
+              "regency": "returned"
+            }
+          },
+          "end": {
+            "kind": "death",
+            "cause": "劝进清算赐死"
+          }
+        }
+      }
+    ],
+    "tags": [
+      "power"
+    ]
+  },
+  {
+    "id": 3019,
+    "act": 3,
+    "title": "你要让谁从此退下去",
+    "text": "最后一页摊开在{HEIR_NAME}面前。宗室、军权与劝进已经实际发生，但废立还需要你亲自决定。退下去的是这个真实的新君，也是你曾经照料、保护或争取册立的人；亲近不等于对方愿意让出天下。你可以接受改元，也可以止步并承担已有责任。这条线作为野史收束，不把它写成真实清代史事，也不替后来几十年的命运作保证。",
+    "module": "power",
+    "grade": 3,
+    "weight": 5,
+    "once": false,
+    "priority": 100,
+    "timing": "followup",
+    "condition": {
+      "act": [
+        3
+      ],
+      "minAge": 45,
+      "maxAge": 69,
+      "usurpations": [
+        "mandate"
+      ],
+      "heir": "alive",
+      "requireFlags": [
+        "did_clan_purge",
+        "did_seize_troops",
+        "did_mandate"
+      ],
+      "lateTitles": [
+        "empress_dowager"
+      ],
+      "restrictions": [
+        "none"
+      ]
+    },
+    "choices": [
+      {
+        "id": "crown",
+        "text": "接受改元登基，结束本局",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [
+            "did_crown"
+          ],
+          "rumor": false,
+          "text": "{HEIR_NAME}退居，你接受女帝的名分。实际伤亡、署名与支持者的承诺都留在旧页里。这一次你握住了天下；往后能否善终，日记没有替你虚构。",
+          "changes": {
+            "lateLife": {
+              "title": "empress_regnant",
+              "usurpation": "crowned"
+            }
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "partial": {
+          "effect": {},
+          "flags": [
+            "did_crown"
+          ],
+          "rumor": false,
+          "text": "{HEIR_NAME}退居，你接受女帝的名分。实际伤亡、署名与支持者的承诺都留在旧页里。这一次你握住了天下；往后能否善终，日记没有替你虚构。",
+          "changes": {
+            "lateLife": {
+              "title": "empress_regnant",
+              "usurpation": "crowned"
+            }
+          },
+          "end": {
+            "kind": "ending"
+          }
+        },
+        "failure": {
+          "effect": {},
+          "flags": [
+            "did_crown"
+          ],
+          "rumor": false,
+          "text": "{HEIR_NAME}退居，你接受女帝的名分。实际伤亡、署名与支持者的承诺都留在旧页里。这一次你握住了天下；往后能否善终，日记没有替你虚构。",
+          "changes": {
+            "lateLife": {
+              "title": "empress_regnant",
+              "usurpation": "crowned"
+            }
+          },
+          "end": {
+            "kind": "ending"
+          }
+        }
+      },
+      {
+        "id": "withdraw",
+        "text": "撤回劝进，接受既有责任",
+        "check": null,
+        "cost": {},
+        "require": {},
+        "hidden": false,
+        "condition": {},
+        "tags": [],
+        "success": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你撤回最后一步，已经实施的事仍须处置。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "partial": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你撤回最后一步，已经实施的事仍须处置。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        },
+        "failure": {
+          "effect": {},
+          "flags": [],
+          "rumor": false,
+          "text": "你撤回最后一步，已经实施的事仍须处置。",
+          "changes": {
+            "lateAction": "withdraw"
+          },
+          "enqueue": [
+            3009
+          ]
+        }
+      }
+    ],
+    "tags": [
+      "power"
+    ]
+  }
+]

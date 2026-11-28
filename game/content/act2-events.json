@@ -733,7 +733,7 @@
     "module": "care",
     "act": 2,
     "grade": 0,
-    "weight": 5,
+    "weight": 8,
     "once": false,
     "condition": {},
     "tags": [
@@ -749,27 +749,27 @@
         "hidden": false,
         "success": {
           "effect": {
-            "VIT": 1
+            "VIT": 3
           },
           "flags": [],
           "rumor": false,
-          "text": "你让这一年慢下来。没有添出新功劳，旧日的劳累却缓过来一些。"
+          "text": "你减下当值，按时休息。这一年身子养回一些，旁人的差事也不再硬撑着接。"
         },
         "partial": {
           "effect": {
-            "VIT": 1
+            "VIT": 3
           },
           "flags": [],
           "rumor": false,
-          "text": "你让这一年慢下来。没有添出新功劳，旧日的劳累却缓过来一些。"
+          "text": "你减下当值，按时休息。这一年身子养回一些，旁人的差事也不再硬撑着接。"
         },
         "failure": {
           "effect": {
-            "VIT": 1
+            "VIT": 3
           },
           "flags": [],
           "rumor": false,
-          "text": "你让这一年慢下来。没有添出新功劳，旧日的劳累却缓过来一些。"
+          "text": "你减下当值，按时休息。这一年身子养回一些，旁人的差事也不再硬撑着接。"
         },
         "tags": []
       },
@@ -824,33 +824,36 @@
         "hidden": false,
         "success": {
           "effect": {
-            "REP": 2
+            "REP": 2,
+            "VIT": 4
           },
           "flags": [],
           "rumor": false,
-          "text": "你付了诊费，把身子交给医者看。要不要再问一位，还需自己决定。",
+          "text": "诊治与休养一并安排，身子养回了一些。银子已经付过；若再请第二个人诊脉，是另一项选择。",
           "enqueue": [
             2022
           ]
         },
         "partial": {
           "effect": {
-            "REP": 2
+            "REP": 2,
+            "VIT": 4
           },
           "flags": [],
           "rumor": false,
-          "text": "你付了诊费，把身子交给医者看。要不要再问一位，还需自己决定。",
+          "text": "诊治与休养一并安排，身子养回了一些。银子已经付过；若再请第二个人诊脉，是另一项选择。",
           "enqueue": [
             2022
           ]
         },
         "failure": {
           "effect": {
-            "REP": 2
+            "REP": 2,
+            "VIT": 4
           },
           "flags": [],
           "rumor": false,
-          "text": "你付了诊费，把身子交给医者看。要不要再问一位，还需自己决定。",
+          "text": "诊治与休养一并安排，身子养回了一些。银子已经付过；若再请第二个人诊脉，是另一项选择。",
           "enqueue": [
             2022
           ]
@@ -5509,7 +5512,7 @@
     "act": 2,
     "module": "favor",
     "grade": 1,
-    "weight": 8,
+    "weight": 24,
     "once": false,
     "priority": 0,
     "timing": "main",
@@ -5670,7 +5673,7 @@
     "act": 2,
     "module": "care",
     "grade": 1,
-    "weight": 8,
+    "weight": 16,
     "once": false,
     "priority": 0,
     "timing": "main",
@@ -6159,7 +6162,7 @@
         "text": "花二十五两求额外照护",
         "check": {
           "attr": "VIT",
-          "difficulty": 4
+          "difficulty": 3.5
         },
         "cost": {
           "SIL": 25

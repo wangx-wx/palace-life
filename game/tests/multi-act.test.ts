@@ -125,7 +125,7 @@ describe('连续人生', () => {
         expect(parseSave(JSON.stringify(run))).toEqual(run);
         expect(++count).toBeLessThan(100);
       }
-      if (run.phase === 'interlude') { expect(run.age).toBe(45); expect(run.act).toBe(3); reachedThird += 1; }
+      if (run.act === 3) { expect(run.phase).toBe('finished'); expect(run.age).toBeGreaterThanOrEqual(45); expect(run.ending).toBeTruthy(); reachedThird += 1; }
       else expect(run.endReason).toBeTruthy();
     }
     expect(reachedThird).toBeGreaterThan(0);
@@ -164,7 +164,7 @@ describe('连续人生', () => {
     Object.assign(run, { act: 2, age: 30, turn: 29, step: 13, maxSteps: 27, rank: '贵人', route: 'consort', currentEventId: 2001, firstFavorAge: 18 });
     Object.assign(run.values, { FAV: 20, TAI: 10, VIT: 0, REP: -100 });
     const next = advance(choose(run, 0));
-    expect(next.values.FAV).toBe(18.5);
+    expect(next.values.FAV).toBe(19.5);
     expect(next.values.TAI).toBe(9);
     expect(next.death).toBeNull();
   });
@@ -183,7 +183,7 @@ describe('连续人生', () => {
     const birth = eventById.get(2038)!;
     expect(evaluateChoice(birth, birth.choices[0], fertility).difficulty).toBeCloseTo(4.9);
   });
-  it('终止妊娠不产生孩子，44岁交接后45岁只是待续', () => {
+  it('终止妊娠不产生孩子，44岁交接后45岁进入第三幕而非终局', () => {
     const run = createGame('清禾', '2', allocation, [1, 2, 3, 5], 42);
     Object.assign(run, { act: 2, age: 30, turn: 29, step: 13, maxSteps: 27, rank: '贵人', route: 'consort', currentEventId: 2036, lastIntimacyAge: 30 });
     const pregnant = advance(choose(run, 0));
@@ -196,7 +196,8 @@ describe('连续人生', () => {
     expect(handover.currentEventId).toBe(2033);
     expect(handover.age).toBe(44);
     const paused = advance(choose(handover, 0));
-    expect(paused.phase).toBe('interlude');
+    expect(paused.phase).toBe('choice');
+    expect(paused.currentEventId).toBe(3007);
     expect(paused.age).toBe(45);
     expect(paused.endReason).toBeNull();
   });
@@ -250,7 +251,7 @@ describe('连续人生', () => {
     expect(choose(sturdy, 1).values.VIT - choose(plain, 1).values.VIT).toBe(1);
     for (const run of [sturdy, plain]) {
       run.currentEventId = 2023;
-      run.children = [{ id: 'c1', bornAge: 23, alive: true, kinship: 'birth', royal: true, guardian: 'player' }];
+      run.children = [{ id: 'c1', bornAge: 23, alive: true, kinship: 'birth', royal: true, guardian: 'player', name: '皇嗣', registered: false, adoptedByPlayer: false, relation: 0 }];
       run.values.VIT = 6;
     }
     expect(choose(sturdy, 1).values.VIT - choose(plain, 1).values.VIT).toBe(1);

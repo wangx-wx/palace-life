@@ -1,0 +1,6891 @@
+[
+  {
+    "candidate": {
+      "name": "current"
+    },
+    "results": [
+      {
+        "policy": "lineage",
+        "runs": 2000,
+        "entered": [
+          2000,
+          2000,
+          2000
+        ],
+        "deaths": {},
+        "deathAges": {},
+        "exits": {
+          "太后晚年安居": 571,
+          "先帝嫔御晚年": 1304,
+          "女帝（野史）": 97,
+          "独揽未称帝": 28
+        },
+        "ranks": {
+          "常在": 740,
+          "答应": 584,
+          "官女子": 251,
+          "贵人": 363,
+          "嫔": 49,
+          "妃": 13
+        },
+        "answer": 1762,
+        "highRank": 62,
+        "consort": 2000,
+        "pregnant": 916,
+        "liveBirthRuns": 696,
+        "attempts": 1085,
+        "liveBirths": 770,
+        "maternalDeaths": 0,
+        "intimacy": 9257,
+        "eligibleYears": 7715,
+        "draws": 1085,
+        "care": {
+          "extra": [
+            1009,
+            767
+          ],
+          "existing": [
+            76,
+            3
+          ]
+        },
+        "vitality": {
+          "0": [
+            73,
+            0
+          ],
+          "1": [
+            98,
+            0
+          ],
+          "2": [
+            98,
+            0
+          ],
+          "3": [
+            259,
+            244
+          ],
+          "4": [
+            255,
+            233
+          ],
+          "5": [
+            70,
+            61
+          ],
+          "6": [
+            90,
+            90
+          ],
+          "7": [
+            83,
+            83
+          ],
+          "8": [
+            14,
+            14
+          ],
+          "9": [
+            45,
+            45
+          ]
+        },
+        "peakFavor": [
+          42,
+          61,
+          99
+        ],
+        "silver": [
+          918,
+          4316
+        ],
+        "witnesses": {
+          "太后晚年安居": {
+            "seed": 1,
+            "origin": "1",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "常在",
+            "values": {
+              "CHR": 6,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 8,
+              "FATE": 1,
+              "STA": 6,
+              "REP": 46,
+              "SIL": 4275,
+              "FAV": 40,
+              "TAI": 10
+            },
+            "children": [
+              {
+                "id": "child-19-0",
+                "bornAge": 21,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "太后晚年安居"
+          },
+          "太后晚年安居:origin1": {
+            "seed": 1,
+            "origin": "1",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "常在",
+            "values": {
+              "CHR": 6,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 8,
+              "FATE": 1,
+              "STA": 6,
+              "REP": 46,
+              "SIL": 4275,
+              "FAV": 40,
+              "TAI": 10
+            },
+            "children": [
+              {
+                "id": "child-19-0",
+                "bornAge": 21,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "太后晚年安居"
+          },
+          "live_birth": {
+            "seed": 1,
+            "origin": "1",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "常在",
+            "values": {
+              "CHR": 6,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 8,
+              "FATE": 1,
+              "STA": 6,
+              "REP": 46,
+              "SIL": 4275,
+              "FAV": 40,
+              "TAI": 10
+            },
+            "children": [
+              {
+                "id": "child-19-0",
+                "bornAge": 21,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "太后晚年安居"
+          },
+          "先帝嫔御晚年": {
+            "seed": 2,
+            "origin": "2",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1021,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2011,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2023,
+                "choice": 0,
+                "id": "return"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2005,
+                "choice": 2,
+                "id": "pay"
+              },
+              {
+                "event": 2027,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 0,
+                "id": "respect"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3005,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "答应",
+            "values": {
+              "CHR": 6,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 8,
+              "FATE": 1,
+              "STA": 7,
+              "REP": 24,
+              "SIL": 614,
+              "FAV": 14,
+              "TAI": 20
+            },
+            "children": [],
+            "end": "先帝嫔御晚年"
+          },
+          "先帝嫔御晚年:origin2": {
+            "seed": 2,
+            "origin": "2",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1021,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2011,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2023,
+                "choice": 0,
+                "id": "return"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2005,
+                "choice": 2,
+                "id": "pay"
+              },
+              {
+                "event": 2027,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 0,
+                "id": "respect"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3005,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "答应",
+            "values": {
+              "CHR": 6,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 8,
+              "FATE": 1,
+              "STA": 7,
+              "REP": 24,
+              "SIL": 614,
+              "FAV": 14,
+              "TAI": 20
+            },
+            "children": [],
+            "end": "先帝嫔御晚年"
+          },
+          "女帝（野史）": {
+            "seed": 3,
+            "origin": "3",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1005,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 2
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2010,
+                "choice": 1,
+                "id": "show"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2039,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 1,
+                "id": "verify"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3016,
+                "choice": 1,
+                "id": "purge"
+              },
+              {
+                "event": 3017,
+                "choice": 1,
+                "id": "control"
+              },
+              {
+                "event": 3018,
+                "choice": 1,
+                "id": "mandate"
+              },
+              {
+                "event": 3019,
+                "choice": 0,
+                "id": "crown"
+              }
+            ],
+            "age": 57,
+            "rank": "官女子",
+            "values": {
+              "CHR": 7,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 3,
+              "FATE": 2,
+              "STA": 8,
+              "REP": 22,
+              "SIL": 1253,
+              "FAV": 7,
+              "TAI": 15
+            },
+            "children": [
+              {
+                "id": "child-34-0",
+                "bornAge": 36,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "女帝（野史）"
+          },
+          "女帝（野史）:origin3": {
+            "seed": 3,
+            "origin": "3",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1005,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 2
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2010,
+                "choice": 1,
+                "id": "show"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2039,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 1,
+                "id": "verify"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3016,
+                "choice": 1,
+                "id": "purge"
+              },
+              {
+                "event": 3017,
+                "choice": 1,
+                "id": "control"
+              },
+              {
+                "event": 3018,
+                "choice": 1,
+                "id": "mandate"
+              },
+              {
+                "event": 3019,
+                "choice": 0,
+                "id": "crown"
+              }
+            ],
+            "age": 57,
+            "rank": "官女子",
+            "values": {
+              "CHR": 7,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 3,
+              "FATE": 2,
+              "STA": 8,
+              "REP": 22,
+              "SIL": 1253,
+              "FAV": 7,
+              "TAI": 15
+            },
+            "children": [
+              {
+                "id": "child-34-0",
+                "bornAge": 36,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "女帝（野史）"
+          },
+          "young_heir": {
+            "seed": 3,
+            "origin": "3",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1005,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 2
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2010,
+                "choice": 1,
+                "id": "show"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2039,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 1,
+                "id": "verify"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3016,
+                "choice": 1,
+                "id": "purge"
+              },
+              {
+                "event": 3017,
+                "choice": 1,
+                "id": "control"
+              },
+              {
+                "event": 3018,
+                "choice": 1,
+                "id": "mandate"
+              },
+              {
+                "event": 3019,
+                "choice": 0,
+                "id": "crown"
+              }
+            ],
+            "age": 57,
+            "rank": "官女子",
+            "values": {
+              "CHR": 7,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 3,
+              "FATE": 2,
+              "STA": 8,
+              "REP": 22,
+              "SIL": 1253,
+              "FAV": 7,
+              "TAI": 15
+            },
+            "children": [
+              {
+                "id": "child-34-0",
+                "bornAge": 36,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "女帝（野史）"
+          },
+          "先帝嫔御晚年:origin0": {
+            "seed": 4,
+            "origin": "0",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1014,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2023,
+                "choice": 0,
+                "id": "return"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2027,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 0,
+                "id": "respect"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3005,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "官女子",
+            "values": {
+              "CHR": 7,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 4,
+              "FATE": 1,
+              "STA": 9,
+              "REP": 28,
+              "SIL": 818,
+              "FAV": 20,
+              "TAI": 15
+            },
+            "children": [],
+            "end": "先帝嫔御晚年"
+          },
+          "先帝嫔御晚年:origin1": {
+            "seed": 5,
+            "origin": "1",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1006,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1032,
+                "choice": 0
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2010,
+                "choice": 1,
+                "id": "show"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2011,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2023,
+                "choice": 0,
+                "id": "return"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2005,
+                "choice": 2,
+                "id": "pay"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 0,
+                "id": "respect"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "常在",
+            "values": {
+              "CHR": 6,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 8,
+              "FATE": 1,
+              "STA": 6,
+              "REP": 47,
+              "SIL": 927,
+              "FAV": 40,
+              "TAI": 20
+            },
+            "children": [],
+            "end": "先帝嫔御晚年"
+          },
+          "太后晚年安居:origin2": {
+            "seed": 6,
+            "origin": "2",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2011,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2023,
+                "choice": 0,
+                "id": "return"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2005,
+                "choice": 2,
+                "id": "pay"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3005,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "贵人",
+            "values": {
+              "CHR": 6,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 5,
+              "FATE": 1,
+              "STA": 7,
+              "REP": 45,
+              "SIL": 4366,
+              "FAV": 52,
+              "TAI": 20
+            },
+            "children": [
+              {
+                "id": "child-37-0",
+                "bornAge": 39,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "太后晚年安居"
+          },
+          "先帝嫔御晚年:origin3": {
+            "seed": 7,
+            "origin": "3",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1005,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 1070,
+                "choice": 0
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 2009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2011,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2027,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2005,
+                "choice": 2,
+                "id": "pay"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 0,
+                "id": "respect"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 1,
+                "id": "verify"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3005,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "常在",
+            "values": {
+              "CHR": 7,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 5,
+              "FATE": 2,
+              "STA": 6,
+              "REP": 14,
+              "SIL": 798,
+              "FAV": 45,
+              "TAI": 15
+            },
+            "children": [],
+            "end": "先帝嫔御晚年"
+          },
+          "太后晚年安居:origin0": {
+            "seed": 8,
+            "origin": "0",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1014,
+                "choice": 1
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2027,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "嫔",
+            "values": {
+              "CHR": 7,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 0,
+              "FATE": 1,
+              "STA": 9,
+              "REP": 36,
+              "SIL": 5023,
+              "FAV": 59,
+              "TAI": 10
+            },
+            "children": [
+              {
+                "id": "child-19-0",
+                "bornAge": 21,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              },
+              {
+                "id": "child-29-1",
+                "bornAge": 31,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第2位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "太后晚年安居"
+          },
+          "high_rank": {
+            "seed": 8,
+            "origin": "0",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1014,
+                "choice": 1
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2027,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "嫔",
+            "values": {
+              "CHR": 7,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 0,
+              "FATE": 1,
+              "STA": 9,
+              "REP": 36,
+              "SIL": 5023,
+              "FAV": 59,
+              "TAI": 10
+            },
+            "children": [
+              {
+                "id": "child-19-0",
+                "bornAge": 21,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              },
+              {
+                "id": "child-29-1",
+                "bornAge": 31,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第2位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "太后晚年安居"
+          },
+          "太后晚年安居:origin3": {
+            "seed": 23,
+            "origin": "3",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1005,
+                "choice": 0
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1006,
+                "choice": 0
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 1
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1032,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2005,
+                "choice": 2,
+                "id": "pay"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2039,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3011,
+                "choice": 1,
+                "id": "verify"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3006,
+                "choice": 0,
+                "id": "basic"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "答应",
+            "values": {
+              "CHR": 6,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 2,
+              "FATE": 2,
+              "STA": 6,
+              "REP": 39,
+              "SIL": 4016,
+              "FAV": 27,
+              "TAI": 20
+            },
+            "children": [
+              {
+                "id": "child-29-0",
+                "bornAge": 31,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "太后晚年安居"
+          },
+          "女帝（野史）:origin0": {
+            "seed": 24,
+            "origin": "0",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1006,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1032,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2011,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2027,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3016,
+                "choice": 1,
+                "id": "purge"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3017,
+                "choice": 1,
+                "id": "control"
+              },
+              {
+                "event": 3018,
+                "choice": 1,
+                "id": "mandate"
+              },
+              {
+                "event": 3019,
+                "choice": 0,
+                "id": "crown"
+              }
+            ],
+            "age": 57,
+            "rank": "贵人",
+            "values": {
+              "CHR": 6,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 2,
+              "FATE": 1,
+              "STA": 9,
+              "REP": 45,
+              "SIL": 1767,
+              "FAV": 53,
+              "TAI": 15
+            },
+            "children": [
+              {
+                "id": "child-36-0",
+                "bornAge": 38,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "女帝（野史）"
+          },
+          "独揽未称帝": {
+            "seed": 29,
+            "origin": "1",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1006,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2010,
+                "choice": 1,
+                "id": "show"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2023,
+                "choice": 0,
+                "id": "return"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "答应",
+            "values": {
+              "CHR": 6,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 0,
+              "FATE": 1,
+              "STA": 6,
+              "REP": 51,
+              "SIL": 4270,
+              "FAV": 27,
+              "TAI": 15
+            },
+            "children": [
+              {
+                "id": "child-35-0",
+                "bornAge": 37,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "独揽未称帝"
+          },
+          "独揽未称帝:origin1": {
+            "seed": 29,
+            "origin": "1",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1006,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 2
+              },
+              {
+                "event": 1003,
+                "choice": 2
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1042,
+                "choice": 2
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1030,
+                "choice": 2
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2010,
+                "choice": 1,
+                "id": "show"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2023,
+                "choice": 0,
+                "id": "return"
+              },
+              {
+                "event": 2008,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2014,
+                "choice": 0,
+                "id": "decline"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2020,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3012,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 3010,
+                "choice": 0,
+                "id": "reply"
+              },
+              {
+                "event": 3004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3014,
+                "choice": 0,
+                "id": "handover"
+              },
+              {
+                "event": 3003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3001,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 3015,
+                "choice": 0,
+                "id": "self"
+              }
+            ],
+            "age": 69,
+            "rank": "答应",
+            "values": {
+              "CHR": 6,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 0,
+              "FATE": 1,
+              "STA": 6,
+              "REP": 51,
+              "SIL": 4270,
+              "FAV": 27,
+              "TAI": 15
+            },
+            "children": [
+              {
+                "id": "child-35-0",
+                "bornAge": 37,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "独揽未称帝"
+          },
+          "女帝（野史）:origin2": {
+            "seed": 134,
+            "origin": "2",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1010,
+                "choice": 0
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1021,
+                "choice": 0
+              },
+              {
+                "event": 1023,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1011,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1020,
+                "choice": 0
+              },
+              {
+                "event": 1006,
+                "choice": 0
+              },
+              {
+                "event": 1032,
+                "choice": 0
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2005,
+                "choice": 2,
+                "id": "pay"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2010,
+                "choice": 1,
+                "id": "show"
+              },
+              {
+                "event": 2013,
+                "choice": 0,
+                "id": "limit"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2004,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2026,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2018,
+                "choice": 0,
+                "id": "leave"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2002,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3016,
+                "choice": 1,
+                "id": "purge"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3017,
+                "choice": 1,
+                "id": "control"
+              },
+              {
+                "event": 3018,
+                "choice": 1,
+                "id": "mandate"
+              },
+              {
+                "event": 3019,
+                "choice": 0,
+                "id": "crown"
+              }
+            ],
+            "age": 57,
+            "rank": "常在",
+            "values": {
+              "CHR": 6,
+              "TAL": 2,
+              "GUI": 10,
+              "VIT": 7,
+              "FATE": 1,
+              "STA": 9,
+              "REP": 40,
+              "SIL": 1355,
+              "FAV": 53,
+              "TAI": 20
+            },
+            "children": [
+              {
+                "id": "child-36-0",
+                "bornAge": 38,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "女帝（野史）"
+          },
+          "女帝（野史）:origin1": {
+            "seed": 1081,
+            "origin": "1",
+            "allocation": {
+              "CHR": 5,
+              "TAL": 2,
+              "GUI": 8,
+              "VIT": 5,
+              "FATE": 1
+            },
+            "selected": [
+              20,
+              1
+            ],
+            "trace": [
+              {
+                "event": 1022,
+                "choice": 1
+              },
+              {
+                "event": 1010,
+                "choice": 0
+              },
+              {
+                "event": 1050,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1031,
+                "choice": 1
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1004,
+                "choice": 0
+              },
+              {
+                "event": 1001,
+                "choice": 1
+              },
+              {
+                "event": 1013,
+                "choice": 1
+              },
+              {
+                "event": 1024,
+                "choice": 1
+              },
+              {
+                "event": 1012,
+                "choice": 0
+              },
+              {
+                "event": 1002,
+                "choice": 0
+              },
+              {
+                "event": 1025,
+                "choice": 0
+              },
+              {
+                "event": 1040,
+                "choice": 1
+              },
+              {
+                "event": 1041,
+                "choice": 1
+              },
+              {
+                "event": 1014,
+                "choice": 1
+              },
+              {
+                "event": 2009,
+                "choice": 1,
+                "id": "recommend"
+              },
+              {
+                "event": 2034,
+                "choice": 1,
+                "id": "go"
+              },
+              {
+                "event": 2006,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2003,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2007,
+                "choice": 0,
+                "id": "safe"
+              },
+              {
+                "event": 2015,
+                "choice": 0,
+                "id": "silent"
+              },
+              {
+                "event": 2016,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2017,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2019,
+                "choice": 1,
+                "id": "give"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2039,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2024,
+                "choice": 1,
+                "id": "manage"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2036,
+                "choice": 1,
+                "id": "doctor"
+              },
+              {
+                "event": 2037,
+                "choice": 0,
+                "id": "continue"
+              },
+              {
+                "event": 2038,
+                "choice": 1,
+                "id": "extra"
+              },
+              {
+                "event": 2040,
+                "choice": 0,
+                "id": "record"
+              },
+              {
+                "event": 2021,
+                "choice": 0,
+                "id": "refuse"
+              },
+              {
+                "event": 2025,
+                "choice": 0,
+                "id": "innocent"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2029,
+                "choice": 0,
+                "id": "cut"
+              },
+              {
+                "event": 2030,
+                "choice": 0,
+                "id": "own"
+              },
+              {
+                "event": 2035,
+                "choice": 1,
+                "id": "favor"
+              },
+              {
+                "event": 2041,
+                "choice": 1,
+                "id": "raise"
+              },
+              {
+                "event": 2031,
+                "choice": 0,
+                "id": "self"
+              },
+              {
+                "event": 2033,
+                "choice": 0,
+                "id": "honest"
+              },
+              {
+                "event": 3007,
+                "choice": 0,
+                "id": "accept"
+              },
+              {
+                "event": 3013,
+                "choice": 1,
+                "id": "nominate"
+              },
+              {
+                "event": 3008,
+                "choice": 1,
+                "id": "records"
+              },
+              {
+                "event": 3009,
+                "choice": 2,
+                "id": "usurp"
+              },
+              {
+                "event": 3011,
+                "choice": 0,
+                "id": "acknowledge"
+              },
+              {
+                "event": 3009,
+                "choice": 4,
+                "id": "keep"
+              },
+              {
+                "event": 3016,
+                "choice": 1,
+                "id": "purge"
+              },
+              {
+                "event": 3017,
+                "choice": 1,
+                "id": "control"
+              },
+              {
+                "event": 3018,
+                "choice": 1,
+                "id": "mandate"
+              },
+              {
+                "event": 3019,
+                "choice": 0,
+                "id": "crown"
+              }
+            ],
+            "age": 57,
+            "rank": "妃",
+            "values": {
+              "CHR": 8,
+              "TAL": 3,
+              "GUI": 10,
+              "VIT": 3,
+              "FATE": 1,
+              "STA": 9,
+              "REP": 39,
+              "SIL": 2710,
+              "FAV": 85,
+              "TAI": 15
+            },
+            "children": [
+              {
+                "id": "child-28-0",
+                "bornAge": 30,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第1位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              },
+              {
+                "id": "child-34-1",
+                "bornAge": 36,
+                "alive": true,
+                "kinship": "birth",
+                "royal": true,
+                "guardian": "player",
+                "name": "第2位皇嗣",
+                "registered": true,
+                "adoptedByPlayer": false,
+                "relation": 0
+              }
+            ],
+            "end": "女帝（野史）"
+          }
+        },
+        "diagnostics": {
+          "confirmed": 1085,
+          "continued": 1085,
+          "terminated": 0,
+          "birthOutcomes": {
+            "success": 383,
+            "great": 142,
+            "partial": 245,
+            "failure": 315
+          },
+          "birthStrata": {
+            "ordinary/VIT4/FATE1/无孕相/extra": {
+              "attempts": 200,
+              "live": 200,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT5/FATE2/无孕相/extra": {
+              "attempts": 13,
+              "live": 13,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT9/FATE1/无孕相/extra": {
+              "attempts": 40,
+              "live": 40,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT3/FATE1/无孕相/extra": {
+              "attempts": 201,
+              "live": 201,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT3/FATE1/无孕相/existing": {
+              "attempts": 8,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT2/FATE2/无孕相/extra": {
+              "attempts": 21,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT0/FATE2/无孕相/extra": {
+              "attempts": 49,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT6/FATE1/无孕相/extra": {
+              "attempts": 78,
+              "live": 78,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT7/FATE2/无孕相/extra": {
+              "attempts": 15,
+              "live": 15,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT2/FATE1/无孕相/extra": {
+              "attempts": 69,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT3/FATE2/无孕相/extra": {
+              "attempts": 43,
+              "live": 43,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT7/FATE1/无孕相/extra": {
+              "attempts": 68,
+              "live": 68,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT4/FATE2/无孕相/extra": {
+              "attempts": 33,
+              "live": 33,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT3/FATE2/无孕相/existing": {
+              "attempts": 7,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT8/FATE1/无孕相/extra": {
+              "attempts": 10,
+              "live": 10,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT1/FATE2/无孕相/extra": {
+              "attempts": 40,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT5/FATE1/无孕相/existing": {
+              "attempts": 9,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT9/FATE2/无孕相/extra": {
+              "attempts": 5,
+              "live": 5,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT6/FATE1/无孕相/existing": {
+              "attempts": 2,
+              "live": 2,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT5/FATE1/无孕相/extra": {
+              "attempts": 47,
+              "live": 47,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT4/FATE2/无孕相/existing": {
+              "attempts": 4,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT0/FATE1/无孕相/extra": {
+              "attempts": 18,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT6/FATE2/无孕相/extra": {
+              "attempts": 10,
+              "live": 10,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT0/FATE2/无孕相/existing": {
+              "attempts": 6,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT1/FATE1/无孕相/extra": {
+              "attempts": 45,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT4/FATE1/无孕相/existing": {
+              "attempts": 18,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT2/FATE2/无孕相/existing": {
+              "attempts": 8,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT8/FATE2/无孕相/extra": {
+              "attempts": 4,
+              "live": 4,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "high/VIT1/FATE2/无孕相/existing": {
+              "attempts": 13,
+              "live": 0,
+              "maternalDeaths": 0,
+              "saved": 0
+            },
+            "ordinary/VIT5/FATE2/无孕相/existing": {
+              "attempts": 1,
+              "live": 1,
+              "maternalDeaths": 0,
+              "saved": 0
+            }
+          },
+          "pairedCare": {
+            "snapshots": 1009,
+            "basicLive": 243,
+            "paidLive": 767,
+            "improved": 524,
+            "worse": 0
+          },
+          "firstFavorWait": {
+            "n": 2000,
+            "min": 1,
+            "p50": 1,
+            "p90": 1,
+            "max": 1
+          },
+          "promotions": {
+            "官女子": {
+              "n": 1883,
+              "min": 19,
+              "p50": 19,
+              "p90": 19,
+              "max": 19
+            },
+            "答应": {
+              "n": 1763,
+              "min": 21,
+              "p50": 28,
+              "p90": 39,
+              "max": 44
+            },
+            "常在": {
+              "n": 1170,
+              "min": 23,
+              "p50": 36,
+              "p90": 43,
+              "max": 44
+            },
+            "贵人": {
+              "n": 425,
+              "min": 30,
+              "p50": 40,
+              "p90": 44,
+              "max": 44
+            },
+            "嫔": {
+              "n": 62,
+              "min": 35,
+              "p50": 43,
+              "p90": 44,
+              "max": 44
+            },
+            "妃": {
+              "n": 13,
+              "min": 36,
+              "p50": 43,
+              "p90": 44,
+              "max": 44
+            }
+          },
+          "rankAt45": {
+            "常在": 740,
+            "答应": 584,
+            "官女子": 251,
+            "贵人": 363,
+            "嫔": 49,
+            "妃": 13
+          },
+          "silverAt": {
+            "45": {
+              "n": 2000,
+              "min": 147,
+              "p50": 447,
+              "p90": 625,
+              "max": 1280
+            },
+            "49": {
+              "n": 2000,
+              "min": 149,
+              "p50": 490,
+              "p90": 742,
+              "max": 1640
+            },
+            "51": {
+              "n": 2000,
+              "min": 221,
+              "p50": 614,
+              "p90": 944,
+              "max": 2040
+            },
+            "53": {
+              "n": 2000,
+              "min": 253,
+              "p50": 678,
+              "p90": 1333,
+              "max": 2440
+            },
+            "55": {
+              "n": 2000,
+              "min": 285,
+              "p50": 710,
+              "p90": 1721,
+              "max": 2830
+            },
+            "69": {
+              "n": 1903,
+              "min": 493,
+              "p50": 901,
+              "p90": 4326,
+              "max": 5430
+            }
+          },
+          "favorNet": {
+            "n": 54000,
+            "min": -1,
+            "p50": -1,
+            "p90": 12,
+            "max": 18
+          },
+          "politicalStages": {
+            "3016": {
+              "draws": 97,
+              "affordable": 97,
+              "outcomes": {
+                "purge:success": 97
+              },
+              "funds": {
+                "n": 97,
+                "min": 981,
+                "p50": 1126,
+                "p90": 1497,
+                "max": 2440
+              },
+              "heirAges": {
+                "n": 97,
+                "min": 13,
+                "p50": 15,
+                "p90": 17,
+                "max": 17
+              }
+            },
+            "3017": {
+              "draws": 97,
+              "affordable": 97,
+              "outcomes": {
+                "control:success": 97
+              },
+              "funds": {
+                "n": 97,
+                "min": 1081,
+                "p50": 1226,
+                "p90": 1597,
+                "max": 2540
+              },
+              "heirAges": {
+                "n": 97,
+                "min": 15,
+                "p50": 17,
+                "p90": 19,
+                "max": 19
+              }
+            },
+            "3018": {
+              "draws": 97,
+              "affordable": 97,
+              "outcomes": {
+                "mandate:success": 97
+              },
+              "funds": {
+                "n": 97,
+                "min": 1331,
+                "p50": 1476,
+                "p90": 1847,
+                "max": 2790
+              },
+              "heirAges": {
+                "n": 97,
+                "min": 17,
+                "p50": 19,
+                "p90": 21,
+                "max": 21
+              }
+            },
+            "3019": {
+              "draws": 97,
+              "affordable": 97,
+              "outcomes": {
+                "crown:free": 97
+              },
+              "funds": {
+                "n": 97,
+                "min": 1251,
+                "p50": 1396,
+                "p90": 1767,
+                "max": 2710
+              },
+              "heirAges": {
+                "n": 97,
+                "min": 17,
+                "p50": 19,
+                "p90": 21,
+                "max": 21
+              }
+            }
+          },
+          "hiddenEligible": 951,
+          "lawfulRegency": 125,
+          "adultHeir": 1716,
+          "minorHeir": 284,
+          "poolMin": {
+            "2:open": 11,
+            "2:consort": 6,
+            "3:consort": 3
+          },
+          "repeatedDaily": 258,
+          "oldPeople": 1903,
+          "cancellations": {
+            "3012:ending": 97,
+            "3010:ending": 97
+          },
+          "lifeSavedRuns": 0
+        }
+      }
+    ]
+  }
+]

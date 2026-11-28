@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-28",
+  "baselineCommit": "66207a7",
+  "stateVersion": 3,
+  "events": {
+    "act1": 26,
+    "act2": 45,
+    "act3": 19
+  },
+  "observation": "真实创建和选择；最终样本7策略各2000局，单变量care16候选各400局；第一二幕风险见证为本轮早期快照，只用于这两幕。",
+  "sha256": {
+    "game/content/events.json": "4066b8f759fc54b75a70b4cdcbcc403c87cede34b55b136dcdb1855814b5d833",
+    "game/content/act2-events.json": "e57660d064162c585cf6909a85936415c9e04886b94e0b71786869b2c3fe0bba",
+    "game/content/act2-rules.json": "62604b87c4d3ce74004dd1183d7174cf3a6ee31a29d7176253960ac703d074b7",
+    "game/content/act3-events.json": "e785d3d1fb370ec0b5bf71816334bf1d909af6cd2b5b06da081fe37ef1fa4070",
+    "game/content/talents.json": "c290f52e181c91d10761f9a1d37e1974e5a53aa759aa2ad1359ce630542ae8c6",
+    "game/content/rules.json": "34c537aa9ad7407a99eefd534249b19d3c7cc6be0872c67c76cc769edca2d84d",
+    "game/src/core/game.ts": "4167b51704f8b85463e5a9a6c9afc716685b689eca5efb552c425913f8723f70",
+    "game/src/core/late-life.ts": "be90a8baca142544eefb82dd03fb73512fd9762f7fe812b79ef2f97156475b64",
+    "game/scripts/simulate.ts": "4c91469cff7ef7ea73054c97685b84b95e082b83c514b6a27de675a7fe6b0a66",
+    "game/scripts/calibrate.mjs": "29b77aa208846e7f412f79b23e09bf09e817a08f50341dcde75db1b4945a10a4"
+  }
+}

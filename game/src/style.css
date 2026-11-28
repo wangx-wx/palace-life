@@ -153,3 +153,7 @@ summary { cursor: pointer; line-height: 1.7; }
 }
 @media (max-width: 360px) { .page { padding: 0 15px; }.cover-copy h1 { font-size: 64px; }.cover-copy h1 > span { padding-left: 65px; }.allocation-bar { display: none; }.origin-card { min-height: 260px; }.risk { max-width: 62px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
+
+.legend-ending .summary-recap, .legend-ending .summary-actions, .legend-ending .summary-note { padding-inline: 20px; }
+
+.legend-ending { background: linear-gradient(135deg, #f8f1df, #e3e9df); border: 1px solid #a99563; }
